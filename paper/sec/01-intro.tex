@@ -11,7 +11,54 @@ ordinal, and singled out \(\alpha=\omega_1^{\omega+2}\) as the first open case. 
 It has been known since the 1980s that \(\U\) is not a theorem of \(\ZFC\). Larson \cite{Larson1987} found failures of \(P\) under \(\GCH\), and Baumgartner and Larson \cite{BaumgartnerLarson1990}
 showed that \(P(\alpha)\) fails under \(\diamondsuit\) for all limit ordinals \(\alpha\) with \(\omega_1^{\omega+2}\le\alpha<\omega_2\). On the other hand Larson proved \(P(\omega_1^{\omega+2})\) under the assumption that there is no scale of type \(\omega_1\) in \({}^\omega\omega\) \cite{Larson1986}. From Martin's axiom Larson derived that \(P(\alpha)\) holds for all limit ordinals \(\alpha<2^{\aleph_0}\) \cite{Larson1990}. In particular \(P(\omega_1^{\omega+2})\) is independent of \(\ZFC\).
 
-We determine the status of \(\U\). Recall that \(\erd\theta\) means that for every \(c:[\theta]^{<\omega}\to2\) there is an infinite \(H\subseteq\theta\) such that \(c\) is constant on \([H]^n\) for each \(n<\omega\). A cardinal \(\theta\) with this
+So the answer to the question of Problem \#601 cannot be a list of ordinals that is correct in every model of set theory. It has to refer to the universe in which it is evaluated. We give a criterion of this kind, which is a simplified variant of a criterion of Atharva \cite{AtharvaOrdinal2026,AtharvaRayless2026}. We evaluate it for the ordinals below \(\omega_2\) and under \(\GCH\), and we determine the consistency strength of \(\U\).
+
+\subsection*{The criterion}
+
+Let \(\kappa\) be an infinite cardinal. A \emph{predictor} on \(\kappa\) is a function \(g:\seq\kappa\to\kappa\). A finite sequence \(v\in\seq\kappa\) \emph{evades} \(g\) if \(g(v\res j)\ne v(j)\) for all \(j<|v|\), that is, if \(g\) guesses no term of \(v\) from the preceding ones. An infinite ordinal \(b\) of cardinality \(\kappa\) is \emph{predictable} if there are finite sequences \(w(y)\in\seq\kappa\), \(y<b\), such that
+\begin{enumerate}[label=(P\arabic*)]
+\item there is no \(f:\omega\to\kappa\) such that every \(f\res n\), \(n<\omega\), is an initial segment of some \(w(y)\), and
+\item \(\otp\{y<b:w(y)\text{ evades }g\}<b\) for every predictor \(g\) on \(\kappa\).
+\end{enumerate}
+In words: there are finite sequences, one for each \(y<b\), whose initial segments form a tree without infinite branches, and every predictor makes at least one correct guess on all of them, up to a set of indices of smaller type.
+
+\needspace{5\baselineskip}
+\begin{thm}[Theorem~\ref{thm:answer}]\label{thm:head}
+Let \(\alpha\) be a nonzero limit ordinal. Then \(P(\alpha)\) holds if and only if no term \(\omega^\delta\) of the Cantor normal form of \(\alpha\) is predictable.
+\end{thm}
+
+This is a theorem of \(\ZFC\), without any assumption on cardinal arithmetic. If \(b\) is predictable, a direct construction turns the sequences \(w(y)\) into a rayless graph on \(b\) without independent sets of type \(b\) (Theorem~\ref{thm:kb}). In the other direction the case of an exponent \(\delta\) of singular cardinality needs a separate argument. Here \(P(\omega^\delta)\) always holds, by a theorem of Atharva, for which we give a shorter proof (Theorem~\ref{thm:singular}). As a consequence, \(\U\) holds if and only if no infinite ordinal is predictable (Corollary~\ref{cor:universal}).
+
+The definition of predictability does not mention graphs, paths or independent sets. It is nevertheless a condition on all functions from \(\seq\kappa\) to \(\kappa\), and by itself the theorem does not tell us which ordinals are predictable. This is the subject of the next results. In \(\ZFC\) no ordinal \(b\) with \(|b|=\kappa\) and \(b<\kappa^{\lambda+2}\) is predictable if \(\kappa=\lambda^+\), and no such \(b<\kappa^\kappa\) if \(\kappa\) is an uncountable regular limit cardinal (Proposition~\ref{prop:least}). Here and below \(\kappa^{\lambda+2}\) and \(\kappa^\kappa\) are ordinal powers.
+
+\subsection*{Ordinals below \texorpdfstring{\(\omega_2\)}{omega2}}
+
+Let \(\dn\) be the least size of a dominating family in \({}^\omega\omega\), and let \(\mathcal N\) be the ideal of null sets of reals.
+
+\begin{thm}[Theorems~\ref{thm:onebit} and \ref{thm:bounds}]\label{thm:below}
+Either \(P(\alpha)\) holds for all nonzero limit ordinals \(\alpha<\omega_2\), or for these ordinals \(P(\alpha)\) holds if and only if \(\alpha<\omega_1^{\omega+2}\). The first case occurs if \(\dn>\aleph_1\), and the second case occurs if \(\operatorname{cof}(\mathcal N)=\aleph_1\).
+\end{thm}
+
+The dichotomy is due to Atharva \cite{AtharvaRayless2026}. In the first case \(P(\omega_1^{\omega+2})\) is the theorem of Larson \cite{Larson1986} quoted above, since there is a scale of type \(\omega_1\) if and only if \(\dn=\aleph_1\), and the statement for all \(\alpha\) is due to Atharva. The second case was known under \(\diamondsuit\) \cite{BaumgartnerLarson1990} and under \(\CH\) \cite{AtharvaRayless2026}. The hypothesis \(\operatorname{cof}(\mathcal N)=\aleph_1\) is weaker than \(\CH\). We have not found this part of the theorem in the literature. The second case occurs if and only if there is a \emph{universal family} at \(\omega_1\), a map \(W:[\omega_1]^{<\omega}\to\seq{\omega_1}\) for which the initial segments of the sequences \(W(H)\) form a tree without infinite branches, and such that for every predictor \(g\) there is \(i<\omega_1\) for which no \(W(H)\) with \(i\in H\) evades \(g\).
+
+\subsection*{The classification under \texorpdfstring{\(\GCH\)}{GCH}}
+
+For uncountable \(\theta\) let \(F_\theta(b)\) be the rank of the constant function \(b\) on \(\theta\) with respect to the relation ``\(g(i)<f(i)\) for all but finitely many \(i\)''. Ranks of this kind, on sets of size less than \(\kappa\), decide \(P\) at all ordinals \(\kappa^e\cdot q\) with \(\kappa\) regular uncountable, \(0<q<\kappa\) and \(0<e<\kappa^+\), if \(\kappa^{<\kappa}=\kappa\) (Theorem~\ref{thm:classification}). For successor cardinals the result is as follows.
+
+\begin{thm}\label{thm:class}
+Let \(\theta\) be an uncountable cardinal with \(2^\theta=\theta^+\), \(\kappa=\theta^+\), \(0<q<\kappa\) and \(\omega\le e<\kappa^+\).
+\begin{enumerate}[label=(\alph*)]
+\item If \(e=\delta\) or \(e=\delta+1\), where \(\delta\) is a limit ordinal, and \(\cf\delta\le\theta\) in the second case, then \(P(\kappa^e\cdot q)\) holds if and only if \(F_\theta(c)<\delta\) for all \(c<\delta\).
+\item For all other \(e=b+1\), \(P(\kappa^e\cdot q)\) holds if and only if \(F_\theta(b)=b\).
+\end{enumerate}
+For \(\kappa=\omega_1\) and \(2^{\aleph_0}=\aleph_1\), \(P(\omega_1^e\cdot q)\) holds if and only if \(e\le\omega+1\), where \(0<e<\omega_2\) and \(0<q<\omega_1\).
+\end{thm}
+
+For finite \(e>0\) the relation \(P(\kappa^e\cdot q)\) always holds. Every uncountable ordinal \(\omega^\delta\) with \(\kappa=|\delta|\) regular has the form \(\kappa^e\cdot\omega^r\) with \(r<\kappa\). So under \(\GCH\) we obtain a second criterion for each nonzero limit ordinal \(\alpha\), in terms of ranks modulo finite sets (Theorem~\ref{thm:gch}).
+
+\subsection*{The consistency strength of the universal statement}
+
+Recall that \(\erd\theta\) means that for every \(c:[\theta]^{<\omega}\to2\) there is an infinite \(H\subseteq\theta\) such that \(c\) is constant on \([H]^n\) for each \(n<\omega\). A cardinal \(\theta\) with this
 property is called \(\omega\)-Erd\H os. (Many authors reserve this name for the least such cardinal. For the existence statements in this paper this makes no difference.) The property passes to larger cardinals, and the least such cardinal is inaccessible if it exists \cite{Silver1971,Kanamori2003}. By a theorem of Silver \cite{Silver1970} \(\erd\theta\) implies \(L\models\erd\theta\). So the existence of an \(\omega\)-Erd\H os cardinal is consistent with
 \(V=L\) if it is consistent at all.
 
@@ -32,7 +79,7 @@ On the other hand, if \(\ZFC+\U\) is consistent, then \(\ZFC\) does not prove th
 hypothesis it is that of a measurable cardinal, by results of Koepke (Proposition~\ref{prop:measurable}).
 The proof of (a) combines two facts, which correspond to small and to large ordinals. Cohen reals give \(P(\alpha)\) for all \(\alpha\) of smaller cardinality (Theorem~\ref{thm:small}). For the large ordinals we use a principle that
 is preserved by Cohen forcing. Let \(\Free(\theta)\) say that for every assignment \(T\) of countable subsets of \(\theta\) to the finite sequences from \(\theta\) there are \(z_0<z_1<\cdots\) in \(\theta\) with \(z_n\notin T(s)\) for all finite sequences \(s\) of later
-terms. It follows from \(\erd\theta\). Powers of ordinals such as \((\theta^+)^{b+2}\) are ordinal powers, and \(2^\theta\) is the cardinal power.
+terms. It follows from \(\erd\theta\). In the next theorem \((\theta^+)^{b+2}\) is an ordinal power, and \(2^\theta\) is the cardinal power.
 
 \begin{thm}\label{thm:free}
 Let \(\theta\) be an infinite cardinal.
@@ -43,48 +90,42 @@ Let \(\theta\) be an infinite cardinal.
 In particular \(\U\) implies \(\Free(\theta)\) for every infinite cardinal \(\theta\) with \(2^\theta=\theta^+\). As \(\Free(\aleph_n)\) fails for all \(n<\omega\), \(\U\) implies \(2^{\aleph_n}\ge\aleph_{n+2}\) for every \(n<\omega\).
 \end{thm}
 
-Behind both parts is one equivalence. For uncountable \(\theta\) let \(F_\theta(b)\) be the rank of the constant function \(b\) on \(\theta\) with respect to the relation ``\(g(i)<f(i)\) for all but finitely many \(i\)''. Then \(\Free(\theta)\)
-holds if and only if \(F_\theta(b)=b\) for all ordinals \(b\) (Lemma~\ref{lem:flat}). Ranks of this kind, on sets of size less than \(\kappa\), decide \(P\) at all ordinals \(\kappa^e\cdot q\) with \(\kappa\) regular uncountable, \(0<q<\kappa\) and \(0<e<\kappa^+\), if \(\kappa^{<\kappa}=\kappa\) (Theorem~\ref{thm:classification}). For successor cardinals the result is as follows.
-
-\begin{thm}\label{thm:class}
-Let \(\theta\) be an uncountable cardinal with \(2^\theta=\theta^+\), \(\kappa=\theta^+\), \(0<q<\kappa\) and \(\omega\le e<\kappa^+\).
-\begin{enumerate}[label=(\alph*)]
-\item If \(e=\delta\) or \(e=\delta+1\), where \(\delta\) is a limit ordinal, and \(\cf\delta\le\theta\) in the second case, then \(P(\kappa^e\cdot q)\) holds if and only if \(F_\theta(c)<\delta\) for all \(c<\delta\).
-\item For all other \(e=b+1\), \(P(\kappa^e\cdot q)\) holds if and only if \(F_\theta(b)=b\).
-\end{enumerate}
-For \(\kappa=\omega_1\) and \(2^{\aleph_0}=\aleph_1\), \(P(\omega_1^e\cdot q)\) holds if and only if \(e\le\omega+1\), where \(0<e<\omega_2\) and \(0<q<\omega_1\).
-\end{thm}
-
-For finite \(e>0\) the relation \(P(\kappa^e\cdot q)\) always holds. By Lemma~\ref{lem:sums} \(P(\alpha)\) holds if and only if \(P(\omega^\delta)\) holds for every exponent \(\delta\) in the Cantor normal form of \(\alpha\). For countable \(\delta>0\) it holds by \cite{EHM1970}, and if \(|\delta|\) is singular it holds by a theorem
-of Atharva \cite{AtharvaOrdinal2026,AtharvaRayless2026}. We include a proof of the latter under \(\GCH\) (Theorem~\ref{thm:singular}). If \(\kappa=|\delta|\) is regular uncountable, then \(\omega^\delta=\kappa^e\cdot\omega^r\) for the ordinals \(e\) and \(r<\kappa\) with \(\delta=\kappa e+r\). So under \(\GCH\) we obtain a criterion for each nonzero limit ordinal \(\alpha\), in terms of ranks modulo finite sets (Theorem~\ref{thm:gch}).
+Behind both parts is one equivalence: for uncountable \(\theta\), \(\Free(\theta)\) holds if and only if \(F_\theta(b)=b\) for all ordinals \(b\) (Lemma~\ref{lem:flat}).
 
 \needspace{8\baselineskip}
-\subsection*{What is answered, and under which hypotheses}
+\subsection*{What is answered, and in which sense}
 
 Three assertions have to be kept apart.
 \begin{enumerate}[label=(\arabic*)]
-\item \emph{For which \(\alpha\) does \(P(\alpha)\) hold?} This is the question of Problem \#601. We answer it only under \(\GCH\), by the criterion in (3). Criteria in \(\ZFC\) that apply to every limit ordinal, among them two by Atharva, are described below. The file for the problem in Formal Conjectures \cite{FormalConjectures601} has a slot for the answer, a predicate on ordinals. We do not propose a term for it, so in this form the general question remains open here.
+\item \emph{For which \(\alpha\) does \(P(\alpha)\) hold?} This is the question of Problem \#601, for all graphs on \(\alpha\) and without additional hypotheses. Theorem~\ref{thm:head} characterizes these ordinals in \(\ZFC\), relative to the universe in which the condition is evaluated. It is not a list of ordinals, and by the independence results above no list can be correct in all models. Whether a criterion of this kind is the answer that Erd\H os had in mind is a matter of judgment. The file for the problem in Formal Conjectures \cite{FormalConjectures601} has a slot for the answer, a predicate on ordinals. The formal version of Theorem~\ref{thm:head} fills this slot. It is not the first to do so: the two criteria of Atharva discussed below were published with formalizations for the same statement.
 \item \emph{Does \(P(\alpha)\) hold for all \(\alpha\)?} This is the assertion \(\U\). Theorem~\ref{thm:main} determines its consistency strength, without further hypotheses. It neither proves nor refutes \(\U\).
-\item \emph{The criterion under \(\GCH\).} Theorem~\ref{thm:gch} covers all nonzero limit ordinals. The part for regular uncountable \(\kappa=|\delta|\) needs only \(\kappa^{<\kappa}=\kappa\), and only for the failure of \(P\): it is a theorem of \(\ZFC\) that \(P(\kappa^e\cdot q)\) holds for \(0<q<\kappa\) if \(e>0\) is finite, or if \(e\) is infinite and not obstructed at \(\kappa\) in the sense of Definition~\ref{def:obstruction} (Theorem~\ref{thm:classification}). For \(\kappa=\omega_1\) the condition is explicit. For larger \(\kappa\) it is a condition on ranks, and its truth can depend on large cardinals even under \(\GCH\). For instance, for uncountable \(\theta\), \(F_\theta(b)=b\) holds for all \(b\) if and only if \(\Free(\theta)\) holds.
+\item \emph{What is the value of \(P(\alpha)\) for a given \(\alpha\)?} It suffices to consider the terms \(\omega^\delta\) of the Cantor normal form. In \(\ZFC\), \(P(\omega^\delta)\), \(\delta>0\), holds in each of the following cases: \(\delta\) is countable, \(|\delta|\) is singular, \(|\delta|<\dn\), \(|\delta|<\operatorname{cov}(\mathcal N)\) (a theorem of Atharva \cite{AtharvaNull2026} that we do not prove here), or \(\kappa=|\delta|\) is regular uncountable and \(\omega^\delta\) is below the bound of Proposition~\ref{prop:least}. For the other terms below \(\omega_2\) the value depends on which of the two cases of Theorem~\ref{thm:below} occurs. Under \(\GCH\) the value is given by a condition on ranks, which is explicit for \(\kappa=\omega_1\). For larger \(\kappa\) it can depend on large cardinals: for uncountable \(\theta\), \(F_\theta(b)=b\) holds for all \(b\) if and only if \(\Free(\theta)\) holds.
 \end{enumerate}
 
 \subsection*{Relation to earlier work}
 
-In December 2026 Atharva gave two criteria in \(\ZFC\) for all limit ordinals. In both of them \(P(\omega^\delta)\) holds if \(\omega^\delta\) is countable or has singular cardinality, and the remaining terms have regular uncountable cardinality \(\kappa\). In the first criterion \cite{AtharvaOrdinal2026}, to which \cite{ErdosProblems601} refers, \(P\) holds at such a term if and only if there is no Kat\v etov reduction from
-a fixed ideal on finite words to the family of the subsets of smaller order type of an ordinal determined by the term. The second criterion \cite{AtharvaRayless2026} says that for \(0<e<\kappa^+\) and \(0<q<\kappa\), \(P(\kappa^e\cdot q)\) fails if and only if a prediction
-principle holds at \(\kappa\) and a certain ordinal-valued score, defined by valuations on the subsets of a fixed set of finite partial functions, is greater than \(e\). In \cite{AtharvaRayless2026} the failure of \(P(\alpha)\) for all limit ordinals \(\alpha\) with \(\omega_1^{\omega+2}\le\alpha<\omega_2\) is also derived from \(\CH\) alone. This answers negatively the question of Baumgartner and Larson, taken up again
-by Larson \cite{Larson2006}, whether \(P(\omega_1^{\omega+2})\) is consistent with \(\CH\). We quote the question from \cite{AtharvaRayless2026}. Our proof grew out of the second criterion. Two further equivalents of \(P(\alpha)\) in \(\ZFC\) were contributed in December 2026 to a collection of formal proofs. One is stated in terms of an inductive closure operation on families of sets \cite{OMA601Closure}, the other one in terms of point-finite families of closed intervals of ordinals \cite{OMA601Intervals}. We do not use them.
-Lemma~\ref{lem:parallel} and Corollary~\ref{cor:setmap} are variants of \cite[Theorem~4.2]{AtharvaLarson2026}, Lemma~\ref{lem:descent-rank} is a variant of \cite[Lemma~5.1]{AtharvaLarson2026}, and Theorem~\ref{thm:singular} is a special case of a theorem in \cite{AtharvaRayless2026}, with a simplified proof. Apart from this the present paper does not depend on these preprints. We replace the score by finite set mappings
-(Section~\ref{sec:class}), for which there is a criterion in terms of ranks modulo finite sets that is a theorem of \(\ZFC\) if \(|e|\le\kappa\), and we replace the prediction principle by the hypothesis \(\kappa^{<\kappa}=\kappa\). Such set mappings are systems of sets with a covering property. For \(\omega_1\) subsets of an ordinal below \(\omega_2\) such systems were constructed by Erd\H os, Hajnal and Milner \cite[Theorem~3]{EHM1970}. Their relation to ranks modulo an ideal was studied in \cite{EHM1978}.
+\emph{The criterion.} Two criteria in \(\ZFC\) that apply to all limit ordinals were given by Atharva in December 2026, and Theorem~\ref{thm:head} is a variant of them. In both of them \(P(\omega^\delta)\) holds if \(\omega^\delta\) is countable or has singular cardinality, and the remaining terms have regular uncountable cardinality \(\kappa\). The first criterion \cite{AtharvaOrdinal2026}, to which \cite{ErdosProblems601} refers, says that for \(b=\omega^\gamma\) with \(|b|\le\kappa\), \(P(\kappa\cdot b)\) fails if and only if there is a map from \(b\) to the finite words with descending ordinal labels such that the preimage of every set in a certain ideal of sets of words has type less than \(b\)
+(see Remark~\ref{rem:shift}). In the second criterion \cite{AtharvaRayless2026}, \(P(\kappa^e\cdot q)\) fails, for \(0<e<\kappa^+\) and \(0<q<\kappa\), if and only if a prediction principle \(T_\kappa\) holds and a certain ordinal-valued score, defined by valuations on the subsets of a fixed set of finite partial functions, is greater than \(e\). Condition (P2) is a condition used there. The proof of Theorem~\ref{thm:kb}\,(b) is a version of the compression lemma of \cite{AtharvaRayless2026}, and the construction in Theorem~\ref{thm:seqgraph} is a version of the replay construction there.
+Theorem~\ref{thm:singular} is due to Atharva, as are the plan of its proof and the thinning, expansion and schedule lemmas. The first criterion is already a single condition on finite words, without \(T_\kappa\), and the descending labels make the family of words well founded. It is stated with an ideal generated by families of words. What we add, compared with the first criterion, is that predictors can take the place of this ideal, and compared with the second one, that \(T_\kappa\) is not needed as a separate hypothesis if the sequences form a well-founded family. The gain is a definition that is stated only in terms of finite sequences and predictors, and shorter proofs. We also simplify the proof of the schedule lemma, by using club guessing \cite{Sh420} without coding initial segments. In other respects the second criterion of Atharva says more: its invariants are not indexed by the ordinal under consideration, and it shows that \(P(\kappa^e\cdot q)\) does not depend on \(q\).
+The word predictor is taken from Blass \cite{Blass1994}, where evasion has a weaker meaning (Section~\ref{sec:criterion}).
 
-\(\Free(\theta)\) is Shelah's principle \(\mathrm{IND}^0(\theta,\aleph_0)\) \cite[Definition~2.4\,(3)]{Sh513}. It is equivalent to the classical free subset property, and to the absence of Artinian algebras of countable signature on \(\theta\)
+Three further equivalents of \(P(\alpha)\) in \(\ZFC\) were published in December 2026, also with formal proofs. One is stated in terms of finite sets of ordinals and antichains for end-extension \cite{Tharunekam2026}, one in terms of an inductive closure operation on families of sets \cite{OMA601Closure}, and one in terms of point-finite families of closed intervals of ordinals \cite{OMA601Intervals}. They quantify over structures on \(\alpha\) itself. We do not use them.
+
+\emph{Below \(\omega_2\).} In \cite{AtharvaRayless2026} the failure of \(P(\alpha)\) for all limit ordinals \(\alpha\) with \(\omega_1^{\omega+2}\le\alpha<\omega_2\) is derived from \(\CH\) alone. This answers negatively the question of Baumgartner and Larson, taken up again
+by Larson \cite{Larson2006}, whether \(P(\omega_1^{\omega+2})\) is consistent with \(\CH\). We quote the question from \cite{AtharvaRayless2026}. The equivalence of this failure with \(T_{\omega_1}\), and the consequences of \(\dn>\aleph_1\), are also proved there. Our proof in Section~\ref{sec:omega2} uses ideas of \cite{AtharvaRayless2026}, but no result from it.
+
+\emph{Set mappings and ranks.} Lemma~\ref{lem:parallel} and Corollary~\ref{cor:setmap} are variants of \cite[Theorem~4.2]{AtharvaLarson2026}, and Lemma~\ref{lem:descent-rank} is a variant of \cite[Lemma~5.1]{AtharvaLarson2026}. The finite set mappings of Section~\ref{sec:class} are systems of sets with a covering property. For \(\omega_1\) subsets of an ordinal below \(\omega_2\) such systems were constructed by Erd\H os, Hajnal and Milner \cite[Theorem~3]{EHM1970}. Their relation to ranks modulo an ideal was studied in \cite{EHM1978}.
+
+\emph{Free sequences.} \(\Free(\theta)\) is Shelah's principle \(\mathrm{IND}^0(\theta,\aleph_0)\) \cite[Definition~2.4\,(3)]{Sh513}. It is equivalent to the classical free subset property, and to the absence of Artinian algebras of countable signature on \(\theta\)
 \cite{Sh513,CorsonShelah2024,LietzWinkel2024}. That it follows from \(\erd\theta\), is preserved by ccc forcing and passes to \(L\) goes back to Devlin \cite[pp.~314--316]{Devlin1973}, and that it gives \(\erd\theta\) in \(L\) to Devlin and Paris \cite{DevlinParis1973}, see \cite[Corollary~3.4]{Dougherty1997}. According to \cite{LietzWinkel2024}, the resulting equiconsistency of the free subset property with an \(\omega\)-Erd\H os cardinal was also obtained by Baumgartner. See also \cite{Sh513} and \cite[Proposition~4.3]{CorsonShelah2024}. We give proofs, since they are short and are needed for the
 formal verification. Shelah \cite[Theorem~3.13]{Sh955} used the same kind of independence to bound the length of increasing chains in reduced powers. Lemma~\ref{lem:norank} extends his argument from chains to ranks. A related equivalence between ranks of functions and the weak Chang conjecture is
-due to Donder and Koepke \cite[Theorem~5.1]{DonderKoepke1983}. Several partial positive results on Problem \#601 were announced on the internet in November and December 2026, among them \cite{Tharunekam2026,Yu2026Common,Yu2026Components,Yu2026Thinning}. For instance, the relation \(P(\kappa\cdot\beta)\) for infinite cardinals \(\kappa\), including singular ones, and \(0<|\beta|<\kappa\) is stated in \cite{Yu2026Common}. We do not use these results.
+due to Donder and Koepke \cite[Theorem~5.1]{DonderKoepke1983}.
+
+Several partial positive results on Problem \#601 were announced on the internet in November and December 2026, among them \cite{Yu2026Common,Yu2026Components,Yu2026Thinning,Yu2026Countable,Yu2026Bounded}. For instance, the relation \(P(\kappa\cdot\beta)\) for infinite cardinals \(\kappa\), including singular ones, and \(0<|\beta|<\kappa\) is stated in \cite{Yu2026Common}. We do not use these results.
 
 To our knowledge, the consistency of the relation for all limit ordinals and its consistency strength have not been determined before.
 
 \subsection*{Formal verification}
 
-The theorems of \(\ZFC\) in Sections~\ref{sec:orders}--\ref{sec:class} and the combinatorial part of Section~\ref{sec:strength} have been formalized in Lean~4 with Mathlib. The equiconsistency in Theorem~\ref{thm:main} has been formalized as a statement about
+The theorems of \(\ZFC\) in Sections~\ref{sec:orders}--\ref{sec:omega2} and the combinatorial part of Section~\ref{sec:strength} have been formalized in Lean~4 with Mathlib, with the exceptions listed in Table~\ref{tab:cover}. This includes Theorem~\ref{thm:head}, stated with the predicate of Formal Conjectures, and Theorem~\ref{thm:below} with a hypothesis on slaloms in place of \(\operatorname{cof}(\mathcal N)=\aleph_1\). The equiconsistency in Theorem~\ref{thm:main} has been formalized as a statement about
 first-order derivations from \(\ZFC\). The statements on Cohen extensions (Theorem~\ref{thm:small}\,(a) and Theorem~\ref{thm:suff}\,(b)) have been formalized only in the form needed there, with \(\theta^+\) Cohen reals. Section~\ref{sec:lean} describes the formal statements and what they do and do not cover.

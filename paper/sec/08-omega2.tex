@@ -1,0 +1,188 @@
+\section{Ordinals below \texorpdfstring{\(\omega_2\)}{omega2}}\label{sec:omega2}
+
+For the ordinals of size \(\aleph_1\) the criterion of Theorem~\ref{thm:answer} can be reduced to a single statement about \(\omega_1\). We use universal families in the sense of Definition~\ref{def:universal}.
+
+\begin{thm}[Atharva]\label{thm:onebit}
+The following statements are equivalent.
+\begin{enumerate}[label=(\arabic*)]
+\item \(P(\alpha)\) fails for some nonzero limit ordinal \(\alpha<\omega_2\).
+\item Some ordinal \(b\) with \(0<b<\omega_2\) is predictable at \(\omega_1\).
+\item There is a universal family at \(\omega_1\).
+\item The ordinals \(b<\omega_2\) that are predictable at \(\omega_1\) are those with \(b\ge\omega_1^{\omega+2}\).
+\item For every \(\alpha<\omega_2\) there is a rayless graph on \(\alpha\) in which all independent sets have types less than \(\omega_1^{\omega+2}\).
+\end{enumerate}
+Consequently, either \(P(\alpha)\) holds for all nonzero limit ordinals \(\alpha<\omega_2\), or for these ordinals \(P(\alpha)\) holds if and only if \(\alpha<\omega_1^{\omega+2}\).
+\end{thm}
+
+In \cite{AtharvaRayless2026} it is proved that \(P(\alpha)\) holds for a nonzero limit ordinal \(\alpha<\omega_2\) if and only if \(\alpha<\omega_1^{\omega+2}\) or \(T_{\omega_1}\) fails, where \(T_{\omega_1}\) is the condition described after Theorem~\ref{thm:kb}, and that the graphs in (5) exist if \(T_{\omega_1}\) holds. The formulations (2), (3) and (4) are ours. The proof given here uses the ideas of \cite{AtharvaRayless2026}. From there we take, for the step from (2) to (3), the search tree, the clocks, the separation of tags, the fusion of predictors, and the choice of points by a dominating family. Universal families correspond to the map on finite sets of labels constructed there from \(T_{\omega_1}\), and the blocks of our sequences are put together in the same way, in nondecreasing order of \(\delta\). What we add is the direct way from a predictable ordinal to a universal family, without \(T_{\omega_1}\), and the construction from slaloms. The proof is shorter, since we work with one cardinal and with universal families, and it has been formalized completely.
+
+The implications (4)\(\Rightarrow\)(2) and (5)\(\Rightarrow\)(1) are clear, and (1)\(\Rightarrow\)(2) follows from Theorem~\ref{thm:answer}, since an ordinal \(\omega^\delta\) of size \(\aleph_0\) is not predictable by Theorems~\ref{thm:small}\,(b) and \ref{thm:kb}\,(a). In Section~\ref{sec:layers} we show that (3) implies (4) and (5), and in Sections~\ref{sec:clocks}--\ref{sec:selector} that (2) implies (3). If (1) fails, then \(P(\alpha)\) holds for all nonzero limit ordinals \(\alpha<\omega_2\). If (1) holds, then (5) shows that \(P(\alpha)\) fails for the limit ordinals \(\alpha\) with \(\omega_1^{\omega+2}\le\alpha<\omega_2\), and for smaller limit ordinals it holds by Corollary~\ref{cor:ch}.
+
+Before we give the proofs we state what is known about the condition (3). Let \(\dn\) be the least size of a dominating family in \({}^\omega\omega\), and let \(\mathcal N\) be the ideal of null sets of reals. A \emph{slalom} is a map \(S\) on \(\omega\) such that \(S(n)\) is a set of at most \(n+1\) natural numbers for every \(n\).
+
+\begin{thm}\label{thm:bounds}\leavevmode
+\begin{enumerate}[label=(\alph*)]
+\item Suppose that there is a set of \(\aleph_1\) slaloms such that for every \(x\in{}^\omega\omega\) there is one of them, \(S\), with \(x(n)\in S(n)\) for all \(n\). Then there is a universal family at \(\omega_1\). By a theorem of Bartoszy\'nski \cite{Bartoszynski1984} the hypothesis holds if and only if \(\operatorname{cof}(\mathcal N)=\aleph_1\).
+\item {\rm(Atharva)} Let \(\kappa\) be regular uncountable. If some \(b\) with \(0<|b|\le\kappa\) is predictable at \(\kappa\), then \(\dn\le\kappa\). In particular \(P(\alpha)\) holds for every nonzero limit ordinal \(\alpha\) with \(|\alpha|<\dn\).
+\end{enumerate}
+\end{thm}
+
+So \(P(\alpha)\) fails for all limit ordinals \(\alpha\) with \(\omega_1^{\omega+2}\le\alpha<\omega_2\) if \(\operatorname{cof}(\mathcal N)=\aleph_1\). The hypothesis \(\operatorname{cof}(\mathcal N)=\aleph_1\) is consistent with \(2^{\aleph_0}=\aleph_2\), and holds for instance in the Sacks model, see \cite{Blass2010}. In the other direction the statements of Theorem~\ref{thm:onebit} imply \(\dn=\aleph_1\), and also \(\operatorname{cov}(\mathcal N)=\aleph_1\) by the theorem of Atharva \cite{AtharvaNull2026} quoted after Theorem~\ref{thm:small}. So \(\dn=\aleph_1\) is not sufficient for them, since \(\dn=\aleph_1<\operatorname{cov}(\mathcal N)\) in the random model. Part (b) is an immediate consequence of results in \cite{AtharvaRayless2026}. For \(\alpha=\omega_1^{\omega+2}\) it is the theorem of Larson
+\cite{Larson1986}. The hypothesis there is that there is no scale of type \(\omega_1\), and this is equivalent to \(\dn>\aleph_1\): from a dominating family of size \(\aleph_1\) one obtains a scale of type \(\omega_1\) by recursion, since countably many functions have a common bound modulo finite sets. We have not found (a) in the literature. We do not know a combinatorial description of the exact condition in terms of cardinal characteristics.
+
+\subsection{Set mappings on ordinals below \texorpdfstring{\(\omega_2\)}{omega2}}\label{sec:layers}
+
+The following is Theorem~3 of \cite{EHM1970} in a different formulation.
+
+\begin{lem}[Erd\H os, Hajnal, Milner]\label{lem:layers}
+For every \(\beta<\omega_2\) there is \(F:\beta\to[\omega_1]^{<\omega}\) such that \(\otp\{y<\beta:i\notin F(y)\}<\omega_1^{\omega+2}\) for every \(i<\omega_1\).
+\end{lem}
+\begin{proof}
+As \(\beta\le\omega_1^\beta\), it suffices to consider \(\beta=\omega_1^a\) with \(a<\omega_2\), and we use induction on \(a\). Let \(F(0)=\varnothing\) if \(a=0\). Let \(a>0\) and write \(\omega_1^a\) as the sum of \(\mu\le\omega_1\) consecutive intervals \(I_\nu\) of types \(\omega_1^{a_\nu}\), \(a_\nu<a\), as in the proof of Lemma~\ref{lem:ascent}. Let \(F_\nu\) be as in the lemma for \(\omega_1^{a_\nu}\). For \(\nu<\mu\) let \(h_\nu:\nu\to\omega\) be injective. Then \(\|h_\nu\|\ge a_\nu\). For infinite \(\nu\) this was shown in the proof of Corollary~\ref{cor:ch}, and for finite \(\nu\) it is trivial, since then \(g<^*f\) holds for all \(f\) and \(g\).
+So Lemma~\ref{lem:ascent} gives \(E_\nu:\omega_1^{a_\nu}\to[\nu]^{<\omega}\) such that for \(i<\nu\) the points omitting \(i\) form a set of type less than \(\omega_1^\omega\). Identify \(I_\nu\) with \(\omega_1^{a_\nu}\) and put \(F(x)=E_\nu(x)\cup(F_\nu(x)\setminus\nu)\) for \(x\in I_\nu\). Fix \(i<\omega_1\). By \ref{F5} the points omitting \(i\) in the intervals \(I_\nu\) with \(\nu>i\) form a set of type at most \(\omega_1^{\omega+1}\), and those in the countably many intervals with \(\nu\le i\) form a set of type less than \(\omega_1^{\omega+2}\). The sum of these two types, in either order, is less than \(\omega_1^{\omega+2}\).
+\end{proof}
+
+\begin{proof}[Proof of {\rm(3)\(\Rightarrow\)(4),(5)} in Theorem~\ref{thm:onebit}]
+Let \(W\) be a universal family at \(\omega_1\), let \(0<\beta<\omega_2\), and take \(F\) from Lemma~\ref{lem:layers}. The sequences \(w(y)=W(F(y))\), \(y<\beta\), satisfy \ref{P1}, and if \(i\) is as in \ref{U2} for a predictor \(g\), then \(i\notin F(y)\) for all \(y\) such that \(w(y)\) evades \(g\). So \(\{y<\beta:w(y)\text{ evades }g\}\) has type less than \(\omega_1^{\omega+2}\) for every \(g\). If \(\beta\ge\omega_1^{\omega+2}\), then \(\beta\) is predictable at \(\omega_1\). Smaller ordinals are not, by Proposition~\ref{prop:least}. This proves (4). By Theorem~\ref{thm:kb}\,(a) with \(\tau=\omega_1^{\omega+2}\) there is a graph as in (5) on \(\beta\).
+\end{proof}
+
+\subsection{Slaloms}
+
+\begin{proof}[Proof of Theorem~\ref{thm:bounds}\,{\rm(a)}]
+Let \(\mathcal S\) be a set of slaloms as in the hypothesis. We first define finite sequences \(V_S(n)\) of length \(n+1\) of natural numbers, for \(S\in\mathcal S\) and \(n<\omega\), such that for every sequence \((g_n)_{n<\omega}\) of predictors on \(\omega\) there is \(S\in\mathcal S\) such that \(V_S(n)\) evades \(g_n\) for no \(n\).
+
+Consider pairs \((K,p)\) of the following kind: \(K=(K_0,\dots,K_n)\) is a sequence of natural numbers, and \(p\) is a function on the finite set of all \(\langle v_0,\dots,v_{i-1}\rangle\) with \(i\le n\) and \(v_l\le K_l\) for \(l<i\), such that \(p(v)\le K_i\) for all \(v\) of length \(i\) in its domain. Code these pairs by natural numbers. Fix \(S\) and \(n\). The set \(S(n)\) contains codes of at most \(n+1\) such pairs. We define \(V_S(n)=\langle a_0,\dots,a_n\rangle\) as follows. At step \(i\le n\) choose among these pairs that have not been used before one for which
+\(K_i\) is minimal (the one with the least code, if there are several), and let \(a_i=p(\langle a_0,\dots,a_{i-1}\rangle)\). If no pair is left, let \(a_i=0\). For every pair \((K,p)\) that has not been used before step \(i\) we have \(a_l\le K_l\) for all \(l<i\), by the choice of the pairs. So the arguments belong to the domains of the functions. Every pair with code in \(S(n)\) is used at some step.
+
+Let \((g_n)\) be given. For each \(n\) there is a pair \((K^n,p_n)\) such that \(p_n\) is a restriction of \(g_n\): choose \(K^n_0,\dots,K^n_n\) successively. There is \(S\in\mathcal S\) such that the code of \((K^n,p_n)\) belongs to \(S(n)\) for all \(n\). If \((K^n,p_n)\) is used at step \(i\), then \(a_i=g_n(\langle a_0,\dots,a_{i-1}\rangle)\), and \(V_S(n)\) does not evade \(g_n\).
+
+Now let \(Z\) be the set of all pairs \((\delta,S)\) where \(\delta<\omega_1\) is a nonzero limit ordinal and \(S\in\mathcal S\). For every such \(\delta\) fix bijections \(e_\delta:\omega\to\delta\) and \(E_\delta:\omega\to\seq\delta\), and let \(e_\delta[v]\) be obtained from \(v\in\seq\omega\) by applying \(e_\delta\) to every term. Let \(H\subseteq Z\) be finite, \(H=\{(\delta_1,S_1),\dots,(\delta_m,S_m)\}\) with \(\delta_1\le\dots\le\delta_m\), listed by a fixed rule if there are equalities. Put \(W(H)=s_m\), where \(s_0=\langle m\rangle\) and
+\[
+   s_j=s_{j-1}\cat\langle n_j\rangle\cat e_{\delta_j}[V_{S_j}(n_j)]\qquad\text{with }E_{\delta_j}(n_j)=s_{j-1}.
+\]
+This makes sense, since all terms of \(s_{j-1}\) are less than \(\delta_j\). As \(|Z|=\aleph_1\), we may identify \(Z\) with \(\omega_1\), and we show that \(W\) is a universal family. The first term of \(W(H)\) is the number of blocks, and the first term of each block determines its length. This gives \ref{U1}. Let \(g\) be a predictor on \(\omega_1\). There is a limit ordinal \(\delta\) with \(0<\delta<\omega_1\) and \(g[\seq\delta]\subseteq\delta\). Let
+\(g_n(v)=e_\delta^{-1}(g(E_\delta(n)\cat\langle n\rangle\cat e_\delta[v]))\) for \(v\in\seq\omega\), and choose \(S\) for these predictors. If \((\delta,S)=(\delta_j,S_j)\in H\), then \(V_S(n_j)\) does not evade \(g_{n_j}\), and hence \(s_j\) and \(W(H)\) do not evade \(g\).
+
+For the last statement, \(\operatorname{cof}(\mathcal N)\) is the least size of a set of slaloms such that for every \(x\in{}^\omega\omega\) one of them satisfies \(x(n)\in S(n)\) for all but finitely many \(n\) \cite{Bartoszynski1984}, see \cite{Blass2010}. No countable set of slaloms has this property, by a diagonal argument. We can replace finitely many of the sets \(S(n)\) by arbitrary singletons without increasing the size of an infinite family.
+\end{proof}
+
+\subsection{Clocks}\label{sec:clocks}
+
+In this and the next subsection \(\kappa\) is a regular uncountable cardinal, and \(X\) is a well-ordered set of type \(\omega^\eta\) with \(|X|\le\kappa\). A subset of \(X\) is \emph{full} if it has type \(\omega^\eta\), and \emph{null} otherwise. By \ref{F1} a finite union of null sets is null. A \emph{clock} on \(X\) is a function \(a:X\to\omega\). It is \emph{unbounded} if \(\{a\le n\}=\{x\in X:a(x)\le n\}\) is null for all \(n\). For clocks \(a,b\) let \(a\ll b\) mean that \(\{b\le h\circ a\}\) is null for every \(h:\omega\to\omega\). Then \(b\) is unbounded, as we see with constant functions \(h\). These properties remain true for the restrictions to a full subset of \(X\).
+
+Let \(\eta>0\). The \emph{children} of \(X\) are its \(\omega\) consecutive blocks of type \(\omega^\xi\) if \(\eta=\xi+1\), and its initial segments of types \(\omega^\xi\), \(\xi<\eta\), if \(\eta\) is a limit. The key of a child is its number in the first case and \(\xi\) in the second case. If a subset of \(X\) is null, it is null in all children with sufficiently large key. If it is full in children with arbitrarily large keys, it is full.
+
+\begin{lem}\label{lem:intervals}
+Let \(a\) be an unbounded clock on \(X\). There is a set \(M\) of at most \(\kappa\) functions from \(\omega\) to \(\omega\) with the following property. If \(E\subseteq\omega\) and for every \(m\in M\) there is \(n<\omega\) with \((n,m(n)]\subseteq E\), then \(\{x:a(x)\in E\}\) is full.
+\end{lem}
+\begin{proof}
+We use induction on \(\eta\). There is no unbounded clock if \(\eta=0\). Let \(\eta>0\). If \(a\) is unbounded on children with arbitrarily large keys, let \(M\) be the union of the sets obtained for all these children. Otherwise there is a key \(c_0\) such that for every child with key at least \(c_0\) some set \(\{a\le k\}\) is full in it. For every key \(c\ge c_0\) and \(n<\omega\) there is a child \(Y\) with key at least \(c\) in which \(\{a\le n\}\) is null. Choose \(m_c(n)\) such that \(\{a\le m_c(n)\}\) is full in \(Y\). Then \(\{n<a\le m_c(n)\}\) is full in \(Y\). Let \(M\) be the set of all
+\(m_c\), \(c\ge c_0\). If \(E\) is as in the lemma, then \(\{x:a(x)\in E\}\) is full in a child with key at least \(c\), for every \(c\ge c_0\).
+\end{proof}
+
+\begin{lem}\label{lem:witness}
+Assume \(\dn>\kappa\). For \(i\) in a set of size at most \(\kappa\) let \(a_i,b_i\) be clocks on \(X_i\), where \(X_i\) has some type \(\omega^{\eta_i}\) and size at most \(\kappa\). Suppose that \(a_i\) is unbounded and \(a_i\ll b_i\) fails for all \(i\). Then there is a nondecreasing \(h:\omega\to\omega\) such that \(\{b_i\le h\circ a_i\}\) is full in \(X_i\) for all \(i\).
+\end{lem}
+\begin{proof}
+For every \(i\) there is a nondecreasing \(h_i\) such that \(X'_i=\{b_i\le h_i\circ a_i\}\) is full in \(X_i\). Let \(M_i\) be as in Lemma~\ref{lem:intervals} for the restriction of \(a_i\) to \(X'_i\). Since \(\dn>\kappa\), there is a nondecreasing \(h\) such that for all \(i\) and \(m\in M_i\) there is \(n\) with \(h_i(m(n))\le h(n)\). Then \((n,m(n)]\subseteq E_i=\{k:h_i(k)\le h(k)\}\), because the functions are nondecreasing. So \(a_i(x)\in E_i\) for all \(x\) in a full subset of \(X'_i\), and there \(b_i(x)\le h_i(a_i(x))\le h(a_i(x))\).
+\end{proof}
+
+\begin{lem}\label{lem:chains}
+Assume \(\dn>\kappa\) and \(|\omega^\eta|\le\kappa\). There is \(p<\omega\) such that there are no clocks \(a_0\le a_1\le\dots\le a_p\) (pointwise) on a set of type \(\omega^\eta\) with \(a_i\ll a_{i+1}\) for all \(i<p\).
+\end{lem}
+\begin{proof}
+We use induction on \(\eta\). For \(\eta=0\) let \(p=1\) and use constant functions \(h\). Let \(\eta=1\) and suppose that \(a_0\ll a_1\ll a_2\). Then \(a_1\) is finite-to-one, and \(h(n)=\max\{a_2(x):a_1(x)\le n\}\) satisfies \(a_2\le h\circ a_1\). So we can take \(p=2\).
+
+\emph{Let \(\eta>1\) and \(\zeta+\eta=\eta\) for all \(\zeta<\eta\).} We show that \(p=3\) is sufficient. Suppose that \(a_0\ll a_1\ll a_2\ll a_3\), and let \(U_i=\{a_1\le i\}\) and \(V_i=\{a_2\le i\}\). These sets are null. If the types of the sets \(V_i\) are unbounded in \(\omega^\eta\), choose \(\zeta_i<\eta\) such that \(U_i\) and \(V_i\) have types less than \(\omega^{\zeta_i}\), and \(g(i)\) such that the type of \(V_{g(i)}\) is at least \(\omega^{\zeta_i}\). Then \(V_{g(i)}\setminus U_i\) has type at least \(\omega^{\zeta_i}\). For \(h(t)=\max(\{0\}\cup\{g(i):i<t\})\) and \(x\in V_{g(i)}\setminus U_i\) we have
+\(a_1(x)>i\) and \(a_2(x)\le g(i)\le h(a_1(x))\). So \(\{a_2\le h\circ a_1\}\) has type at least \(\sup_i\omega^{\zeta_i}=\omega^\eta\), against \(a_1\ll a_2\). Otherwise there is \(\zeta<\eta\) such that all \(V_i\) have types less than \(\omega^\zeta\), since \(\eta\) is a limit ordinal. As \(\omega^\eta=\omega^\zeta\cdot\omega^\eta\), we can divide \(X\) into consecutive blocks \(B_z\), \(z<\omega^\eta\), of type \(\omega^\zeta\). For \(z<\omega^\eta\) and \(k<\omega\) choose \(x(z,k)\in B_z\) with \(a_2(x(z,k))\ge k\). Since \(\dn>\kappa\), there is a nondecreasing \(h\)
+such that for every \(z\) there is \(k\) with \(a_3(x(z,k))\le h(k)\le h(a_2(x(z,k)))\). So \(\{a_3\le h\circ a_2\}\) meets every block and is full, against \(a_2\ll a_3\).
+
+\emph{Otherwise \(\eta=\zeta+\eta'\) with \(\zeta,\eta'<\eta\).} Let \(P\) and \(Q\) be as in the lemma for \(\zeta\) and \(\eta'\). We show that \(p=P+Q\) is sufficient. Divide \(X\) into consecutive blocks \(B_z\), \(z<\omega^{\eta'}\), of type \(\omega^\zeta\), and suppose that there is a sequence \(a_0,\dots,a_{P+Q}\) as in the lemma. Let \(Z\) be the set of all \(z\) such that \(a_Q\) is unbounded on \(B_z\).
+
+Suppose first that \(Z\) is full in \(\omega^{\eta'}\). For \(z\in Z\) the clocks \(a_Q,\dots,a_{Q+P}\) are all unbounded on \(B_z\), and by the choice of \(P\) there is \(j\) with \(Q\le j<Q+P\) such that \(a_j\ll a_{j+1}\) fails on \(B_z\). By \ref{F1} we may assume that \(j\) is the same for all \(z\) in a full set \(Z'\subseteq Z\). By Lemma~\ref{lem:witness} there is one \(h\) such that \(\{a_{j+1}\le h\circ a_j\}\) is full in \(B_z\) for all \(z\in Z'\). By \ref{F3} it is full in \(X\), a contradiction.
+
+Now suppose that \(Z\) is null. For \(z\notin Z\) some set \(\{a_Q\le n\}\) is full in \(B_z\), and on this set \(a_0,\dots,a_Q\) have values at most \(n\). So there is a full subset \(B'_z\) of \(B_z\) on which each \(a_j\), \(j\le Q\), has a constant value \(m_j(z)\). By the choice of \(Q\) there are \(j<Q\) and \(h\) such that the set of all \(z\notin Z\) with \(m_{j+1}(z)\le h(m_j(z))\) is full in \(\omega^{\eta'}\). For these \(z\) we have \(a_{j+1}\le h\circ a_j\) on \(B'_z\). By \ref{F3} \(\{a_{j+1}\le h\circ a_j\}\) is full in \(X\), a contradiction.
+\end{proof}
+
+\subsection{Pools and domination}
+
+In this subsection a subset of \(\kappa\) is called \emph{small} if it has size less than \(\kappa\).
+
+\begin{lem}\label{lem:pools}
+Let \(\eta>0\) and let \(F:X\to\mathcal P(\kappa)\) be such that \(\{x\in X:F(x)\not\subseteq C\}\) is full for every small \(C\subseteq\kappa\). There are a set \(Q\) of size at most \(\kappa\), sets \(I_q\subseteq X\), ordinals \(\xi_q<\eta\) and pairwise disjoint sets \(J_q\subseteq\kappa\) for \(q\in Q\) such that
+\begin{enumerate}[label=(\roman*)]
+\item \(\otp\{x\in I_q:F(x)\cap J_q\ne\varnothing\}\ge\omega^{\xi_q}\) for all \(q\in Q\), and
+\item every \(G\subseteq X\) with \(\otp(G\cap I_q)\ge\omega^{\xi_q}\) for all \(q\in Q\) is full.
+\end{enumerate}
+\end{lem}
+\begin{proof}
+For \(J\subseteq\kappa\) let \(X[J]=\{x\in X:F(x)\cap J\ne\varnothing\}\). We consider properties of subsets of \(\kappa\) that are inherited by larger sets. Such a property is \emph{forced} if for every small \(C\) there is a small \(G\) disjoint from \(C\) that has the property. Given at most \(\kappa\) forced properties, we can choose pairwise disjoint small sets, one for each property, that have the respective properties, by a recursion of length at most \(\kappa\).
+
+Call \(S\subseteq X\) \emph{robust at \(\xi\)} if \(\otp\{x\in S:F(x)\not\subseteq C\}\ge\omega^\xi\) for all small \(C\). By hypothesis \(X\) is robust at \(\eta\).
+
+\emph{Claim 1. Let \(S\) be robust at \(\zeta+1\). There is \(S'\subseteq S\) such that for all \(e\in S'\) one of the following holds.
+\begin{enumerate}[label=(\Alph*),topsep=1pt]
+\item There is \(e'>e\) in \(S'\) such that \(S'\cap[e,e')\) is robust at \(\zeta\).
+\item The property ``\(\otp(S'\cap[e,e')\cap X[G])\ge\omega^\zeta\) for some \(e'>e\) in \(S'\)'' of \(G\subseteq\kappa\) is forced.
+\end{enumerate}}
+Let \(S'\) be the shortest initial segment of \(S\) that is robust at \(\zeta+1\). Let \(e\in S'\). Then \(S'\cap[e,\infty)\) is robust at \(\zeta+1\): there is a small \(C_e\) such that the set of all \(x\in S'\) with \(x<e\) and \(F(x)\not\subseteq C_e\) has type less than \(\omega^{\zeta+1}\), and for every small \(C\) we can apply \ref{F1} to \(\{x\in S':F(x)\not\subseteq C\cup C_e\}\). Suppose that (A) fails for \(e\), and let \(C\) be small. The set of all \(x\in S'\cap[e,\infty)\) with \(F(x)\not\subseteq C\) has type at least \(\omega^{\zeta+1}\). So it has an element \(e'\) with at least \(\omega^\zeta\) predecessors in it.
+Since \(S'\cap[e,e')\) is not robust at \(\zeta\), there is a small \(D\) such that the set of all \(x\in S'\cap[e,e')\) with \(F(x)\not\subseteq D\) has type less than \(\omega^\zeta\). By \ref{F1} the set of all \(x\in S'\cap[e,e')\) with \(F(x)\not\subseteq C\) and \(F(x)\subseteq D\) has type at least \(\omega^\zeta\). It is contained in \(X[D\setminus C]\). So \(G=D\setminus C\) has the property in (B) and is disjoint from \(C\).
+
+\emph{Claim 2. If \(S\) is robust at \(\xi\le\eta\), there are at most \(\kappa\) forced properties such that \(\otp(S\cap X[J])\ge\omega^\xi\) for every \(J\) that has all of them.} We use induction on \(\xi\). For \(\xi=0\) we take the property \(S\cap X[J]\ne\varnothing\). It is forced: given \(C\) there is \(x\in S\) with \(F(x)\not\subseteq C\), and we take a point of \(F(x)\setminus C\). For a limit ordinal \(\xi\) take the properties for all \(\zeta<\xi\). Let \(\xi=\zeta+1\) and take \(S'\) from Claim 1. For each \(e\in S'\) in case (A) choose \(e'\) and take the properties obtained from the induction hypothesis for \(S'\cap[e,e')\). In case (B) take the property
+stated there. If \(J\) has all these properties, then for every \(e\in S'\) there is \(e'>e\) in \(S'\) such that \(\otp(S'\cap[e,e')\cap X[J])\ge\omega^\zeta\). By iteration \(\otp(S\cap X[J])\ge\omega^\zeta\cdot\omega\).
+
+\emph{Conclusion.} If \(\eta\) is a limit ordinal, let \(Q=\eta\), \(I_q=X\) and \(\xi_q=q\). Take the forced properties of Claim 2 for \(X\) and each \(q<\eta\), choose pairwise disjoint sets for all of them, and let \(J_q\) be the union of the sets chosen for \(q\). If \(\eta=\zeta+1\), take \(S'\) from Claim 1 for \(S=X\), and let \(Q=S'\) and \(\xi_e=\zeta\) for \(e\in Q\). In case (A) let \(I_e=S'\cap[e,e')\) and use the forced properties of Claim 2 for this set and \(\zeta\). In case (B) use the property stated there. Again choose pairwise disjoint sets for all these properties, and let \(J_e\) be the union of the sets chosen
+for \(e\). In case (B) let \(I_e=S'\cap[e,e')\), where \(e'\) is as in (B) for \(G=J_e\). Then (i) holds, and (ii) follows by iterating \(e\mapsto e'\).
+\end{proof}
+
+\begin{prop}\label{prop:domination}
+Assume \(\dn>\kappa\) and \(|\omega^\eta|\le\kappa\). For all \(w(x)\in\seq\kappa\), \(x\in X\), there is a predictor \(g\) on \(\kappa\) such that \(\{x\in X:w(x)\text{ evades }g\}\) is full.
+\end{prop}
+\begin{proof}
+Suppose that this is false, and let \(\eta\) be the least ordinal for which it fails. Let \(w(x)\), \(x\in X\), be a counterexample. Then \(\eta>0\), since every finite sequence evades some predictor with constant value.
+
+Fix a map \(a\mapsto(t_a,m_a)\) of \(\kappa\) onto the set of all pairs of an ordinal \(t_a<\kappa\), the \emph{tag} of \(a\), and a finite partial function \(m_a\) from \(\kappa\) to \(\kappa\), the \emph{table} of \(a\). The tags of a sequence are the tags of its terms. For \(t:\seq\kappa\to\kappa\) we say that \(t\) \emph{occurs} in \(v\in\seq\kappa\) at \(j\) if the tag of \(v(j)\) is \(t(v\res j)\). Let \(F_t(x)\) be the set of the tags of \(w(x)\res j\) for the least \(j\) at which \(t\) occurs in \(w(x)\), and \(F_t(x)=\kappa\) if there is no such \(j\).
+
+\emph{Step 1. There is \(t\) such that \(\{x:F_t(x)\not\subseteq C\}\) is full for every small \(C\).} Suppose that this is not true for any constant function \(t\). For every \(a<\kappa\) there is a small \(C_a\) such that, for all \(x\) outside a null set, the tag \(a\) occurs in \(w(x)\) and all tags before its first occurrence belong to \(C_a\). Fix \(\pi:\kappa\to\omega\) such that all sets \(\pi^{-1}(n)\) have size \(\kappa\). Let \(\Delta\) be the set of all \(\delta<\kappa\) such that \(C_a\subseteq\delta\) for all \(a<\delta\) and \(\pi\) takes every value on \(\delta\). This set is unbounded in \(\kappa\): since \(\kappa\) is regular and uncountable, the ordinals \(\delta\) with the first property are unbounded, and \(\pi\) takes every value on all sufficiently large \(\delta\).
+The \emph{\(\delta\)-part} of a sequence is its longest initial segment all of whose tags are less than \(\delta\). Let \(c_\delta(s)\) be the maximum of \(0\) and all \(\pi(\sigma)\), where \(\sigma\) is a tag of the \(\delta\)-part of \(s\), and put \(c_\delta(x)=c_\delta(w(x))\).
+
+If \(\delta<\delta'\), then \(c_\delta\le c_{\delta'}\). For \(\delta\in\Delta\) the clock \(c_\delta\) is unbounded: given \(n\), choose \(a<\delta\) with \(\pi(a)>n\). For all \(x\) outside a null set, \(a\) is a tag of the \(\delta\)-part of \(w(x)\). By Lemma~\ref{lem:chains} there is \(\delta\in\Delta\) such that \(c_\delta\ll c_{\delta'}\) holds for no \(\delta'>\delta\) in \(\Delta\). By Lemma~\ref{lem:witness} there is a nondecreasing \(h\) such that \(\{c_{\delta'}\le h\circ c_\delta\}\) is full for all \(\delta'>\delta\) in \(\Delta\). Choose \(r_n\in\kappa\setminus\delta\) with \(\pi(r_n)=h(n)+1\), and let \(t(s)=r_n\) for \(n=c_\delta(s)\).
+
+Let \(C\) be small, and choose \(\delta'>\delta\) in \(\Delta\) with \(C\cup\{r_n:n<\omega\}\subseteq\delta'\). We show that \(F_t(x)\not\subseteq C\) if \(c_{\delta'}(x)\le h(c_\delta(x))\). Suppose that \(F_t(x)\subseteq C\). Then \(t\) occurs in \(w(x)\). Let \(j\) be the first place, \(s=w(x)\res j\) and \(n=c_\delta(s)\). The tag of \(w(x)(j)\) is \(r_n\ge\delta\). So \(w(x)\) and \(s\) have the same \(\delta\)-part, and \(c_\delta(x)=n\). The tags of \(s\) and \(r_n\) are less than \(\delta'\). Hence \(c_{\delta'}(x)\ge\pi(r_n)>h(n)=h(c_\delta(x))\).
+
+\emph{Step 2. A predictor.} Fix \(t\) as in Step 1 and apply Lemma~\ref{lem:pools} to \(F=F_t\). For \(q\in Q\) let \(X_q\subseteq\{x\in I_q:F_t(x)\cap J_q\ne\varnothing\}\) have type \(\omega^{\xi_q}\). For \(s\in\seq\kappa\) let \(R_q(s)\) be the sequence of the same length whose \(j\)-th term is \(m_{s(j)}(\sigma)\), where \(\sigma\) is the first tag of \(s\res j\) that belongs to \(J_q\), and \(0\) if there is no such tag or if \(m_{s(j)}(\sigma)\) is not defined. Then \(R_q(s\res j)=R_q(s)\res j\). As \(\xi_q<\eta\), there is a predictor \(g_q\) such that
+\(Y_q=\{x\in X_q:R_q(w(x))\text{ evades }g_q\}\) has type \(\omega^{\xi_q}\). For \(s\in\seq\kappa\) let \(g(s)\) be an ordinal \(a<\kappa\) with \(t_a=t(s)\) such that \(m_a(\sigma)=g_q(R_q(s))\) for all \(q\in Q\) and all tags \(\sigma\) of \(s\) with \(\sigma\in J_q\). It exists, since the sets \(J_q\) are pairwise disjoint and \(s\) has finitely many tags.
+
+We show that \(w(x)\) evades \(g\) if \(x\in Y_q\). Suppose that \(w(x)(j)=g(s)\) with \(s=w(x)\res j\). Then \(t\) occurs in \(w(x)\) at \(j\), so all elements of \(F_t(x)\) are tags of \(s\). As \(F_t(x)\cap J_q\ne\varnothing\), there is a first tag \(\sigma\) of \(s\) in \(J_q\), and the \(j\)-th term of \(R_q(w(x))\) is \(m_{g(s)}(\sigma)=g_q(R_q(s))=g_q(R_q(w(x))\res j)\). So \(R_q(w(x))\) does not evade \(g_q\), a contradiction. Hence \(\{x:w(x)\text{ evades }g\}\) contains \(Y_q\subseteq I_q\) for all \(q\in Q\), and it is full by Lemma~\ref{lem:pools}. This contradicts the choice of \(w\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:bounds}\,{\rm(b)}]
+Let \(b\) be predictable at \(\kappa\) and \(|b|\le\kappa\). By Corollary~\ref{cor:shift} \(P(\kappa\cdot b)\) fails. The terms of the Cantor normal form of \(\kappa\cdot b\) are \(\kappa\cdot\omega^\gamma\) for the terms \(\omega^\gamma\) of that of \(b\), so by Lemma~\ref{lem:sums} \(P(\kappa\cdot\omega^\gamma)\) fails for one of them. By Corollary~\ref{cor:shift} \(\omega^\gamma\) is predictable at \(\kappa\), and Proposition~\ref{prop:domination} gives \(\dn\le\kappa\).
+
+Now let \(\alpha\) be a nonzero limit ordinal for which \(P(\alpha)\) fails. By Theorem~\ref{thm:answer} some term \(\omega^\delta\) is predictable at \(\mu=|\omega^\delta|\le|\alpha|\), and \(P(\omega^\delta)\) fails by Theorem~\ref{thm:kb}\,(a). So \(\mu\) is uncountable and regular by Theorems~\ref{thm:small}\,(b) and \ref{thm:singular}, and \(\dn\le\mu\le|\alpha|\).
+\end{proof}
+
+\subsection{The selector}\label{sec:selector}
+
+\begin{proof}[Proof of {\rm(2)\(\Rightarrow\)(3)} in Theorem~\ref{thm:onebit}]
+Let \(b\) with \(0<b<\omega_2\) be predictable at \(\omega_1\). As in the preceding proof, \(\dn=\aleph_1\), and some ordinal \(\omega^\eta<\omega_2\) is predictable at \(\omega_1\). By Lemma~\ref{lem:finitepower} \(\eta>0\). Put \(X=\omega^\eta\) and let \(w(x)\), \(x\in X\), be as in Definition~\ref{def:predictable}. There is a set \(\mathcal U\) of \(\aleph_1\) functions from \(\omega\) to \(\omega\) such that every \(f\in{}^\omega\omega\) satisfies \(f(n)\le u(n)\) for all \(n\), for some \(u\in\mathcal U\).
+
+\emph{The search tree.} We use the children of Section~\ref{sec:clocks}. Starting with \(X\) we pass from a set of type \(\omega^\xi\) with \(\xi>0\) to one of its children. After finitely many steps we arrive at a set with one element. A \emph{node} is a finite sequence of sets that begins with \(X\) and in which every set is a child of the preceding one. We identify it with its last set if no confusion is possible. For every node with more than one element fix a map of \(\omega_1\) onto the set of keys of its children, and call the arguments \emph{addresses}. A \emph{history} of a node is a sequence in \(\seq{\omega_1}\) of addresses that lead to it. A node can have several histories, but a history determines the node.
+
+For every limit ordinal \(\delta\) with \(0<\delta<\omega_1\) fix bijections \(e_\delta:\omega\to\delta\) and \(E_\delta:\omega\to\seq\delta\), and fix an injection \(\iota:\omega\times\seq\omega\to\omega\). For \(\delta\), \(u\in\mathcal U\) and \(n<\omega\) we define a descent in the tree. At step \(j\), if the present node has more than one element, let \(k_j=u(\iota(n,\langle k_0,\dots,k_{j-1}\rangle))\), and choose among the addresses \(e_\delta(0),\dots,e_\delta(k_j)\) the first one, in this order, whose child has the largest key. Let \(x(\delta,u,n)\) be the point in which the descent ends.
+
+Let \(D\) be the set of all limit ordinals \(\delta\) with \(0<\delta<\omega_1\) such that \(w(x)\in\seq\delta\) whenever \(\{x\}\) is a node with a history in \(\seq\delta\). This set is closed and unbounded in \(\omega_1\). In particular \(w(x(\delta,u,n))\in\seq\delta\) if \(\delta\in D\).
+
+\emph{Claim. Let \(A_s\subseteq X\) be null for every \(s\in\seq{\omega_1}\). There are \(\delta\in D\) and \(u\in\mathcal U\) such that \(x(\delta,u,n)\notin A_{E_\delta(n)}\) for all \(n<\omega\).} If \(p\) is a history of a node with more than one element in which \(A_s\) is null, let \(a_s(p)\) be an address such that \(A_s\) is null in all children whose key is at least the key of \(a_s(p)\). Otherwise let \(a_s(p)=0\). There is \(\delta\in D\) such that \(a_s(p)<\delta\) for all \(s,p\in\seq\delta\). We define \(f:\omega\to\omega\). Let \(n<\omega\) and \(\langle k_0,\dots,k_{j-1}\rangle\in\seq\omega\). Carry out \(j\) steps of the descent for \(\delta\) and \(n\) with these numbers.
+If this is possible and leads to a node with more than one element and history \(p\), let \(f(\iota(n,\langle k_0,\dots,k_{j-1}\rangle))\) be the \(k\) with \(e_\delta(k)=a_s(p)\) for \(s=E_\delta(n)\). Let \(f\) have the value \(0\) elsewhere. Choose \(u\in\mathcal U\) with \(f(n)\le u(n)\) for all \(n\). In the descent for \(\delta\), \(u\) and \(n\) the set \(A_s\), \(s=E_\delta(n)\), is null in every node that is reached. This is true for \(X\), and if it is true for a node with history \(p\), then \(a_s(p)\) is one of the addresses among which the next one is chosen, so the next key is at least the key of \(a_s(p)\). At the end \(A_s\) is null in \(\{x(\delta,u,n)\}\), that is, \(x(\delta,u,n)\notin A_s\).
+
+\emph{The universal family.} For \(v=\langle v_0,\dots,v_{l-1}\rangle\) let \(\hat v=\langle1,v_0,1,v_1,\dots,1,v_{l-1},0\rangle\). Let \(H\subseteq D\times\mathcal U\) be finite, \(H=\{(\delta_1,u_1),\dots,(\delta_m,u_m)\}\) with \(\delta_1\le\dots\le\delta_m\), listed by a fixed rule if there are equalities. Put \(W(H)=s_m\), where \(s_0=\langle m\rangle\) and
+\[
+   s_j=s_{j-1}\cat\hat v_j,\qquad v_j=w(x(\delta_j,u_j,n_j))\quad\text{with }E_{\delta_j}(n_j)=s_{j-1}.
+\]
+This makes sense, since by the choice of \(D\) all terms of \(s_{j-1}\) are less than \(\delta_j\). We identify \(D\times\mathcal U\) with \(\omega_1\) and show that \(W\) is a universal family.
+
+Suppose that all finite initial segments of \(f:\omega\to\omega_1\) are initial segments of sequences \(W(H)\). The number \(f(0)\) is the number of blocks. The marks \(1\) and \(0\) determine the decomposition of \(f\) into blocks. As there are at most \(f(0)\) blocks, one of them is infinite. If it is \(\langle1,v_0,1,v_1,\dots\rangle\), then every \(\langle v_0,\dots,v_{l-1}\rangle\) is an initial segment of some \(w(x)\), against \ref{P1}.
+
+Let \(g\) be a predictor on \(\omega_1\). For \(s\in\seq{\omega_1}\) let \(g_s(\langle v_0,\dots,v_{i-1}\rangle)=g(s\cat\langle1,v_0,\dots,1,v_{i-1},1\rangle)\) and \(A_s=\{x\in X:w(x)\text{ evades }g_s\}\). By \ref{P2} \(A_s\) is null. Let \((\delta,u)\) be as in the claim. If \((\delta,u)=(\delta_j,u_j)\in H\), then \(x(\delta,u,n_j)\notin A_s\) for \(s=s_{j-1}=E_\delta(n_j)\). So \(v_j\) does not evade \(g_s\), and there is \(i\) with \(v_j(i)=g_s(v_j\res i)\). This means that \(W(H)\) has the term \(g(s\cat\langle1,v_j(0),\dots,1,v_j(i-1),1\rangle)\) immediately after the initial segment \(s\cat\langle1,v_j(0),\dots,1,v_j(i-1),1\rangle\). So \(W(H)\) does not evade \(g\).
+\end{proof}

@@ -24,7 +24,7 @@ import sys
 ROOT = Path(__file__).resolve().parent.parent
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 # Numbers of negative controls. A change of the controls has to be repeated here.
-CONTROLS, TAMPER, VALIDATOR = 31, 16, 33
+CONTROLS, TAMPER, VALIDATOR = 37, 16, 33
 MUST_PASS = ("version", "export", "inventory", "kernel", "nanoda", "complete-export", "complete-kernel", "complete-nanoda", "fresh")
 MUST_FAIL = {"deny-axiom": 1, "changed-kernel": 1, "changed-nanoda": 101}
 

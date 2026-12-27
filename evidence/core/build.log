@@ -1,61 +1,80 @@
-⚠ [18250/18588] Built RaylessOrdinals.Basic (58s)
+⚠ [18250/18616] Built RaylessOrdinals.Basic (78s)
 warning: RaylessOrdinals/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [18251/18588] Ran RaylessOrdinals.Basic:irArts
+⚠ [18251/18616] Ran RaylessOrdinals.Basic:irArts
 warning: RaylessOrdinals/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [18252/18588] Built OAI.SetTheory.PartitionConsistency.Logic.Proofs (58s)
+⚠ [18252/18616] Built OAI.SetTheory.PartitionConsistency.Logic.Proofs (79s)
 warning: OAI/SetTheory/PartitionConsistency/Logic/Proofs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-✔ [18253/18588] Built RaylessOrdinals.Rank (115s)
-⚠ [18255/18588] Ran OAI.SetTheory.PartitionConsistency.Logic.Proofs:irArts
+✔ [18253/18616] Built RaylessOrdinals.Closure (74s)
+✔ [18254/18616] Built RaylessOrdinals.Rank (74s)
+✔ [18255/18616] Built RaylessOrdinals.Forest (73s)
+⚠ [18259/18616] Ran OAI.SetTheory.PartitionConsistency.Logic.Proofs:irArts
 warning: OAI/SetTheory/PartitionConsistency/Logic/Proofs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-✔ [18256/18588] Built RaylessOrdinals.Forest (115s)
-✔ [18257/18588] Built RaylessOrdinals.AscentAux (115s)
-✔ [18258/18588] Built RaylessOrdinals.CohenAux (116s)
-✔ [18259/18588] Built RaylessOrdinals.DescentAux (118s)
-✔ [18260/18588] Built RaylessOrdinals.GraphAux (118s)
-⚠ [18266/18588] Built OAI.SetTheory.PartitionConsistency.Logic.SetLanguage (142s)
+✔ [18260/18616] Built RaylessOrdinals.CohenAux (75s)
+✔ [18261/18616] Built RaylessOrdinals.DescentAux (76s)
+✔ [18262/18616] Built RaylessOrdinals.Evasion (79s)
+✔ [18263/18616] Built RaylessOrdinals.MainAux (77s)
+✔ [18264/18616] Built RaylessOrdinals.SuccessorAux (78s)
+⚠ [18265/18616] Built OAI.SetTheory.PartitionConsistency.Logic.SetLanguage (79s)
 warning: OAI/SetTheory/PartitionConsistency/Logic/SetLanguage.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [18267/18588] Ran OAI.SetTheory.PartitionConsistency.Logic.SetLanguage:irArts
+✔ [18266/18616] Built RaylessOrdinals.AscentAux (80s)
+✔ [18270/18616] Built RaylessOrdinals.Erdos (63s)
+⚠ [18275/18616] Ran OAI.SetTheory.PartitionConsistency.Logic.SetLanguage:irArts
 warning: OAI/SetTheory/PartitionConsistency/Logic/SetLanguage.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-✔ [18268/18588] Built RaylessOrdinals.MainAux (141s)
-✔ [18269/18588] Built RaylessOrdinals.SuccessorAux (141s)
-✔ [18270/18588] Built RaylessOrdinals.Erdos (139s)
-✔ [18271/18588] Built RaylessOrdinals.NoRank (140s)
-✔ [18272/18588] Built RaylessOrdinals.Jump (141s)
-✔ [18274/18588] Built RaylessOrdinals.Descent (138s)
-✔ [18280/18588] Built RaylessOrdinals.CohenAux2 (138s)
-✔ [18282/18588] Built RaylessOrdinals.Antichains (139s)
-✔ [18284/18588] Built RaylessOrdinals.SumsAux (139s)
-✔ [18286/18588] Built RaylessOrdinals.AscentAux2 (139s)
-⚠ [18288/18588] Built OAI.SetTheory.PartitionConsistency.Forcing.ForcingQuotient (139s)
+✔ [18276/18616] Built RaylessOrdinals.NoRank (63s)
+✔ [18277/18616] Built RaylessOrdinals.Antichains (62s)
+✔ [18278/18616] Built RaylessOrdinals.Jump (63s)
+✔ [18279/18616] Built RaylessOrdinals.SumsAux (63s)
+✔ [18282/18616] Built RaylessOrdinals.Descent (50s)
+✔ [18286/18616] Built RaylessOrdinals.CohenAux2 (50s)
+✔ [18287/18616] Built RaylessOrdinals.AscentAux2 (50s)
+⚠ [18288/18616] Built OAI.SetTheory.PartitionConsistency.Forcing.ForcingQuotient (51s)
 warning: OAI/SetTheory/PartitionConsistency/Forcing/ForcingQuotient.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [18289/18588] Ran OAI.SetTheory.PartitionConsistency.Forcing.ForcingQuotient:irArts
+✔ [18291/18616] Built RaylessOrdinals.Guessing (52s)
+⚠ [18293/18616] Ran OAI.SetTheory.PartitionConsistency.Forcing.ForcingQuotient:irArts
 warning: OAI/SetTheory/PartitionConsistency/Forcing/ForcingQuotient.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-✔ [18290/18588] Built RaylessOrdinals.FreeSequences (119s)
-⚠ [18292/18588] Built OAI.SetTheory.PartitionConsistency.Logic.CountableModels (118s)
+✔ [18294/18616] Built RaylessOrdinals.FreeSequences (53s)
+✔ [18295/18616] Built RaylessOrdinals.Layers (51s)
+✔ [18296/18616] Built RaylessOrdinals.Sums (53s)
+✔ [18299/18616] Built RaylessOrdinals.Clocks (54s)
+⚠ [18300/18616] Built RaylessOrdinals.Pools (53s)
+warning: RaylessOrdinals/Pools.lean:283:60: Variable name `hunc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hunc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18303/18616] Built OAI.SetTheory.PartitionConsistency.Logic.CountableModels (35s)
 warning: OAI/SetTheory/PartitionConsistency/Logic/CountableModels.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [18293/18588] Ran OAI.SetTheory.PartitionConsistency.Logic.CountableModels:irArts
-warning: OAI/SetTheory/PartitionConsistency/Logic/CountableModels.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [18294/18588] Built RaylessOrdinals.Ascent (119s)
+⚠ [18304/18616] Built RaylessOrdinals.Ascent (36s)
 warning: RaylessOrdinals/Ascent.lean:167:73: Variable name `hunc` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _hunc
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-✔ [18296/18588] Built RaylessOrdinals.Sums (120s)
-✔ [18298/18588] Built RaylessOrdinals.Graph (85s)
-✔ [18300/18588] Built RaylessOrdinals.Cohen (85s)
-✔ [18302/18588] Built RaylessOrdinals.Criterion (85s)
-⚠ [18304/18588] Built OAI.SetTheory.PartitionConsistency.Logic.Completeness (87s)
+✔ [18306/18616] Built RaylessOrdinals.Cohen (35s)
+⚠ [18309/18616] Ran OAI.SetTheory.PartitionConsistency.Logic.CountableModels:irArts
+warning: OAI/SetTheory/PartitionConsistency/Logic/CountableModels.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18310/18616] Built RaylessOrdinals.Criterion (35s)
+✔ [18312/18616] Built RaylessOrdinals.Schedule (35s)
+✔ [18314/18616] Built RaylessOrdinals.EvasionSufficient (33s)
+✔ [18316/18616] Built RaylessOrdinals.EvasionNecessary (33s)
+⚠ [18318/18616] Built OAI.SetTheory.PartitionConsistency.Logic.Completeness (33s)
 warning: OAI/SetTheory/PartitionConsistency/Logic/Completeness.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [18305/18588] Ran OAI.SetTheory.PartitionConsistency.Logic.Completeness:irArts
+⚠ [18319/18616] Ran OAI.SetTheory.PartitionConsistency.Logic.Completeness:irArts
 warning: OAI/SetTheory/PartitionConsistency/Logic/Completeness.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-✔ [18306/18588] Built RaylessOrdinals.Main (67s)
-⚠ [18308/18588] Built OAI.SetTheory.PartitionConsistency.Logic.GroundModels (66s)
+✔ [18320/18616] Built RaylessOrdinals.Domination (34s)
+✔ [18322/18616] Built RaylessOrdinals.UniversalFamily (7.7s)
+⚠ [18324/18616] Built OAI.SetTheory.PartitionConsistency.Logic.GroundModels (7.9s)
 warning: OAI/SetTheory/PartitionConsistency/Logic/GroundModels.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [18309/18588] Ran OAI.SetTheory.PartitionConsistency.Logic.GroundModels:irArts
+⚠ [18325/18616] Ran OAI.SetTheory.PartitionConsistency.Logic.GroundModels:irArts
 warning: OAI/SetTheory/PartitionConsistency/Logic/GroundModels.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [18311/18588] Built Puente.Logica (130s)
+✔ [18327/18616] Built Puente.Crudo (45s)
+✔ [18329/18616] Built Erdos1176.Proof.Sentence (45s)
+✔ [18332/18616] Built RaylessOrdinals.Main (46s)
+✔ [18334/18616] Built RaylessOrdinals.Slaloms (47s)
+✔ [18335/18616] Built RaylessOrdinals.Search (49s)
+⚠ [18338/18616] Built Puente.Logica (54s)
 warning: Puente/Logica.lean:19:8: This simp argument is unused:
   Set.mem_image
 
@@ -63,13 +82,10 @@ Hint: Omit it from the simp argument list.
   [apply] simp
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-✔ [18312/18588] Built RaylessOrdinals.Successor (130s)
-✔ [18314/18588] Built Puente.Crudo (130s)
-✔ [18317/18588] Built Erdos1176.Proof.Sentence (131s)
-✔ [18320/18588] Built RaylessOrdinals.Threshold (131s)
-✔ [18322/18588] Built RaylessOrdinals.Thinning (132s)
-✔ [18324/18588] Built RaylessOrdinals.OfficialStatement (68s)
-⚠ [18326/18588] Built Puente.Lectura (73s)
+✔ [18340/18616] Built RaylessOrdinals.Successor (50s)
+✔ [18342/18616] Built RaylessOrdinals.Threshold (53s)
+✔ [18344/18616] Built RaylessOrdinals.Thinning (54s)
+⚠ [18346/18616] Built Puente.Lectura (56s)
 warning: Puente/Lectura.lean:22:34: This simp argument is unused:
   Fin.castPred
 
@@ -84,9 +100,7 @@ Hint: Omit it from the simp argument list.
   [apply] simp [SetLanguage.nonempty, Realize, Fin.snoc, Fin.castLT]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-✔ [18328/18588] Built RaylessOrdinals.Singular (73s)
-✔ [18330/18588] Built RaylessOrdinals.Complete (68s)
-⚠ [18332/18588] Built Puente.Tipos (71s)
+⚠ [18348/18616] Built Puente.Tipos (9.0s)
 warning: Puente/Tipos.lean:27:9: Variable name `z` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
@@ -99,8 +113,8 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _a
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-✔ [18334/18588] Built RaylessOrdinals (62s)
-⚠ [18337/18588] Built Puente.Conjuntos (61s)
+✔ [18350/18616] Built RaylessOrdinals.Singular (14s)
+⚠ [18352/18616] Built Puente.Conjuntos (4.9s)
 warning: Puente/Conjuntos.lean:66:9: Variable name `x` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
@@ -113,21 +127,26 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _v
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [18339/18588] Built Puente.Funciones (38s)
+✔ [18354/18616] Built RaylessOrdinals.Complete (5.8s)
+✔ [18356/18616] Built RaylessOrdinals.Answer (6.0s)
+⚠ [18358/18616] Built Puente.Funciones (5.8s)
 warning: Puente/Funciones.lean:267:40: Variable name `hd` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _hd
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [18341/18588] Built Puente.Orden (19s)
+✔ [18360/18616] Built RaylessOrdinals.OfficialStatement (5.6s)
+✔ [18362/18616] Built RaylessOrdinals.LeastCandidates (5.8s)
+⚠ [18364/18616] Built Puente.Orden (5.3s)
 warning: Puente/Orden.lean:177:19: Variable name `hf` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _hf
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [18343/18588] Built Puente.Nombres (6.3s)
+✔ [18366/18616] Built RaylessOrdinals.Dichotomy (4.8s)
+⚠ [18368/18616] Built Puente.Nombres (5.3s)
 warning: Puente/Nombres.lean:26:12: automatically included section variable(s) unused in theorem `Puente.Df.ple`:
   [Small M P]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -164,8 +183,9 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [Small M P] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-✔ [18345/18588] Built Puente.Numeros (7.8s)
-⚠ [18347/18588] Built Puente.Extension (8.6s)
+✔ [18370/18616] Built RaylessOrdinals (4.2s)
+✔ [18373/18616] Built Puente.Numeros (6.6s)
+⚠ [18375/18616] Built Puente.Extension (7.2s)
 warning: Puente/Extension.lean:106:0: automatically included section variable(s) unused in theorem `Puente.ch_ind`:
   [Small M P]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -178,8 +198,8 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [Small M P] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-✔ [18349/18588] Built Puente.Hartogs (15s)
-⚠ [18351/18588] Built Puente.Traduccion (17s)
+✔ [18377/18616] Built Puente.Hartogs (5.5s)
+⚠ [18379/18616] Built Puente.Traduccion (6.6s)
 warning: Puente/Traduccion.lean:110:0: automatically included section variable(s) unused in theorem `Puente.env0`:
   [SetModel M]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -225,32 +245,8 @@ Note: This linter can be disabled with `set_option linter.unusedSectionVars fals
 info: Puente/Traduccion.lean:394:0: 'Puente.models_N' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Puente/Traduccion.lean:395:0: 'Puente.derives_star' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Puente/Traduccion.lean:396:0: 'Puente.consistent_of_forceable' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [18353/18588] Built Puente.Comparacion (31s)
-⚠ [18355/18588] Built Puente.LecturaQ (28s)
-warning: Puente/LecturaQ.lean:48:23: This simp argument is unused:
-  Fin.castPred
-
-Hint: Omit it from the simp argument list.
-  [apply] simp only [Fin.snoc, Fin.castLT, Function.comp]
-
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-warning: Puente/LecturaQ.lean:49:93: This simp argument is unused:
-  dite_true
-
-Hint: Omit it from the simp argument list.
-  [apply] simp only [Matrix.cons_val_zero, Fin.val_zero, Fin.val_one, lt_self_iff_false, dite_false, zero_lt_one,
-    Fin.zero_eta, cast_eq]
-
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-warning: Puente/LecturaQ.lean:49:104: This simp argument is unused:
-  zero_lt_one
-
-Hint: Omit it from the simp argument list.
-  [apply] simp only [Matrix.cons_val_zero, Fin.val_zero, Fin.val_one, lt_self_iff_false, dite_false, dite_true,
-    Fin.zero_eta, cast_eq]
-
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-⚠ [18357/18588] Built Puente.Plano (32s)
+✔ [18381/18616] Built Puente.Comparacion (5.0s)
+⚠ [18383/18616] Built Puente.Plano (6.7s)
 warning: Puente/Plano.lean:45:0: automatically included section variable(s) unused in theorem `Puente.ok_df`:
   [LinearOrder L]
   [IWO M L]
@@ -333,7 +329,31 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _a
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [18359/18588] Built Puente.Fusion (6.3s)
+⚠ [18385/18616] Built Puente.LecturaQ (5.5s)
+warning: Puente/LecturaQ.lean:48:23: This simp argument is unused:
+  Fin.castPred
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.snoc, Fin.castLT, Function.comp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Puente/LecturaQ.lean:49:93: This simp argument is unused:
+  dite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.cons_val_zero, Fin.val_zero, Fin.val_one, lt_self_iff_false, dite_false, zero_lt_one,
+    Fin.zero_eta, cast_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Puente/LecturaQ.lean:49:104: This simp argument is unused:
+  zero_lt_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.cons_val_zero, Fin.val_zero, Fin.val_one, lt_self_iff_false, dite_false, dite_true,
+    Fin.zero_eta, cast_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18387/18616] Built Puente.Fusion (6.0s)
 warning: Puente/Fusion.lean:104:0: automatically included section variable(s) unused in theorem `Puente.ext_res`:
   [Om1 M W]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -346,8 +366,7 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [Om1 M W] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-✔ [18361/18588] Built Puente.NoQ (7.1s)
-⚠ [18363/18588] Built Puente.Clausula (9.2s)
+⚠ [18389/18616] Built Puente.Clausula (7.1s)
 warning: Puente/Clausula.lean:210:40: Variable name `A` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
@@ -378,24 +397,12 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _v
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-ℹ [18365/18588] Built Puente.Reduccion (8.7s)
+✔ [18391/18616] Built Puente.NoQ (6.1s)
+ℹ [18393/18616] Built Puente.Reduccion (6.2s)
 info: Puente/Reduccion.lean:105:0: 'Puente.derives_forceable' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Puente/Reduccion.lean:106:0: 'Puente.forces_not_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
-⚠ [18367/18588] Built Puente.Suelo (9.1s)
-warning: Puente/Suelo.lean:79:6: Variable name `a` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _a
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: Puente/Suelo.lean:79:8: Variable name `b` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _b
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-✔ [18369/18588] Built Puente.Ordinales (7.4s)
-⚠ [18371/18588] Built Puente.Bueno (9.6s)
+✔ [18395/18616] Built Puente.Ordinales (6.4s)
+⚠ [18397/18616] Built Puente.Bueno (6.8s)
 warning: Puente/Bueno.lean:88:12: automatically included section variable(s) unused in theorem `Puente.Df.avoid`:
   [Om1 M W]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -414,26 +421,39 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [Om1 M W] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [18373/18588] Built Puente.Conservacion (9.5s)
+⚠ [18399/18616] Built Puente.Suelo (6.5s)
+warning: Puente/Suelo.lean:79:6: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Puente/Suelo.lean:79:8: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18401/18616] Built Puente.Conservacion (6.7s)
 warning: Puente/Conservacion.lean:132:0: automatically included section variable(s) unused in theorem `Puente.table_le`:
   hP
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit hP in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-✔ [18375/18588] Built Puente.Jerarquia (9.6s)
-ℹ [18377/18588] Built Puente.Sucesor (9.8s)
+✔ [18403/18616] Built Puente.Jerarquia (7.2s)
+ℹ [18405/18616] Built Puente.Sucesor (7.6s)
 info: Puente/Sucesor.lean:341:0: 'Puente.good_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
-⚠ [18379/18588] Built Interna.Base (40s)
+⚠ [18407/18616] Built Interna.Base (37s)
 warning: Interna/Base.lean:143:0: automatically included section variable(s) unused in theorem `Interna.coh_le`:
   [Puente.Small N T]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [Puente.Small N T] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-✔ [18381/18588] Built Positiva.Cohen (40s)
-✔ [18382/18588] Built Puente.Operaciones (40s)
-⚠ [18383/18588] Built Puente.Envolvente (40s)
+✔ [18409/18616] Built Positiva.Cohen (37s)
+✔ [18410/18616] Built Puente.Operaciones (37s)
+⚠ [18411/18616] Built Puente.Envolvente (37s)
 warning: Puente/Envolvente.lean:46:4: Variable name `n` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
@@ -446,13 +466,12 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _S
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-ℹ [18384/18588] Built Puente.Pasos (39s)
+ℹ [18412/18616] Built Puente.Pasos (37s)
 info: Puente/Pasos.lean:226:0: 'Puente.good_ex' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [18385/18588] Built Interna.SentenciasAux (40s)
-✔ [18386/18588] Built Interna.GrafoAux2 (40s)
-✔ [18387/18588] Built Interna.ParaleloAux (40s)
-✔ [18388/18588] Built Interna.PegarAux (40s)
-⚠ [18389/18588] Built Interna.Libre (40s)
+✔ [18413/18616] Built Interna.GrafoAux2 (32s)
+✔ [18414/18616] Built Interna.ParaleloAux (31s)
+✔ [18415/18616] Built Interna.SentenciasAux (31s)
+⚠ [18416/18616] Built Interna.Libre (32s)
 warning: Interna/Libre.lean:239:0: automatically included section variable(s) unused in theorem `Interna.no_descent`:
   [IWO N K]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -465,11 +484,11 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _hgt
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-✔ [18390/18588] Built Interna.ErdosLibre (41s)
-✔ [18395/18588] Built Interna.OrdenCk (74s)
-✔ [18403/18588] Built Interna.Rango (74s)
-✔ [18404/18588] Built Interna.GrafoAux (74s)
-⚠ [18405/18588] Built Interna.Normal (75s)
+✔ [18417/18616] Built Interna.ErdosLibre (32s)
+✔ [18418/18616] Built Interna.OrdenCk (39s)
+✔ [18419/18616] Built Interna.Rango (39s)
+✔ [18426/18616] Built Interna.PegarAux (40s)
+⚠ [18433/18616] Built Interna.Normal (40s)
 warning: Interna/Normal.lean:316:0: automatically included section variable(s) unused in theorem `Interna.exists_NO`:
   [LinearOrder V]
   [IWO N V]
@@ -477,8 +496,7 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [LinearOrder V] [IWO N V] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-✔ [18406/18588] Built Interna.Cobertura (74s)
-⚠ [18407/18588] Built Interna.Escala (75s)
+⚠ [18434/18616] Built Interna.Escala (41s)
 warning: Interna/Escala.lean:143:0: automatically included section variable(s) unused in theorem `Interna.Into.refl`:
   [Puente.Small N V]
   [IWO N V]
@@ -513,29 +531,25 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [Puente.Small N S] [LinearOrder S] [IWO N S] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-✔ [18408/18588] Built Puente.Condensacion (72s)
-✔ [18415/18588] Built Interna.GrafoAux3 (71s)
-✔ [18416/18588] Built Interna.PegarAux2 (71s)
-✔ [18417/18588] Built Interna.ErdosLAux (72s)
-ℹ [18418/18588] Built Puente.Cerrada (73s)
+✔ [18435/18616] Built Puente.Condensacion (32s)
+✔ [18436/18616] Built Interna.GrafoAux (33s)
+✔ [18437/18616] Built Interna.ErdosLAux (32s)
+✔ [18440/18616] Built Interna.Cobertura (33s)
+✔ [18445/18616] Built Puente.ModeloL (34s)
+✔ [18446/18616] Built Interna.Alto (42s)
+✔ [18447/18616] Built Interna.GrafoAux3 (43s)
+✔ [18448/18616] Built Interna.PegarAux2 (43s)
+✔ [18449/18616] Built Interna.SaltoAux (43s)
+ℹ [18450/18616] Built Puente.Cerrada (44s)
 info: Puente/Cerrada.lean:203:0: 'Puente.exists_monochromatic_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [18419/18588] Built Puente.ModeloL (76s)
-✔ [18420/18588] Built Interna.Alto (102s)
-✔ [18421/18588] Built Interna.Union (102s)
-✔ [18422/18588] Built Interna.MartinAux (103s)
-✔ [18425/18588] Built Interna.Paralelo (100s)
-⚠ [18433/18588] Built Interna.Conserva (103s)
-warning: Interna/Conserva.lean:66:0: automatically included section variable(s) unused in theorem `Interna.fin_ground`:
-  [LinearOrder K]
-  [IWO M K]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [LinearOrder K] [IWO M K] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-✔ [18434/18588] Built Interna.SaltoAux (103s)
-✔ [18435/18588] Built Puente.Constructible (50s)
-✔ [18436/18588] Built Interna.Pegar (50s)
-⚠ [18437/18588] Built Interna.Grafo (51s)
+✔ [18451/18616] Built Puente.Constructible (56s)
+✔ [18452/18616] Built Interna.Union (57s)
+✔ [18453/18616] Built Interna.Estructura (57s)
+✔ [18454/18616] Built Interna.Paralelo (57s)
+✔ [18458/18616] Built Interna.Marco (57s)
+✔ [18467/18616] Built Interna.MartinAux (55s)
+✔ [18468/18616] Built Interna.ErdosLAux2 (55s)
+⚠ [18469/18616] Built Interna.Grafo (55s)
 warning: Interna/Grafo.lean:187:0: automatically included section variable(s) unused in theorem `Interna.exists_graph`:
   [LinearOrder V]
   [IWO N V]
@@ -543,15 +557,19 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [LinearOrder V] [IWO N V] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-✔ [18442/18588] Built Interna.Estructura (51s)
-✔ [18445/18588] Built Interna.ErdosLAux3 (51s)
-✔ [18446/18588] Built Interna.Marco (51s)
-✔ [18447/18588] Built Puente.EtapaL (56s)
-✔ [18449/18588] Built Interna.ErdosLAux2 (57s)
-✔ [18452/18588] Built Interna.Salto (57s)
-✔ [18455/18588] Built Interna.Martin (58s)
-✔ [18456/18588] Built Interna.Ascenso (58s)
-⚠ [18457/18588] Built Puente.Etapas (58s)
+⚠ [18470/18616] Built Interna.Conserva (55s)
+warning: Interna/Conserva.lean:66:0: automatically included section variable(s) unused in theorem `Interna.fin_ground`:
+  [LinearOrder K]
+  [IWO M K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder K] [IWO M K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [18471/18616] Built Interna.ErdosLAux3 (56s)
+✔ [18472/18616] Built Puente.EtapaL (48s)
+✔ [18473/18616] Built Interna.Pegar (48s)
+✔ [18474/18616] Built Interna.Salto (49s)
+⚠ [18475/18616] Built Puente.Etapas (49s)
 warning: Puente/Etapas.lean:129:0: automatically included section variable(s) unused in theorem `Puente.legal_merge`:
   [Om1 M W]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -577,10 +595,20 @@ consider restructuring your `variable` declarations so that the variables are no
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
 info: Puente/Etapas.lean:378:0: 'Puente.exists_core' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [18458/18588] Built Interna.DirectoAux (59s)
-✔ [18459/18588] Built Interna.CubreLAux (59s)
-✔ [18460/18588] Built Interna.GrandeAux (60s)
-⚠ [18463/18588] Built Interna.Casco (59s)
+✔ [18477/18616] Built Interna.Ascenso (49s)
+✔ [18478/18616] Built Interna.DirectoAux (40s)
+✔ [18479/18616] Built Interna.CubreLAux (40s)
+✔ [18487/18616] Built Interna.GrandeAux (41s)
+✔ [18493/18616] Built Interna.PequenoAux (41s)
+⚠ [18494/18616] Built Interna.Enunciado (41s)
+warning: Interna/Enunciado.lean:61:42: Variable name `A` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _A
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [18495/18616] Built Interna.Cierre (46s)
+⚠ [18496/18616] Built Interna.Casco (46s)
 warning: Interna/Casco.lean:173:0: automatically included section variable(s) unused in theorem `Interna.Hl.lt`:
   [Puente.Small N T]
   [IWO N T]
@@ -626,44 +654,22 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [Puente.Small N T] [IWO N T] hE in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-✔ [18468/18588] Built Interna.PequenoAux (61s)
-⚠ [18471/18588] Built Interna.Enunciado (61s)
-warning: Interna/Enunciado.lean:61:42: Variable name `A` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _A
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-ℹ [18472/18588] Built Puente.Final (76s)
+✔ [18497/18616] Built Interna.BajaLAux (45s)
+✔ [18498/18616] Built Interna.Martin (46s)
+✔ [18505/18616] Built Interna.ErdosLAux4 (47s)
+ℹ [18507/18616] Built Puente.Final (41s)
 info: Puente/Final.lean:137:0: 'Puente.exists_coreIn' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Puente/Final.lean:138:0: 'Puente.zfc_derives_forceable_not_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Puente/Final.lean:139:0: 'Puente.zfc_derives_star_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Puente/Final.lean:140:0: 'Puente.relative_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [18473/18588] Built Interna.Cierre (77s)
-✔ [18474/18588] Built Interna.Aplicacion (76s)
-✔ [18477/18588] Built Interna.DirectoAux2 (75s)
-✔ [18481/18588] Built Interna.BajaLAux (77s)
-✔ [18482/18588] Built Interna.ErdosLAux4 (78s)
-⚠ [18483/18588] Built Interna.Directo (64s)
-warning: Interna/Directo.lean:18:53: Variable name `hk` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _hk
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [18487/18588] Built Puente.GCH (66s)
-warning: Puente/GCH.lean:32:23: This simp argument is unused:
-  Fin.castPred
-
-Hint: Omit it from the simp argument list.
-  [apply] simp only [Fin.snoc, Fin.castLT, Function.comp]
-
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-info: Puente/GCH.lean:217:0: 'Puente.gch_derives_forceable' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Puente/GCH.lean:218:0: 'Puente.relative_consistency_GCH' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Puente/GCH.lean:219:0: 'Puente.relative_consistency_GCH'' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [18488/18588] Built Interna.GrandeAux2 (66s)
-⚠ [18489/18588] Built Interna.Colapso (66s)
+✔ [18508/18616] Built Interna.GrandeAux2 (40s)
+✔ [18509/18616] Built Interna.DirectoAux2 (41s)
+✔ [18510/18616] Built Interna.Aplicacion (41s)
+✔ [18511/18616] Built Interna.PequenoAux2 (40s)
+✔ [18514/18616] Built Interna.Arbol (39s)
+✔ [18516/18616] Built Interna.BajaLAux2 (39s)
+✔ [18518/18616] Built Interna.CubiertaAux (39s)
+⚠ [18522/18616] Built Interna.Colapso (39s)
 warning: Interna/Colapso.lean:94:0: automatically included section variable(s) unused in theorem `Interna.Col.mono`:
   [IWO N T]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -676,14 +682,44 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _hx
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-✔ [18493/18588] Built Interna.PequenoAux2 (66s)
-✔ [18495/18588] Built Interna.PuntoAux (68s)
-✔ [18496/18588] Built Interna.Grande (33s)
-✔ [18497/18588] Built Interna.BajaLAux2 (34s)
-✔ [18498/18588] Built Interna.Arbol (34s)
-✔ [18499/18588] Built Interna.ErdosLAux5 (34s)
-✔ [18500/18588] Built Interna.CubiertaAux (34s)
-⚠ [18501/18588] Built Puente.Godel (59s)
+✔ [18523/18616] Built Interna.PuntoAux (40s)
+✔ [18524/18616] Built Interna.Grande (27s)
+⚠ [18526/18616] Built Interna.Directo (27s)
+warning: Interna/Directo.lean:18:53: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18531/18616] Built Puente.GCH (28s)
+warning: Puente/GCH.lean:32:23: This simp argument is unused:
+  Fin.castPred
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.snoc, Fin.castLT, Function.comp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Puente/GCH.lean:217:0: 'Puente.gch_derives_forceable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Puente/GCH.lean:218:0: 'Puente.relative_consistency_GCH' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Puente/GCH.lean:219:0: 'Puente.relative_consistency_GCH'' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18532/18616] Built Interna.ErdosLAux5 (28s)
+✔ [18534/18616] Built Interna.PequenoAux3 (27s)
+✔ [18537/18616] Built Interna.BajaL (113s)
+⚠ [18538/18616] Built Interna.Minimo (113s)
+warning: Interna/Minimo.lean:107:120: Variable name `hne` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hne
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [18539/18616] Built Interna.Punto (113s)
+✔ [18540/18616] Built Interna.ErdosLAux6 (113s)
+✔ [18541/18616] Built Interna.CapturaAux (113s)
+✔ [18547/18616] Built Interna.CodigoAux (102s)
+✔ [18548/18616] Built Interna.Pequeno (102s)
+✔ [18549/18616] Built Interna.FinalAux (102s)
+✔ [18550/18616] Built Positiva.Conserva (103s)
+⚠ [18551/18616] Built Puente.Godel (126s)
 warning: Puente/Godel.lean:73:0: automatically included section variable(s) unused in theorem `Puente.ev_fv`:
   [SetModel M]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -702,21 +738,13 @@ info: Puente/Godel.lean:224:0: 'Puente.consistent_GCH' depends on axioms: [prope
 info: Puente/Godel.lean:225:0: 'Puente.derives_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Puente/Godel.lean:226:0: 'Puente.refutes_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Puente/Godel.lean:227:0: 'Puente.main_relative_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
-⚠ [18510/18588] Built Interna.Minimo (36s)
-warning: Interna/Minimo.lean:107:120: Variable name `hne` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _hne
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-✔ [18512/18588] Built Interna.Punto (9.8s)
-✔ [18514/18588] Built Interna.FinalAux (36s)
-✔ [18516/18588] Built Positiva.Conserva (37s)
-✔ [18519/18588] Built Interna.CapturaAux (36s)
-✔ [18521/18588] Built Interna.PequenoAux3 (37s)
-✔ [18523/18588] Built Interna.BajaL (28s)
-✔ [18525/18588] Built Interna.Pequeno (27s)
-⚠ [18526/18588] Built Interna.GchCohen (28s)
+✔ [18557/18616] Built Interna.CubreLAux2 (117s)
+✔ [18559/18616] Built Interna.CardinalAux (117s)
+✔ [18563/18616] Built Interna.ErdosL (117s)
+✔ [18564/18616] Built Interna.SistemaAux (117s)
+✔ [18566/18616] Built Interna.CapturaAux2 (134s)
+✔ [18569/18616] Built Interna.Universal (101s)
+⚠ [18571/18616] Built Interna.GchCohen (101s)
 warning: Interna/GchCohen.lean:80:96: Variable name `h1` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
@@ -729,29 +757,21 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _h2
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-✔ [18529/18588] Built Interna.ErdosLAux6 (28s)
-✔ [18531/18588] Built Interna.SistemaAux (29s)
-✔ [18532/18588] Built Interna.CapturaAux2 (28s)
-✔ [18535/18588] Built Interna.Universal (53s)
-✔ [18536/18588] Built Interna.CodigoAux (54s)
-✔ [18539/18588] Built Interna.CubreLAux2 (54s)
-✔ [18540/18588] Built Interna.CardinalAux (54s)
-✔ [18543/18588] Built Interna.ErdosL (53s)
-✔ [18544/18588] Built Interna.SistemaAux2 (53s)
-✔ [18546/18588] Built Interna.Codigo (24s)
-✔ [18548/18588] Built Interna.CubreL (24s)
-✔ [18550/18588] Built Interna.Negativa (25s)
-✔ [18553/18588] Built Interna.CapturaAux3 (25s)
-✔ [18555/18588] Built Interna.Cardinal (25s)
-✔ [18557/18588] Built Interna.Sentencias (25s)
-✔ [18559/18588] Built Interna.Sistema (14s)
-✔ [18561/18588] Built Interna.Final (13s)
-✔ [18563/18588] Built Interna.Captura (14s)
-✔ [18565/18588] Built Interna.FidelidadAux (15s)
-✔ [18567/18588] Built Interna.LevantaAux (6.1s)
-✔ [18569/18588] Built Interna.Equiconsistencia (6.2s)
-✔ [18571/18588] Built Interna.Fidelidad (6.5s)
-⚠ [18573/18588] Built Interna.Levanta (5.0s)
+✔ [18572/18616] Built Interna.Codigo (101s)
+✔ [18573/18616] Built Interna.CubreL (101s)
+✔ [18577/18616] Built Interna.Cardinal (102s)
+✔ [18579/18616] Built Interna.Negativa (91s)
+✔ [18581/18616] Built Interna.CapturaAux3 (91s)
+✔ [18583/18616] Built Interna.SistemaAux2 (92s)
+✔ [18585/18616] Built Interna.Sentencias (92s)
+✔ [18587/18616] Built Interna.Sistema (119s)
+✔ [18589/18616] Built Interna.Final (119s)
+✔ [18591/18616] Built Interna.Captura (120s)
+✔ [18593/18616] Built Interna.FidelidadAux (120s)
+✔ [18595/18616] Built Interna.LevantaAux (91s)
+✔ [18597/18616] Built Interna.Equiconsistencia (91s)
+✔ [18599/18616] Built Interna.Fidelidad (90s)
+⚠ [18601/18616] Built Interna.Levanta (67s)
 warning: Interna/Levanta.lean:47:20: Variable name `hk` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
@@ -770,7 +790,7 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _hτ
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [18575/18588] Built Interna.Fijo (9.7s)
+⚠ [18603/18616] Built Interna.Fijo (59s)
 warning: Interna/Fijo.lean:168:53: Variable name `hk` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
@@ -789,9 +809,9 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _hne
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-✔ [18577/18588] Built Interna.Cubierta (7.3s)
-✔ [18579/18588] Built Interna.Fuerza (12s)
-✔ [18581/18588] Built Interna.Independencia (5.6s)
-✔ [18583/18588] Built Interna (5.2s)
-✔ [18586/18588] Built Erdos601 (7.5s)
-Build completed successfully (18588 jobs).
+✔ [18605/18616] Built Interna.Cubierta (119s)
+✔ [18607/18616] Built Interna.Fuerza (96s)
+✔ [18609/18616] Built Interna.Independencia (59s)
+✔ [18611/18616] Built Interna (62s)
+✔ [18614/18616] Built Erdos601 (76s)
+Build completed successfully (18616 jobs).

@@ -6,7 +6,7 @@
     "target": "Interna.Equiconsistencia.derives_itp_over"
   },
   "denied": "propext",
-  "mutated_sha256": "19dc2e47616f7772ca4460323076c3c081bede81df128289ade96caa015adb50",
+  "mutated_sha256": "d98fff2c5192d7f7e00e3a6be831b9adfa5354ea6f00b4f9812857530eb5664a",
   "parser_rejections": {
     "accepted then failed": "invalid Lean kernel result",
     "companion without a checked declaration": "missing checked declaration",

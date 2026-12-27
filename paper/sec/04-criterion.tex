@@ -1,0 +1,128 @@
+\section{Predictable ordinals}\label{sec:criterion}
+
+\subsection{Predictors}
+
+Let \(\kappa\) be an infinite cardinal. A \emph{predictor} on \(\kappa\) is a function \(g:\seq\kappa\to\kappa\). It is asked to guess every term of a sequence from the terms before it. A finite sequence \(v\in\seq\kappa\) \emph{evades} \(g\) if no guess is right, that is,
+\[
+   g(v\res j)\ne v(j)\qquad\text{for all }j<|v| .
+\]
+The empty sequence evades every predictor. The word predictor is taken from Blass \cite{Blass1994}, but the notion of evasion is different. In \cite{Blass1994} an infinite sequence evades a predictor if infinitely many guesses, among those at a prescribed infinite set of places, are wrong. Here the sequences are finite, all places are tested, and all guesses have to be wrong.
+
+\begin{definition}\label{def:predictable}
+An ordinal \(b\) is \emph{predictable at \(\kappa\)} if there are finite sequences \(w(y)\in\seq\kappa\), \(y<b\), such that
+\begin{enumerate}[label=(P\arabic*)]
+\item\label{P1} there is no \(f:\omega\to\kappa\) such that every \(f\res n\), \(n<\omega\), is an initial segment of some \(w(y)\), and
+\item\label{P2} \(\otp\{y<b:w(y)\text{ evades }g\}<b\) for every predictor \(g\) on \(\kappa\).
+\end{enumerate}
+An infinite ordinal \(b\) is \emph{predictable} if it is predictable at its own cardinality \(|b|\).
+\end{definition}
+
+So \(b\) is predictable at \(\kappa\) if there is a well-founded family of finite sequences, indexed by \(b\), such that every predictor is right at least once on all of them, up to a set of indices of smaller type. By \ref{P2} \(b>0\).
+
+\begin{lem}\label{lem:finitepower}
+Let \(\kappa\) be regular uncountable, \(m<\omega\) and \(0<q<\kappa\). Then \(\kappa^m\cdot q\) is not predictable at \(\kappa\).
+\end{lem}
+\begin{proof}
+Let \(X\) be a set of ordinals, \(w(y)\in\seq\kappa\) for \(y\in X\), and \(M_i(X)=\{y\in X:i\notin\ran w(y)\}\) for \(i<\kappa\). This is the set of all \(y\in X\) for which \(w(y)\) evades the predictor with constant value \(i\). We show by induction on \(m\) that, if \(\otp X=\kappa^m\), then \(\otp M_i(X)=\kappa^m\) for all but finitely many \(i\). This is clear for \(m=0\). Let \(\otp X=\kappa^{m+1}\) and divide \(X\) into consecutive blocks \(X_\xi\), \(\xi<\kappa\), of type \(\kappa^m\). By the induction hypothesis the set \(E_\xi\) of all \(i\) with
+\(\otp M_i(X_\xi)<\kappa^m\) is finite. If \(\otp M_i(X)<\kappa^{m+1}\), then \(i\in E_\xi\) for all but fewer than \(\kappa\) many \(\xi\), by \ref{F3}. If this were true for infinitely many \(i\), some \(E_\xi\) would be infinite, since \(\kappa\) is regular and uncountable.
+
+Now let \(w(y)\in\seq\kappa\) for \(y<\kappa^mq\), and divide \(\kappa^mq\) into \(q\) consecutive blocks of type \(\kappa^m\). As \(q<\kappa\), there is \(i<\kappa\) such that \(M_i\) has type \(\kappa^m\) in every block, so \(\otp M_i=\kappa^mq\). Hence \ref{P2} fails.
+\end{proof}
+
+\subsection{From sequences to graphs}
+
+The following theorem is the source of all negative results in this paper.
+
+\begin{thm}\label{thm:seqgraph}
+Let \(\kappa\) be an infinite cardinal, \(|V|\le\kappa\), and let \(q(x)\in\seq\kappa\) for \(x\in V\). Suppose that there is no \(f:\omega\to\kappa\) such that every \(f\res n\) is an initial segment of some \(q(x)\). Then there is a rayless graph on \(V\) such that for every independent set \(A\) there is a predictor that is evaded by \(q(x)\) for all \(x\in A\).
+\end{thm}
+\begin{proof}
+Let \(S\) be the set of all initial segments of the sequences \(q(x)\), \(x\in V\). By hypothesis the relation ``\(t\) is a proper extension of \(s\)'' on \(S\) is well founded. In this proof a \emph{word} is a finite sequence of pairs \((s,c)\in S\times\kappa\). We call \(s\) the tag and \(c\) the colour of the pair, and write \(u\sqsubseteq v\) if \(u\) is an initial segment of \(v\).
+
+\emph{Trees of words.} By recursion on the well-founded relation above we define sets \(T(s)\) of words for \(s\in S\). Let \(T^-(s)\) be the union of all \(T(s\cat a)\) with \(s\cat a\in S\), \(a<\kappa\), and let
+\[
+   T(s)=\{\varnothing\}\cup T^-(s)\cup\{z\cat(s,c)\cat v:z,v\in T^-(s),\ c<\kappa\}.
+\]
+All tags in a word of \(T(s)\) are extensions of \(s\), and all tags in a word of \(T^-(s)\) are proper extensions of \(s\).
+
+\emph{Claim 1. There is no infinite sequence \(u_0\sqsubset u_1\sqsubset\cdots\) in \(T(s)\).} We use induction on \(s\). Suppose first that \(u_n\in T^-(s)\) for all \(n\ge1\). For \(n\ge1\) the first pair of \(u_n\) is that of \(u_1\). Its tag extends \(s\cat a\) for exactly one \(a\), so \(u_n\in T(s\cat a)\) for all \(n\ge1\), against the induction hypothesis. Otherwise let \(m\ge1\) with \(u_m\notin T^-(s)\). Since \(u_m\ne\varnothing\), \(u_m=z\cat(s,c)\cat v_m\) with \(z,v_m\in T^-(s)\). For \(n\ge m\) the tag \(s\) occurs in \(u_n\), so \(u_n\notin T^-(s)\) and \(u_n=z_n\cat(s,c_n)\cat v_n\) with \(z_n,v_n\in T^-(s)\).
+The pair \((s,c_n)\) shown here is the first one with tag \(s\) in \(u_n\). So \(z_n=z\) and \(c_n=c\). But \(v_m\sqsubset v_{m+1}\sqsubset\cdots\) contradicts the first case.
+
+\emph{The word of a sequence.} There are at most \(\kappa\) pairs \((z,c)\) of a word \(z\) and a colour \(c<\kappa\). Fix a map of \(\kappa\) onto the set that consists of these pairs and a further element \(\ast\). In this way every \(a<\kappa\) is read as an instruction \((z,c)\) or \(\ast\). We define words \(R(s)\), \(s\in S\), by \(R(\varnothing)=\varnothing\) and
+\[
+   R(s\cat a)=\begin{cases}R(s)\cat z\cat(s,c)&\text{if }a\text{ is read as }(z,c)\text{ and }z\in T^-(s),\\R(s)&\text{otherwise.}\end{cases}
+\]
+
+\emph{Claim 2. If \(s,t\in S\) and \(t\) extends \(s\), then \(R(t)=R(s)\cat v\) for some \(v\in T(s)\).} It suffices to show that for \(s\cat a\in S\) and \(v\in T(s\cat a)\) there is \(v'\in T(s)\) with \(R(s\cat a)\cat v=R(s)\cat v'\). In the first case of the definition take \(v'=z\cat(s,c)\cat v\), and in the second one \(v'=v\). Starting with \(v=\varnothing\in T(t)\), we obtain the claim by going back from \(t\) to \(s\) in finitely many steps.
+
+\emph{The graph.} Fix an injection \(x\mapsto c_x\) of \(V\) into \(\kappa\) and let \(W_x=R(q(x))\). Let \(x\prec y\) mean that \(W_x\cat(s,c_x)\sqsubseteq W_y\) for some \(s\), and join \(x\) and \(y\) if \(x\prec y\) or \(y\prec x\). We check that \(\prec\) is a normal order. It is a strict partial order, and \(x\prec y\) implies that \(W_x\) is shorter than \(W_y\). Let \(x\prec z\) and \(y\prec z\), where \(W_x\) is not longer than \(W_y\). If it is shorter, then \(W_x\cat(s,c_x)\sqsubseteq W_y\) for some \(s\) and \(x\prec y\). If the lengths are equal, then \(W_x=W_y\) and \(c_x=c_y\), so \(x=y\). Hence
+\(z{\downarrow}\) is linearly ordered and finite. If \(x_0\prec x_1\prec\cdots\), then \(W_{x_0}\sqsubset W_{x_1}\sqsubset\cdots\). By Claim 2 all these words belong to \(T(\varnothing)\), against Claim 1. So \(\prec\) is a normal order, and the graph is rayless by Lemma~\ref{lem:normal}.
+
+\emph{Independent sets.} Let \(A\) be independent. We define a predictor \(g\). Let \(s\in S\). If there are \(x\in A\) and \(z\in T^-(s)\) with \(W_x=R(s)\cat z\), choose such \(x\) and \(z\) and let \(g(s)\) be a letter that is read as \((z,c_x)\). Otherwise let \(g(s)\) be a letter that is read as \(\ast\). For \(s\notin S\) let \(g(s)=0\).
+
+Suppose that \(y\in A\) and \(q(y)\) does not evade \(g\). Then there is \(s\) such that \(s\cat g(s)\) is an initial segment of \(q(y)\). In the first case \(R(s\cat g(s))=R(s)\cat z\cat(s,c_x)=W_x\cat(s,c_x)\), and this is an initial segment of \(W_y\) by Claim 2. So \(x\prec y\), and \(x,y\in A\) are adjacent, a contradiction. In the second case \(R(s\cat g(s))=R(s)\), and Claim 2 gives \(W_y=R(s)\cat v\) with \(v\in T(s\cat g(s))\subseteq T^-(s)\). So \(y\) and \(v\) show that we are in the first case, a contradiction.
+\end{proof}
+
+The proof is a version of the replay construction of Atharva \cite{AtharvaRayless2026}. There the words carry ordinal ranks, and a separate hypothesis provides the sequences by which the ranks are produced. Since our sequences form a well-founded family, their initial segments can be used as tags instead.
+
+\subsection{From graphs to sequences}
+
+\begin{thm}\label{thm:kb}
+Let \(b>0\) be an ordinal. In this theorem \(P(b)\) is understood as in the introduction also if \(b\) is not a limit ordinal.
+\begin{enumerate}[label=(\alph*)]
+\item Let \(\kappa\) be an infinite cardinal with \(|b|\le\kappa\). If \(b\) is predictable at \(\kappa\), then \(P(b)\) fails. More precisely, let \(w(y)\), \(y<b\), satisfy \ref{P1} and let \(\tau\) be an ordinal such that \(\otp\{y<b:w(y)\text{ evades }g\}<\tau\) for every predictor \(g\) on \(\kappa\). Then there is a rayless graph on \(b\) in which every independent set has type less than \(\tau\).
+\item Let \(\kappa\) be a regular uncountable cardinal with \(|b|\le\kappa\). If \(P(\kappa\cdot b)\) fails, then \(b\) is predictable at \(\kappa\).
+\end{enumerate}
+\end{thm}
+\begin{proof}[Proof of {\rm(a)}]
+Apply Theorem~\ref{thm:seqgraph} to \(V=b\) and \(q=w\). If \(A\) is an independent set of the resulting graph, there is a predictor \(g\) with \(A\subseteq\{y<b:w(y)\text{ evades }g\}\), so \(\otp A<\tau\). The first statement is the case \(\tau=b\).
+\end{proof}
+\begin{proof}[Proof of {\rm(b)}]
+Let \(\Gamma\) be a rayless graph on \(\kappa\cdot b\) without independent sets of type \(\kappa\cdot b\), and let \(\prec\) be a normal order of \(\Gamma\). Let \(R_y=[\kappa y,\kappa(y+1))\) for \(y<b\).
+
+\emph{Step 1.} For every \(y\) we apply the \(\Delta\)-system lemma to the finite sets \(x{\downarrow}\), \(x\in R_y\). There are a finite set \(D_y\) and \(S'_y\subseteq R_y\) of size \(\kappa\) such that \(D_y\subseteq x{\downarrow}\) for \(x\in S'_y\), and the sets \(x{\downarrow}\setminus D_y\), \(x\in S'_y\), are pairwise disjoint. (Some of them may be empty.)
+
+\emph{Step 2.} We choose \(S_y\subseteq S'_y\) of size \(\kappa\) such that for \(U=\bigcup_{y<b}S_y\),
+\begin{equation}\label{eq:stems}
+   x{\downarrow}\cap U=D_y\cap U\qquad\text{for all }x\in S_y,\ y<b .
+\end{equation}
+By a recursion of length \(\kappa\) we choose the points of all the sets \(S_y\), one at a time. When a point of \(S_y\) has to be chosen, let \(Z\) be the set of the fewer than \(\kappa\) points chosen before. We take \(x\in S'_y\setminus Z\) such that \(x\notin x'{\downarrow}\) for all \(x'\in Z\) and \(x{\downarrow}\setminus D_y\) is disjoint from \(Z\). This is possible, since each condition excludes fewer than \(\kappa\) points of \(S'_y\). Now let \(x\in S_y\), \(u\in U\) and \(u\prec x\). Then \(u\) was not chosen after \(x\), so it was chosen
+before \(x\), and \(u\in D_y\).
+
+\emph{Step 3.} Let \(c:U\to\kappa\) take every value \(\kappa\) times on each \(S_y\), and let \(e:U\to\kappa\) be injective. Let \(D_y\cap U=\{p_0\prec\dots\prec p_{k-1}\}\) and
+\[
+   w(y)=\langle c(p_0),e(p_0),c(p_1),e(p_1),\dots,c(p_{k-1}),e(p_{k-1})\rangle .
+\]
+If all finite initial segments of \(f:\omega\to\kappa\) were initial segments of sequences \(w(y)\), then the values \(f(2i+1)=e(p_i)\) would determine points \(p_0\prec p_1\prec\cdots\). So \ref{P1} holds. We note that, if \(p=p_i\) and \(p\in S_z\), then the elements of \(U\) below \(p\) are \(p_0,\dots,p_{i-1}\), so by \eqref{eq:stems}
+\begin{equation}\label{eq:prefix}
+   w(z)=w(y)\res2i\qquad\text{and}\qquad w(y)(2i)=c(p).
+\end{equation}
+
+\emph{Step 4.} Let \(g\) be a predictor, and let \(N\) be the set of all \(x\in U\) such that, for the \(y\) with \(x\in S_y\), \(w(y)\) evades \(g\) and \(c(x)=g(w(y))\). We show that \(N\) is an antichain. Let \(p\prec x\) with \(p,x\in N\), \(p\in S_z\) and \(x\in S_y\). Then \(p\in D_y\cap U\) by \eqref{eq:stems}, so \(p=p_i\) for some \(i\), and \eqref{eq:prefix} gives \(g(w(y)\res2i)=g(w(z))=c(p)=w(y)(2i)\). So \(w(y)\) does not evade \(g\), a contradiction.
+
+If \(w(y)\) evades \(g\), then \(N\cap R_y\) has size \(\kappa\) by the choice of \(c\), and its type is \(\kappa\). By \ref{F3} \(\otp N\ge\kappa\cdot\otp\{y:w(y)\text{ evades }g\}\). As \(N\) is independent, \(\otp N<\kappa\cdot b\), and \ref{P2} follows.
+\end{proof}
+
+\begin{cor}\label{cor:shift}
+Let \(\kappa\) be a regular uncountable cardinal and \(0<|b|\le\kappa\). The following are equivalent.
+\begin{enumerate}[label=(\arabic*)]
+\item \(P(\kappa\cdot b)\) fails.
+\item \(b\) is predictable at \(\kappa\).
+\item \(\kappa\cdot b\) is predictable at \(\kappa\).
+\end{enumerate}
+The implications \textup{(2)\(\Rightarrow\)(3)\(\Rightarrow\)(1)} hold for every infinite cardinal \(\kappa\).
+\end{cor}
+\begin{proof}
+Theorem~\ref{thm:kb}\,(b) is (1)\(\Rightarrow\)(2), and (3)\(\Rightarrow\)(1) follows from Theorem~\ref{thm:kb}\,(a), since \(|\kappa\cdot b|=\kappa\). For (2)\(\Rightarrow\)(3) let \(w(y)\), \(y<b\), be as in Definition~\ref{def:predictable}, and repeat every sequence \(\kappa\) times: \(w'(\kappa y+\xi)=w(y)\) for \(y<b\), \(\xi<\kappa\). Then \ref{P1} is clear, and the set of all \(x<\kappa\cdot b\) such that \(w'(x)\) evades \(g\) has type \(\kappa\cdot\otp\{y:w(y)\text{ evades }g\}<\kappa\cdot b\).
+\end{proof}
+
+Theorem~\ref{thm:kb}\,(b) is a version of the compression lemma of Atharva \cite{AtharvaRayless2026}. The corollary can be compared with the criterion there as follows. For regular uncountable \(\kappa\) and \(|b|\le\kappa\) let \(D_\kappa(b,b)\) be the statement that there is a family satisfying \ref{P2}. This is the condition denoted in this way in \cite{AtharvaRayless2026}. The condition \(T_\kappa\) of \cite{AtharvaRayless2026} says that there are \(\kappa\) sequences of finite strings of pairs \((r,c)\), where \(c<\kappa\) and the ranks \(r\) belong to a well-order of size at most \(\kappa\) and descend, such that for any countably many predictors, which guess \(c\) from the preceding pairs, there is one sequence
+whose \(n\)-th string is guessed at least once by the \(n\)-th predictor, for all \(n\). It is shown there that \(D_\kappa(\kappa\cdot b,\kappa\cdot b)\) and \(T_\kappa\) imply that \(P(\kappa\cdot b)\) fails, and that \(T_\kappa\) holds if \(P(\kappa\cdot\omega^\gamma)\) fails for some \(\gamma\) with \(|\gamma|\le\kappa\). As \(D_\kappa(b,b)\) implies \(D_\kappa(\kappa\cdot b,\kappa\cdot b)\), as in the preceding proof, Corollary~\ref{cor:shift} and these results show that \(b=\omega^\gamma\)
+is predictable at \(\kappa\) if and only if \(T_\kappa\) and \(D_\kappa(b,b)\) hold. So the well-foundedness condition \ref{P1} replaces the separate condition \(T_\kappa\). We do not use this comparison, and we have not checked the proofs in \cite{AtharvaRayless2026} on which it depends.
+
+\begin{cor}\label{cor:finite}
+Let \(\kappa\) be regular uncountable, \(0<n<\omega\) and \(0<q<\kappa\). Then \(P(\kappa^n\cdot q)\) holds.
+\end{cor}
+\begin{proof}
+By Lemma~\ref{lem:finitepower} \(\kappa^{n-1}\cdot q\) is not predictable at \(\kappa\). Apply Theorem~\ref{thm:kb}\,(b) to \(\kappa^n\cdot q=\kappa\cdot\kappa^{n-1}\cdot q\).
+\end{proof}

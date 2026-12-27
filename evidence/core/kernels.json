@@ -1,13 +1,13 @@
 [
   {
     "command": "con-ron --jobs=1 proof.ndjson",
-    "cpu_seconds": 17.02,
+    "cpu_seconds": 28.25,
     "exit": 0,
-    "export_sha256": "dd8e81fb51393fa528cc50064ed78f3274449ae9735496a27eac3fd61fefb155",
-    "largest_process_rss_bytes": 2272985088,
+    "export_sha256": "8cda476392ccd36cb514009074a082a5c29431ef567d7afb4816a9b17927f09b",
+    "largest_process_rss_bytes": 1970388992,
     "log": "con-ron.log",
-    "log_sha256": "1706ecb7ad85bea3ac4ed7dbae433bf2261ad519f804cb554e92adf9f5f22431",
-    "seconds": 17.13,
+    "log_sha256": "719144065af0e53012a02508e72dadd88cd86ec4b948b8bd4079fb2940ba22ad",
+    "seconds": 32.26,
     "tool_sha256": "7465bff67f9fdb1313bae4ad3cd32a876b8271bd09143e28c78ed452649fa6b3"
   }
 ]

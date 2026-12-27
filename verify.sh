@@ -11,7 +11,8 @@
 #   --tier NAME     configuration tiers/NAME.json (default core)
 #   --out DIR       new directory for logs, outside the Lean project
 #   --jobs N        parallel Lean processes in the build and the module replays (default 1).
-#                   Everything else runs one process at a time. Allow about 3 GB for each.
+#                   Everything else runs one process at a time. The largest processes
+#                   need about 6 GB, mapped Mathlib files included. With 16 GB use at most 2.
 #   --bin-dir DIR   bin directory of the Lean 4.36.0 toolchain
 #   --no-fresh      omit the replay from an empty environment; the report says so
 #   --reuse-build   do not build; use existing objects (the summary says that no build was run)
@@ -30,7 +31,7 @@ while (($#)); do
     --no-fresh) fresh=0 ;;
     --reuse-build) reuse=1 ;;
     --build-log) log="$(cd "$(dirname "$2")" && pwd)/$(basename "$2")"; shift ;;
-    -h|--help) sed -n '2,/^set /p' "$0" | sed '$d'; exit 0 ;;
+    -h|--help) sed -n '2,/^set /p' "${BASH_SOURCE[0]##*/}" | sed '$d'; exit 0 ;;
     *) echo "unknown option: $1" >&2; exit 2 ;;
   esac
   shift

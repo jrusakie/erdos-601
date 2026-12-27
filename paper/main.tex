@@ -1,23 +1,25 @@
 \input{preamble}
 \usepackage{caption}
-\hypersetup{pdftitle={Rayless graphs on ordinals and omega-Erdos cardinals},pdfauthor={Juan Rusakiewicz Serna},pdfsubject={Erdos Problem 601},pdfkeywords={ordinal graphs, infinite paths, independent sets, free subsets, Erdos cardinals, consistency strength, Lean}}
+\hypersetup{pdftitle={Rayless graphs on ordinals, predictable ordinals and omega-Erdos cardinals},pdfauthor={Juan Rusakiewicz Serna},pdfsubject={Erdos Problem 601},pdfkeywords={ordinal graphs, infinite paths, independent sets, predictors, free subsets, Erdos cardinals, consistency strength, Lean}}
 \begin{document}
-\topmatter{Rayless graphs on ordinals and \(\omega\)-Erd\H os cardinals}{%
-For a nonzero limit ordinal \(\alpha\) let \(P(\alpha)\) say that every graph on \(\alpha\) has an infinite path or an independent set of order type \(\alpha\). Erd\H os Problem \#601 asks for which \(\alpha\) this holds. Erd\H os, Hajnal and Milner conjectured that it holds for all of them.
-We determine the exact consistency strength of this universal assertion \(\U\). It is known that \(\U\) cannot be proved in \(\ZFC\). We show that \(\ZFC+\U\) is consistent if and only if \(\ZFC\) with an \(\omega\)-Erd\H os cardinal is, that is, with a cardinal \(\theta\) such that \(\erd\theta\).
-More precisely, \(\U\) holds after adding \(\theta\) Cohen reals if \(\erd\theta\), and \(\U\) implies that there is an \(\omega\)-Erd\H os cardinal in \(L\). So \(\ZFC\) does not refute \(\U\) either, unless \(\omega\)-Erd\H os cardinals are inconsistent with \(\ZFC\).
-The proof uses Shelah's free sequence property \(\mathrm{IND}^0(\theta,\aleph_0)\), which we show to be equivalent, for uncountable \(\theta\), to the statement that constant functions on \(\theta\) have their value as rank modulo finite sets. In particular \(\U\) implies \(2^{\aleph_n}\ge\aleph_{n+2}\) for all \(n<\omega\).
-Under the generalized continuum hypothesis such ranks also give a criterion for \(P(\alpha)\) for each nonzero limit ordinal \(\alpha\). Criteria in \(\ZFC\) that apply to every limit ordinal, among them two by Atharva, are known, and we do not give another one.
-The main theorems of \(\ZFC\) and the equiconsistency, as a statement about formal derivations, have been verified in Lean~4.}
+\topmatter{Rayless graphs on ordinals, predictable ordinals and \(\omega\)-Erd\H os cardinals}{%
+For a nonzero limit ordinal \(\alpha\) let \(P(\alpha)\) say that every graph on \(\alpha\) has an infinite path or an independent set of order type \(\alpha\). Erd\H os Problem \#601 asks for which \(\alpha\) this holds. The answer depends on the model of set theory. We give a criterion in \(\ZFC\), which is a simplified variant of a criterion of Atharva.
+Call an infinite ordinal \(b\) of cardinality \(\kappa\) predictable if there are finite sequences \(w(y)\), \(y<b\), of ordinals below \(\kappa\), such that their initial segments form a tree without infinite branches, and such that every function that guesses the terms of a sequence from the preceding ones is right at least once on all \(w(y)\), up to a set of indices \(y\) of order type less than \(b\). Then \(P(\alpha)\) holds if and only if no term \(\omega^\delta\) of the Cantor normal form of \(\alpha\) is predictable.
+For ordinals below \(\omega_2\) there are only two possibilities, by a theorem of Atharva: \(P(\alpha)\) holds for all of them, or exactly for those less than \(\omega_1^{\omega+2}\). We show that the second case occurs if the cofinality of the null ideal is \(\aleph_1\). Under \(\GCH\) we express the criterion by ranks of functions modulo finite sets.
+Erd\H os, Hajnal and Milner conjectured that \(P(\alpha)\) holds for all \(\alpha\). We determine the consistency strength of this assertion \(\U\): \(\ZFC+\U\) is consistent if and only if \(\ZFC\) with an \(\omega\)-Erd\H os cardinal is. In particular \(\U\) implies \(2^{\aleph_n}\ge\aleph_{n+2}\) for all \(n<\omega\).
+The main theorems of \(\ZFC\), among them the criterion, and the equiconsistency, as a statement about formal derivations, have been verified in Lean~4.}
 \input{sec/01-intro}
 \input{sec/02-orders}
 \input{sec/03-small}
-\input{sec/04-large}
-\input{sec/05-classification}
-\input{sec/06-strength}
-\input{sec/07-direct}
-\input{sec/08-lean}
-\input{sec/09-provenance}
+\input{sec/04-criterion}
+\input{sec/05-singular}
+\input{sec/06-large}
+\input{sec/07-ranks}
+\input{sec/08-omega2}
+\input{sec/09-strength}
+\input{sec/10-direct}
+\input{sec/11-lean}
+\input{sec/12-provenance}
 \par
 \bibliographystyle{amsplain}
 {\small\raggedright\bibliography{refs}}

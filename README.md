@@ -1,86 +1,111 @@
-# Erdős Problem #601: rayless graphs on ordinals and ω-Erdős cardinals
+# Erdős Problem #601: rayless graphs on ordinals, predictable ordinals and ω-Erdős cardinals
 
 For a nonzero limit ordinal α let P(α) say that every graph with vertex set α has an infinite path or an independent set of
 order type α. The path is an injective sequence of vertices and need not be increasing. The independent set must have order
 type exactly α. Problem #601 asks for which α this holds. Erdős, Hajnal and Milner conjectured that it holds for all of them.
 
-We determine the exact consistency strength of the universal assertion in Erdős #601. We also give a criterion for each
-nonzero limit ordinal under GCH. The Lean development proves the equiconsistency as a statement about formal derivations.
-The general answer slot in Formal Conjectures remains open in this development.
+**The answer given here** is a theorem of ZFC, without further hypotheses:
+
+> P(α) holds if and only if no term ω^δ of the Cantor normal form of α is *predictable*.
+
+It is a simplified variant of criteria that Atharva published in December 2026, see [Credit](#credit). It is formalized in Lean 4 as the
+statement `erdos_601` of Formal Conjectures, with the answer slot filled. Atharva's criteria were published with Lean formalizations for the same statement,
+so this is not the first answer that fills the slot.
+
+An infinite ordinal b of cardinality κ is *predictable* if there are finite sequences w(y) of ordinals below κ, for y < b, such that
+
+- no infinite sequence has all its finite initial segments among the initial segments of the w(y), and
+- for every function g from the finite sequences of ordinals below κ to κ, the set of all y for which g guesses *no* term of w(y) from the preceding
+  terms has order type less than b.
+
+The definition speaks of finite sequences and guessing functions, and not of graphs, paths or independent sets. It has the same logical form as the
+failure of P: there is an object of size κ such that for all functions of a certain kind a set of indices has small order type. It is a characterization, and not a procedure that
+decides P(α) for a given α (Remark 5.9 of the paper).
 
 ## What is claimed
 
 Three assertions have to be kept apart.
 
-1. **The main question: for which nonzero limit ordinals α does P(α) hold?** This work answers it only under GCH, by the
-   criterion in item 3. Atharva gave two criteria in ZFC that apply to every limit ordinal (December 2026), two further
-   equivalents in ZFC were made public in the same month (Section 1 of the paper), and we do not give another one. The term `erdos_601.answer` in Formal Conjectures is not filled.
-2. **The universal assertion U: P(α) holds for every nonzero limit ordinal α.** An ω-Erdős cardinal is a cardinal θ with
-   θ → (ω)^{<ω}₂.
-   - *Upper bound.* If θ is ω-Erdős, then U holds after adding θ Cohen reals. So Con(ZFC + "there is an ω-Erdős
-     cardinal") implies Con(ZFC + U).
-   - *Lower bound.* If U holds, then there is an ω-Erdős cardinal in L. So Con(ZFC + U) implies Con(ZFC + "there is an
-     ω-Erdős cardinal").
-   - *Not provable.* ZFC does not prove U, if ZFC is consistent. This was known: U fails under CH.
-   - *Not refutable.* ZFC does not refute U if and only if ZFC + "there is an ω-Erdős cardinal" is consistent.
+1. **For which nonzero limit ordinals α does P(α) hold?** The criterion above characterizes them in ZFC (Theorem 5.6). It is relative to the universe
+   in which it is evaluated. It is not a list of ordinals, and there can be no list that is correct in all models, since P(ω₁^{ω+2}) is
+   independent of ZFC. Whether a criterion of this kind is the answer that Erdős had in mind is a matter of judgment.
+2. **Does P(α) hold for every nonzero limit ordinal α?** Call this U. It is not decided by ZFC, and we determine its strength:
+   Con(ZFC + U) if and only if Con(ZFC + "there is an ω-Erdős cardinal"). An ω-Erdős cardinal is a cardinal θ with θ → (ω)^{<ω}₂.
+   This is a theorem about consistency. It neither proves nor refutes U. That ZFC does not prove U was known. That it does not refute U can be shown only
+   relative to the consistency of these cardinals.
+3. **What is the value of P(α) for a given α?** The criterion is evaluated in these cases.
+   - *In ZFC.* P(ω^δ), δ > 0, holds if δ is countable, if |δ| is singular (Atharva), if |δ| < 𝔡 or |δ| < cov(𝒩) (both Atharva, the second
+     one is quoted and not proved here), and if κ = |δ| is regular uncountable
+     and ω^δ is below κ^{λ+2} for κ = λ⁺, or below κ^κ for a limit cardinal κ (ordinal powers).
+   - *Below ω₂.* Either P(α) holds for all nonzero limit ordinals α < ω₂, or it holds exactly for those below ω₁^{ω+2} (Atharva). The first case
+     occurs if 𝔡 > ℵ₁ or cov(𝒩) > ℵ₁, and the second one if cof(𝒩) = ℵ₁, in particular under CH.
+   - *Under GCH.* For every α the value is given by a condition on ranks of functions modulo finite sets (Theorem 7.12).
 
-   This is a theorem about consistency. It does not prove U in ZFC. The consistency of ω-Erdős cardinals cannot be proved in
-   ZFC and is a hypothesis wherever it is used.
-3. **The criterion under GCH.** Assume GCH. Then P(α) holds if and only if, for every exponent δ in the Cantor normal form of
-   α such that κ = |δ| is regular and uncountable, the ordinal e with δ = κe + r, r < κ, is finite or not obstructed at κ
-   (Theorem 5.13). Being obstructed is a condition on ranks of functions modulo finite sets (Definition 5.1). For α < ω₂ it gives
-   α < ω₁^{ω+2}. For larger α the values of these ranks can depend on further axioms.
-   Without GCH, the case of a regular uncountable κ needs κ^{<κ} = κ, and only for the failure of P (Theorem 5.7).
+## Credit
 
-Proved in ZFC without further hypotheses: P(α) for all nonzero limit α < ω₁^{ω+2}. P(κ^e·q) for regular uncountable κ, 0 < q < κ
-and e > 0, if e is finite or not obstructed at κ. The implication from U to 2^{ℵₙ} ≥ ℵₙ₊₂ for all n < ω.
+- **The criterion.** Atharva gave two criteria in ZFC that apply to every limit ordinal
+  ([first](https://github.com/atharva4567/erdos-601-ordinal-graphs), [second](https://github.com/atharva4567/erdos-601-rayless-graphs), December 2026). Theorem 5.6 is a variant of them and is
+  not independent of them. The first one is a single condition on finite words with descending labels, stated with an ideal of sets of words. The second one has two
+  conditions, a prediction principle T_κ and a score. In our variant predictors take the place of the ideal, and T_κ is not needed as a separate condition, since the sequences form a
+  well-founded family. The gain is a short definition, and shorter proofs.
+  In other respects the second criterion says more, see Section 1 of the paper.
+- **Singular cardinals and the ordinals below ω₂.** The theorem on exponents of singular cardinality, the dichotomy below ω₂ and the case |α| < 𝔡 are due to Atharva,
+  and P(ω₁^{ω+2}) under 𝔡 > ℵ₁ is due to Larson (1986). Our proofs use the ideas of Atharva's second preprint and are shorter.
+- **Other equivalents in ZFC** were published in the same month by Tharunekam and in two contributions to `open-math-agents`. The paper cites them.
+- **Known before.** The positive theorem below ω₁^{ω+2} is due to Erdős, Hajnal and Milner (1970). Larson derived P(α) for all limit α < 2^{ℵ₀}
+  from Martin's axiom and found failures under GCH, Baumgartner and Larson found failures under ◇, and Atharva under CH.
+- **What we have not found in the literature.** The equiconsistency in item 2, the failures of P under cof(𝒩) = ℵ₁, and the criterion under GCH in terms of ranks. We make no claim of priority.
 
-**Known before.** The positive theorem below ω₁^{ω+2} is due to Erdős, Hajnal and Milner. Larson derived P(α) for all limit
-α < 2^{ℵ₀} from Martin's axiom and found failures under GCH, Baumgartner and Larson found failures under ◇, and Atharva under CH.
-So P(ω₁^{ω+2}) was known to be independent of ZFC, and U was known to be unprovable. The case of exponents of singular cardinality
-in item 3 is a theorem of Atharva. Systems of sets as in Section 5 go back to Erdős, Hajnal and Milner (1970), and
-bounds for them by ranks modulo an ideal to their paper of 1978. Section 1 of the paper describes which parts of the argument were known.
+Section 1 of the paper describes the relation to earlier work in detail.
 
 ## Short route for a referee
 
 | Question | Where to look |
 |---|---|
-| Is P(α) the predicate of the problem? | [`lean/spec/601.lean.txt`](lean/spec/601.lean.txt) is the unmodified file of Formal Conjectures. The predicate is repeated in [`lean/RaylessOrdinals/Basic.lean`](lean/RaylessOrdinals/Basic.lean) and compared in [`lean/RaylessOrdinals/OfficialStatement.lean`](lean/RaylessOrdinals/OfficialStatement.lean) |
+| Is P(α) the predicate of the problem, and is `erdos_601` the official statement? | [`lean/spec/601.lean.txt`](lean/spec/601.lean.txt) is the unmodified file of Formal Conjectures. The predicate and the statement are repeated in [`lean/RaylessOrdinals/OfficialStatement.lean`](lean/RaylessOrdinals/OfficialStatement.lean). `checks/certify.py` compares the texts and lets Lean elaborate the official one |
+| Is the answer a restatement of P? | Read `Evades` and `Predictable` in [`lean/RaylessOrdinals/Evasion.lean`](lean/RaylessOrdinals/Evasion.lean) (two definitions, 15 lines) and `erdos_601.answer`. For examples, `erdos_601.answer_of_lt` and `erdos_601.not_answer_of_ch`. For what it decides, item 3 above |
+| The proof of the criterion | Sections 4 and 5 of the paper, 7 pages. In Lean [`EvasionSufficient.lean`](lean/RaylessOrdinals/EvasionSufficient.lean), [`EvasionNecessary.lean`](lean/RaylessOrdinals/EvasionNecessary.lean), [`Singular.lean`](lean/RaylessOrdinals/Singular.lean), [`Answer.lean`](lean/RaylessOrdinals/Answer.lean) |
+| Below ω₂ | Section 8 of the paper, [`Dichotomy.lean`](lean/RaylessOrdinals/Dichotomy.lean) |
+| Under GCH | Section 7 of the paper, [`Complete.lean`](lean/RaylessOrdinals/Complete.lean) (`positive_iff_of_gch`) |
 | Are the sentences `UNI` and `ERD` right? | [`lean/Interna/Sentencias.lean`](lean/Interna/Sentencias.lean) defines them and translates them in every model of ZFC. [`lean/Interna/Fidelidad.lean`](lean/Interna/Fidelidad.lean) proves that in Mathlib's sets they mean `RaylessOrdinals.Universal` and the existence of an ω-Erdős cardinal |
 | What are `ZFC`, `Consistent` and `Proves`? | [`lean/OAI/SetTheory/PartitionConsistency/Logic/SetLanguage.lean`](lean/OAI/SetTheory/PartitionConsistency/Logic/SetLanguage.lean) (the axioms, one by one), [`lean/Erdos1176/Proof/Sentence.lean`](lean/Erdos1176/Proof/Sentence.lean) (`ZFC`), [`lean/OAI/SetTheory/PartitionConsistency/Logic/Proofs.lean`](lean/OAI/SetTheory/PartitionConsistency/Logic/Proofs.lean) (derivations, `Consistent`), [`lean/Interna/Independencia.lean`](lean/Interna/Independencia.lean) (`Proves`) |
 | Equiconsistency, both directions | [`lean/Interna/Final.lean`](lean/Interna/Final.lean) (`Interna.relative_consistency`) and [`lean/Interna/Fuerza.lean`](lean/Interna/Fuerza.lean) (`Interna.erd_L_of_uni`, `Interna.equiconsistency_UNI_ERD`) |
-| Not provable, not refutable | [`lean/Interna/Equiconsistencia.lean`](lean/Interna/Equiconsistencia.lean) (`Interna.consistent_not_UNI`) and [`lean/Interna/Independencia.lean`](lean/Interna/Independencia.lean) (`Interna.not_proves_UNI`, `Interna.not_refutes_UNI_iff`) |
-| The criterion | Definitions `RankGE` and `Obstruction` in [`lean/RaylessOrdinals/Basic.lean`](lean/RaylessOrdinals/Basic.lean). Theorems in [`lean/RaylessOrdinals/Main.lean`](lean/RaylessOrdinals/Main.lean) (`classification`), [`lean/RaylessOrdinals/Singular.lean`](lean/RaylessOrdinals/Singular.lean) (`positive_of_singular`), [`lean/RaylessOrdinals/Complete.lean`](lean/RaylessOrdinals/Complete.lean) (`positive_iff_of_gch`) |
 | What is not formalized? | Table 2 of the paper and the column "Coverage" of [`CLAIMS.md`](CLAIMS.md) |
-
-In the paper, read Section 1 for the statements, Sections 2 to 4 for the upper bound, Sections 4.2, 5.1 to 5.3, 6 and 7 for the lower bound, all of
-Section 5 for the criterion, and Section 8 for the relation to Lean.
-
-In Lean, the constructible universe of a model is presented as a structure on the ordinals of the model. Its identification with the usual L is proved
-in Section 8 of the paper and not in Lean. The equiconsistency does not depend on it.
 
 ## Main formal statements
 
 ```lean
--- lean/Interna/Final.lean, lean/Interna/Fuerza.lean, lean/Interna/Equiconsistencia.lean
-theorem Interna.relative_consistency : Consistent (ZFC ∪ {ERD}) → Consistent (ZFC ∪ {UNI})
-theorem Interna.equiconsistency_UNI_ERD : Consistent (ZFC ∪ {ERD}) ↔ Consistent (ZFC ∪ {UNI})
-theorem Interna.consistent_not_UNI : Consistent ZFC → Consistent (ZFC ∪ {UNI.neg})
+-- lean/RaylessOrdinals/Evasion.lean. `Ix κ` is the type of the ordinals below κ, `<+:` means "is an initial segment of"
+def Evades {A : Type v} (g : List A → A) (v : List A) : Prop :=
+  ∀ (u : List A) (a : A), u ++ [a] <+: v → g u ≠ a
 
--- lean/Interna/Independencia.lean
+def Predictable (κ : Cardinal.{u}) (b : Ordinal.{u}) : Prop :=
+  ∃ w : b.ToType → List (Ix κ),
+    (¬ ∃ f : ℕ → Ix κ, ∀ n : ℕ, ∃ y, List.ofFn (fun i : Fin n => f i) <+: w y) ∧
+    ∀ g : List (Ix κ) → Ix κ, typeLT {y | Evades g (w y)} < b
+
+-- lean/RaylessOrdinals/OfficialStatement.lean, the statement of Formal Conjectures
+def erdos_601.answer : Ordinal.{0} → Prop := fun α =>
+  ∀ p ∈ CNF ω α, ¬ Predictable (ω ^ p.1).card (ω ^ p.1)
+
+theorem erdos_601 :
+    ∀ α : Ordinal.{0}, Order.IsSuccLimit α → (HasPathOrIndepSetOfType α ↔ erdos_601.answer α)
+
+-- lean/RaylessOrdinals/Dichotomy.lean
+theorem RaylessOrdinals.dichotomy :
+    (∀ α : Ordinal.{u}, Order.IsSuccLimit α → α.card ≤ ℵ₁ → HasPathOrIndepSetOfType α) ∨
+      ∀ α : Ordinal.{u}, Order.IsSuccLimit α → α.card ≤ ℵ₁ →
+        (HasPathOrIndepSetOfType α ↔ α < (ℵ₁ : Cardinal.{u}).ord ^ (ω + 2))
+
+-- lean/Interna/Fuerza.lean, lean/Interna/Independencia.lean
+theorem Interna.equiconsistency_UNI_ERD : Consistent (ZFC ∪ {ERD}) ↔ Consistent (ZFC ∪ {UNI})
 theorem Interna.not_proves_UNI : ¬ Proves ZFC UNI
 theorem Interna.not_refutes_UNI_iff : ¬ Proves ZFC UNI.neg ↔ Consistent (ZFC ∪ {ERD})
-
--- lean/RaylessOrdinals/Complete.lean
-theorem RaylessOrdinals.positive_iff_of_gch (gch : ∀ θ : Cardinal.{u}, ℵ₀ ≤ θ → 2 ^ θ = Order.succ θ)
-    {α : Ordinal.{u}} (hα : Order.IsSuccLimit α) :
-    HasPathOrIndepSetOfType α ↔
-      ∀ p ∈ CNF ω α, p.1.card.IsRegular → ℵ₀ < p.1.card → ω ≤ p.1 / p.1.card.ord →
-        ¬ Obstruction p.1.card (p.1 / p.1.card.ord)
 ```
 
-The theorem `not_proves_UNI` has no hypothesis because Lean's type theory proves that ZFC is consistent. The relative version is
-`consistent_not_UNI`.
+"In ZFC" refers to the written proofs. Lean checks the theorems about ordinals in its own type theory, which is stronger than ZFC. The theorem `not_proves_UNI`
+has no hypothesis because Lean proves that ZFC is consistent. The relative version is `Interna.consistent_not_UNI`. The constructible universe of a model is presented as
+a structure on the ordinals of the model. Its identification with the usual L is proved in Section 11 of the paper and not in Lean, and the equiconsistency does not depend on it.
 
 ## Contents
 
@@ -108,10 +133,12 @@ bash verify.sh --full    # the complete procedure, see REPRODUCIBILITY.md
 
 ## Status
 
+Version 2.0. Version 1.0 contained the equiconsistency and the criterion under GCH, and left the answer slot of `erdos_601` open.
+
 The work was prepared with extensive AI assistance: OpenAI Codex with GPT-6.3 Astra in a first phase, then Claude Opus 5.6
 (last section of the paper). The author directed the project and has not independently verified the proofs. No human expert has reviewed the
-work, and no external report exists. No claim of priority is made. Before publication the Lean verification had been run only on the author's
-computer, in two phases on 26 and 27 December 2026. Runs of the public workflow come after publication, so this text cannot record their results. They are
+work. Before publication this version had been verified only on the author's computer, on 27 December 2026, in one uninterrupted run from a clean copy.
+Runs of the public workflow come after publication, so this text cannot record their results. They are
 listed on the page [Actions](https://github.com/jrusakie/erdos-601/actions/workflows/lean.yml) of the repository. No third party is known to have repeated the verification
 ([`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)).
 

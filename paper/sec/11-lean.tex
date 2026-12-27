@@ -1,6 +1,6 @@
 \section{Formal verification}\label{sec:lean}
 
-The formalization consists of two Lean~4 libraries \cite{Lean4}, checked with Lean 4.36.0 and Mathlib \cite{Mathlib2020}. The first one, \code{RaylessOrdinals}, contains the theorems of \(\ZFC\) in Sections~\ref{sec:orders}--\ref{sec:class} and the combinatorial part of Section~\ref{sec:strength}, as listed in Table~\ref{tab:zfc}. The statements on Cohen extensions and on \(L\) are treated in the second library,
+The formalization consists of two Lean~4 libraries \cite{Lean4}, checked with Lean 4.36.0 and Mathlib \cite{Mathlib2020}. The first one, \code{RaylessOrdinals}, contains the theorems of \(\ZFC\) in Sections~\ref{sec:orders}--\ref{sec:omega2} and the combinatorial part of Section~\ref{sec:strength}, as listed in Table~\ref{tab:zfc}. The statements on Cohen extensions and on \(L\) are treated in the second library,
 \code{Interna}, which proves the statements about consistency.
 
 \subsection{Theorems of ZFC}
@@ -15,25 +15,56 @@ def HasPathOrIndepSetOfType (α : Ordinal.{u}) : Prop :=
     (∃ s : Set α.ToType, G.IsIndepSet s ∧ typeLT s = α)
 \end{verbatim}
 \end{quote}
-This is the text of the predicate in the file for Problem~601 in Google DeepMind's Formal Conjectures \cite{FormalConjectures601}. The module \code{OfficialStatement} repeats four variants from that file:
-\code{universal}, which is \(\U\), \code{omega\_1\_omega\_plus\_2}, which is \(P(\omega_1^{\omega+2})\), \code{erdos\_hajnal\_milner\_1970}, which is \(P(\alpha)\) for all limit ordinals \(\alpha<\omega_1^{\omega+2}\), and \code{at\_omega}, which is \(P(\omega)\). The last two are proved, and the first two are refuted from \(\CH\). The main statement \code{erdos\_601} of that file has a slot for the answer, a predicate on ordinals. We do not fill it, and in this sense the general question remains open in the formalization.
-If \(\ZFC\) with an \(\omega\)-Erd\H os cardinal is consistent, the answer ``all'' can be neither proved nor refuted in \(\ZFC\). The formal version is stated below.
+This is the text of the predicate in the file for Problem~601 in Google DeepMind's Formal Conjectures \cite{FormalConjectures601}. The main statement \code{erdos\_601} of that file says that \(P(\alpha)\) is equivalent to \code{erdos\_601.answer α} for all limit ordinals \(\alpha\), where \code{erdos\_601.answer} is a predicate on ordinals that is left open. The module \code{OfficialStatement} proves the statement for the following answer, which is the criterion of Theorem~\ref{thm:answer}. Here \code{Ix κ} is the set of ordinals below \(\kappa\), and
+\code{v <+: w} says that the list \code{v} is an initial segment of \code{w}.
+\begin{quote}\small
+\begin{verbatim}
+def Evades {A : Type v} (g : List A → A) (v : List A) : Prop :=
+  ∀ (u : List A) (a : A), u ++ [a] <+: v → g u ≠ a
 
-Table~\ref{tab:zfc} lists the main theorems. In Lean, \code{Free} is stated for lists in place of finite sequences. \code{RankGE f a} is the relation \(\|f\|\ge a\) of Section~\ref{sec:large}, and \code{rankOf f} is the supremum of the ordinals \(a\) with this property. For an uncountable index set it is the largest such \(a\), so \(F_\theta(b)\) is \code{rankOf} of the constant function \(b\) on \(\theta\). \code{Obstruction} is Definition~\ref{def:obstruction}. \code{CohenMA l} is Martin's axiom for at most \(l\) dense subsets of
-\(\operatorname{Fn}(l,2)\).
+def Predictable (κ : Cardinal.{u}) (b : Ordinal.{u}) : Prop :=
+  ∃ w : b.ToType → List (Ix κ),
+    (¬ ∃ f : ℕ → Ix κ, ∀ n : ℕ, ∃ y,
+        List.ofFn (fun i : Fin n => f i) <+: w y) ∧
+    ∀ g : List (Ix κ) → Ix κ, typeLT {y | Evades g (w y)} < b
 
-Three rows need a comment. In Proposition~\ref{prop:local} the theorem \code{negative\_of\_not\_free} covers uncountable \(\theta\), and \code{negative\_of\_ch} is the case \(\theta=\aleph_0\) with \(b=\omega\). In Corollary~\ref{cor:continuum} the theorem \code{free\_of\_universal} covers uncountable \(\theta\).
+def erdos_601.answer : Ordinal.{0} → Prop := fun α =>
+  ∀ p ∈ CNF ω α, ¬ Predictable (ω ^ p.1).card (ω ^ p.1)
+
+theorem erdos_601 :
+    ∀ α : Ordinal.{0}, Order.IsSuccLimit α →
+      (HasPathOrIndepSetOfType α ↔ erdos_601.answer α)
+\end{verbatim}
+\end{quote}
+A slot of this kind could be filled by the predicate \(P\) itself, and the theorem would then say nothing. That the answer given here is not of this kind has to be judged by reading its definition: it speaks of finite sequences of ordinals and of functions on them, and not of graphs, paths or independent sets. The theorems \code{erdos\_601.answer\_of\_lt} and \code{erdos\_601.not\_answer\_of\_ch} say that the answer is true for all limit ordinals below \(\omega_1^{\omega+2}\), and false for \(\omega_1^{\omega+2}\) under \(\CH\).
+
+The module also treats four variants from the same file:
+\code{universal}, which is \(\U\), \code{omega\_1\_omega\_plus\_2}, which is \(P(\omega_1^{\omega+2})\), \code{erdos\_hajnal\_milner\_1970}, which is \(P(\alpha)\) for all limit ordinals \(\alpha<\omega_1^{\omega+2}\), and \code{at\_omega}, which is \(P(\omega)\). The last two are proved, and the first two are refuted from \(\CH\).
+
+Table~\ref{tab:zfc} lists the main theorems. In Lean, \code{Free} is stated for lists in place of finite sequences. \code{RankGE f a} is the relation \(\|f\|\ge a\) of Section~\ref{sec:large}, and \code{rankOf f} is the supremum of the ordinals \(a\) with this property. For an uncountable index set it is the largest such \(a\), so \(F_\theta(b)\) is \code{rankOf} of the constant function \(b\) on \(\theta\). \code{Obstruction} is Definition~\ref{def:obstruction}, and \code{UniversalFamily} is Definition~\ref{def:universal}. \code{CohenMA l} is Martin's axiom for at most \(l\) dense subsets of
+\(\operatorname{Fn}(l,2)\). \code{Dominated κ} says that there are \(\kappa\) functions from \(\omega\) to \(\omega\) such that every function is bounded everywhere by one of them. For infinite \(\kappa\) this is equivalent to \(\dn\le\kappa\).
+
+Some rows need a comment. In Theorem~\ref{thm:bounds}\,(a) the Lean theorem has the hypothesis on slaloms. The theorem of Bartoszy\'nski, by which it is equivalent to \(\operatorname{cof}(\mathcal N)=\aleph_1\), is not formalized. In Proposition~\ref{prop:local} the theorem \code{negative\_of\_not\_free} covers uncountable \(\theta\), and \code{negative\_of\_ch} is the case \(\theta=\aleph_0\) with \(b=\omega\). In Corollary~\ref{cor:continuum} the theorem \code{free\_of\_universal} covers uncountable \(\theta\).
 For \(\theta=\aleph_0\) the hypothesis \(2^\theta=\theta^+\) contradicts \code{aleph\_add\_two\_le\_power} for \(n=0\). Lemma~\ref{lem:expand} is stated in Lean for sets of type at least \(\omega^\eta\) and \(\omega^\xi\), and the form in the paper follows by passing to initial segments.
 
-\begin{table}[ht]
+\begin{table}[p]
 \centering\small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.40\textwidth}>{\raggedright\arraybackslash}p{0.56\textwidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.36\textwidth}>{\raggedright\arraybackslash}p{0.60\textwidth}@{}}
 \toprule
 Statement & Lean theorem in \code{RaylessOrdinals}\\
 \midrule
 Lemma~\ref{lem:normal} & \code{exists\_normalOrder}, \code{NormalOrder.rayless}\\
 Lemma~\ref{lem:sums} & \code{positive\_iff\_terms}, \code{positive\_of\_powers}\\
 Theorem~\ref{thm:small}\,(b) & \code{positive\_of\_cohenMA}, \code{positive\_of\_countable}\\
+Lemma~\ref{lem:finitepower} & \code{not\_predictable\_of\_finite}\\
+Theorem~\ref{thm:seqgraph} & \code{exists\_graph\_of\_sequences}\\
+Theorem~\ref{thm:kb} & \code{exists\_rayless\_of\_evasion}, \code{not\_positive\_of\_predictable}, \code{predictable\_of\_not\_positive}\\
+Corollary~\ref{cor:shift} & \code{positive\_ord\_mul\_iff}, \code{predictable\_ord\_mul\_iff}, \code{Predictable.ord\_mul}\\
+Theorem~\ref{thm:singular} & \code{positive\_of\_singular}\\
+Lemmas~\ref{lem:guessing}, \ref{lem:schedule} & \code{exists\_guessing}, \code{exists\_schedule}\\
+Lemmas~\ref{lem:thin}, \ref{lem:expand} & \code{NormalOrder.thin\_family}, \code{exists\_expansion}, \code{expansionCost\_lt}\\
+Theorem~\ref{thm:answer} & \code{positive\_iff\_not\_predictable}, \code{Official.erdos\_601}\\
+Corollary~\ref{cor:universal}, Remark~\ref{rem:shift} & \code{universal\_iff\_not\_predictable}, \code{positive\_iff}\\
 Lemma~\ref{lem:erdosfree} & \code{free\_of\_erdos}\\
 Lemmas~\ref{lem:norank}, \ref{lem:flat} & \code{no\_rank\_of\_free}, \code{jump\_of\_not\_free}, \code{free\_iff\_rankOf}\\
 Lemma~\ref{lem:parallel}, Corollary~\ref{cor:setmap} & \code{parallel\_antichains}, \code{setMapping\_of\_negative}\\
@@ -41,13 +72,19 @@ Theorem~\ref{thm:large} & \code{positive\_of\_free}\\
 Theorem~\ref{thm:suff}\,(a) & \code{universal\_iff\_of\_free}\\
 Combinatorial part of Theorem~\ref{thm:suff}\,(b) & \code{universal\_of\_free\_of\_cohenMA}\\
 Theorem~\ref{thm:criterion} & \code{obstruction\_of\_setMapping}, \code{setMapping\_of\_obstruction}\\
-Theorem~\ref{thm:graph} & \code{exists\_graph}\\
-Theorem~\ref{thm:classification} & \code{classification}, \code{positive\_of\_not\_obstruction}, \code{positive\_of\_finite\_exponent}\\
+Lemmas~\ref{lem:universal}, \ref{lem:gate} & \code{UniversalFamily.exists\_graph}, \code{UniversalFamily.predictable}, \code{universalFamily\_of\_power\_le}\\
+Theorem~\ref{thm:graph}, Corollary~\ref{cor:negative} & \code{exists\_graph}, \code{SetMapping.negative}\\
+Theorem~\ref{thm:classification} & \code{classification}, \code{positive\_of\_not\_obstruction}, \code{positive\_of\_finite\_exponent}, \code{predictable\_iff\_obstruction}\\
 Corollary~\ref{cor:successor} & \code{positive\_iff\_rankOf\_of\_limit}, \code{positive\_iff\_rankOf\_of\_succ}\\
 Corollary~\ref{cor:ch} and the text after it & \code{positive\_below}, \code{positive\_iff\_of\_ch}, \code{positive\_of\_lt\_threshold}, \code{positive\_iff\_lt\_threshold}\\
-Lemmas~\ref{lem:thin}, \ref{lem:expand} & \code{NormalOrder.thin\_family}, \code{exists\_expansion}, \code{expansionCost\_lt}\\
-Theorem~\ref{thm:singular} & \code{positive\_of\_singular}\\
 Theorem~\ref{thm:gch} & \code{positive\_iff\_of\_gch}\\
+Lemma~\ref{lem:boundedrank}, Proposition~\ref{prop:least} & \code{not\_rankGE\_of\_le}, \code{not\_predictable\_of\_lt\_succ}, \code{not\_predictable\_of\_lt\_limit}\\
+Theorem~\ref{thm:onebit} & \code{dichotomy}, \code{predictable\_aleph\_one\_iff}, \code{universalFamily\_iff\_not\_threshold}, \code{strong\_failure}\\
+Theorem~\ref{thm:bounds} & \code{universalFamily\_of\_slaloms}, \code{not\_threshold\_of\_slaloms}, \code{dominated\_of\_predictable}, \code{positive\_of\_not\_dominated}\\
+Lemma~\ref{lem:layers} & \code{exists\_layers}\\
+Lemmas~\ref{lem:intervals}, \ref{lem:witness}, \ref{lem:chains} & \code{Clocks.exists\_intervals}, \code{Clocks.common\_witness}, \code{exists\_chain\_bound}\\
+Lemma~\ref{lem:pools}, Proposition~\ref{prop:domination} & \code{exists\_pools}, \code{dominated\_of\_sequences}\\
+Section~\ref{sec:selector} & \code{universalFamily\_of\_predictable}\\
 Proposition~\ref{prop:local} & \code{negative\_of\_not\_free}, \code{negative\_of\_ch}\\
 Lemma~\ref{lem:down} & \code{free\_of\_free\_succ}, \code{not\_free\_aleph}\\
 Corollary~\ref{cor:continuum} & \code{free\_of\_universal}, \code{aleph\_add\_two\_le\_power}\\
@@ -65,8 +102,8 @@ set that is order isomorphic to \(\alpha\). \code{ERD} says that some set \(X\) 
 \begin{quote}\small
 \begin{minipage}{\linewidth}
 \begin{verbatim}
-theorem relative_consistency :
-    Consistent (ZFC ∪ {ERD}) → Consistent (ZFC ∪ {UNI})
+theorem relative_consistency (h : Consistent (ZFC ∪ {ERD})) :
+    Consistent (ZFC ∪ {UNI})
 theorem equiconsistency_UNI_ERD :
     Consistent (ZFC ∪ {ERD}) ↔ Consistent (ZFC ∪ {UNI})
 theorem not_proves_UNI : ¬ Proves ZFC UNI
@@ -109,17 +146,19 @@ Proposition~\ref{prop:generic}, a statement on forcing & partial: as a consequen
 Theorem~\ref{thm:small}\,(a), \(\chi\) Cohen reals & partial: \(\chi=\theta^+\) and \(|\alpha|\le\theta\), by \code{mac\_ext} and the lemmas \code{good\_small}, \code{exists\_NO} and \code{good\_of\_ind} used in \code{uni\_of}. There is no separate theorem\\
 Theorem~\ref{thm:suff}\,(b), \(\chi\ge\theta\) Cohen reals & partial: \(\chi=\theta^+\), with \(\Free(\theta^+)\) as hypothesis, \code{free\_ext}. The combinatorial part is complete, \code{universal\_of\_free\_of\_cohenMA}\\
 Lemma~\ref{lem:descent}, \(L\models\erd\theta\) & partial: some set of \(L\) in place of \(\theta\), \code{free\_L} and \code{erd\_of\_free\_cst}. This suffices for Theorem~\ref{thm:lower}\\
+Theorem~\ref{thm:bounds}\,(a), \(\operatorname{cof}(\mathcal N)=\aleph_1\) & partial: with the hypothesis on slaloms, \code{universalFamily\_of\_slaloms}. The theorem of Bartoszy\'nski is cited\\
 Theorem~\ref{thm:lower}, first proof & none. It uses Jensen's covering theorem and the theory of \(0^\sharp\), which are cited\\
 Lemma~\ref{lem:sch} & none. It uses the covering theorem\\
 Remark~\ref{rem:strength}, \(\ZFC+\U\) proves \(\Con(\ZFC)\) & none\\
 Proposition~\ref{prop:measurable}, measurable cardinals & none. It uses theorems of Koepke, which are cited\\
 Remark~\ref{rem:critical}, the critical sequence & none. It is a comment and is not used in a proof\\
+Comparisons with the work of others after Corollary~\ref{cor:shift} and in Remark~\ref{rem:shift}, and the answer to a question of Larson after Corollary~\ref{cor:ch} & none. They are not used in a proof\\
 \bottomrule
 \end{tabular}
 \caption{Statements without a complete formal counterpart.}\label{tab:cover}
 \end{table}
 
-The arguments of Sections~\ref{sec:orders}--\ref{sec:strength} that are needed for the equiconsistency are carried out for sets of the model that are well-ordered in the model. The general criterion of Theorem~\ref{thm:criterion}, the classification theorems and Theorem~\ref{thm:singular} are not needed there, and they are formalized only in the first library.
+The arguments of Sections~\ref{sec:orders}--\ref{sec:strength} that are needed for the equiconsistency are carried out for sets of the model that are well-ordered in the model. The criterion of Theorem~\ref{thm:answer}, the rank criterion of Theorem~\ref{thm:criterion}, the classification theorems and the results of Section~\ref{sec:omega2} are not needed there, and they are formalized only in the first library.
 
 The formal proof adds \(\theta^+\) Cohen reals and not \(\theta\). The theorem \code{Final.uni\_ext} says that, if \(\erd\theta\) holds in a model of \(\ZFC\), then \(\U\) holds in its extension by any filter on \(\operatorname{Fn}(\theta^+,2)\) that is generic over the model. Since \(\erd\theta\) passes to larger cardinals, this is Theorem~\ref{thm:main}\,(a) for the cardinal \(\theta^+\), and it is an instance of Theorem~\ref{thm:suff}\,(b) with \(\chi=\theta^+\). In the formal proof \(\Free(\theta^+)\) is derived from \(\erd\theta\). This suffices for the equiconsistency, which needs only that \emph{some} forcing extension
 satisfies \(\U\). The choice of \(\theta^+\) is one of convenience: the ordinals that are not covered by \(\Free(\theta^+)\) have size at most \(\theta\), so it is enough to have Martin's axiom for \(\theta\) dense subsets of \(\operatorname{Fn}(\theta,2)\) in the extension. The statement with exactly \(\theta\) Cohen reals is proved in Sections~\ref{sec:small} and~\ref{sec:large} and has no formal counterpart.
@@ -129,13 +168,14 @@ The formal proof of \code{erd\_L\_of\_uni} is that of Section~\ref{sec:direct}. 
 
 \subsection{Reproducibility}
 
-The distribution contains the Lean sources with all dependencies fixed by commit, the scripts that check them, and the records of a verification made on the author's computer on 26 and 27 December 2026. This verification had two phases. In the first one all 166 modules, with 33\,534 lines, were compiled from source. The compiled files of Mathlib came from its official cache. In the second one the remaining checks were run on the files compiled in the first phase.
-The sources and the choice of the theorems to be checked were the same in both phases. The results are as follows.
+The distribution contains the Lean sources with all dependencies fixed by commit, the scripts that check them, and the records of a verification made on the author's computer on 27 December 2026. It was one uninterrupted run of the command \code{bash verify.sh -{}-full} on a clean copy, without compiled files of the project. The compiled files of Mathlib came from its official cache. The results are as follows.
 \begin{enumerate}[label=(\arabic*)]
-\item Each of the 5\,007 declarations of the project, among them 3\,373 theorems, depends on no axioms other than \code{propext}, \code{Classical.choice} and \code{Quot.sound}.
-\item The proofs of 270 selected theorems, among them the four theorems displayed above and all theorems in Table~\ref{tab:zfc}, were exported with everything on which they depend, 16\,245 declarations in total. Lean's kernel, run on the exported file by the program \code{leanchecker}, and the independent kernel Nanoda accepted this file from an empty environment. A third checker, \code{con-ron}, accepted it as well.
-\item A second file, with the 4\,971 declarations of the project that a kernel can check and everything on which these depend, 17\,935 declarations in total, was accepted by the first two kernels. The other 36 names are auxiliary functions generated by the compiler, and no checked declaration depends on them.
+\item All 180 modules, with 37,225 lines, were compiled from source.
+\item Each of the 5,374 declarations of the project, among them 3,629 theorems, depends on no axioms other than \code{propext}, \code{Classical.choice} and \code{Quot.sound}.
+\item The definition of the predicate, the statement \code{erdos\_601} and its four variants were read from the file of Formal Conjectures, and Lean checked the theorems of the project against this text, with the answer displayed above.
+\item The proofs of 459 selected theorems, among them all theorems displayed in this section and all theorems in Table~\ref{tab:zfc}, were exported with everything on which they depend, 17,407 declarations in total. Lean's kernel, run on the exported file by the program \code{leanchecker}, and the independent kernel Nanoda accepted this file from an empty environment. A third checker, \code{con-ron}, accepted it as well.
+\item A second file, with the 5,331 declarations of the project that a kernel can check and everything on which these depend, 19,129 declarations in total, was accepted by the first two kernels. The other 43 names are auxiliary functions generated by the compiler, and no checked declaration depends on them.
 \item The root module was replayed by \code{leanchecker} with all its imports, Mathlib included, from an empty environment.
-\item Altered statements, proofs, axioms, dependencies, exports and logs were rejected in all cases.
+\item Altered statements, definitions, proofs, axioms, dependencies, exports and logs were rejected in all cases.
 \end{enumerate}
-The three checkers read a file written by one program, \code{leanexport}, and they are distributed with Lean. So they are not independent in every respect. The complete procedure has a single command, \code{bash verify.sh -{}-full}. At the time of writing it has not been run without interruption from a clean copy, and it has not been run on another machine. The Lean files, the scripts and the records are available at \url{https://github.com/jrusakie/erdos-601}. The file \code{REPRODUCIBILITY.md} there contains the versions, the times, the hashes of the exported files, and the status of later runs.
+The three checkers read a file written by one program, \code{leanexport}, and they are distributed with Lean. So they are not independent in every respect. At the time of writing this version has not been verified on another machine. The Lean files, the scripts and the records are available at \url{https://github.com/jrusakie/erdos-601}. The file \code{REPRODUCIBILITY.md} there contains the versions, the times, the hashes of the exported files, and the status of later runs.

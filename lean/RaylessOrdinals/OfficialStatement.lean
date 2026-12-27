@@ -1,4 +1,4 @@
-import RaylessOrdinals.Main
+import RaylessOrdinals.Answer
 
 /-!
 # The statement in Formal Conjectures
@@ -8,7 +8,9 @@ from `FormalConjectures/ErdosProblems/601.lean` at commit
 `d3dbc6f0a6e87ee69238d653b045db30ca5a6c63` (Google LLC and contributors, Apache License 2.0). The
 complete file is `spec/601.lean.txt`, and `checks/certify.py` compares the two texts.
 
-Formal Conjectures leaves the answer to `erdos_601` open. Nothing here fills that slot.
+Formal Conjectures leaves the answer to `erdos_601` open. Here `erdos_601.answer` fills that slot
+with the criterion of `positive_iff_not_predictable`, which is a statement about finite sequences of
+ordinals and guessing functions, and `erdos_601` is the official statement with this answer.
 -/
 
 open Cardinal Ordinal SimpleGraph
@@ -88,5 +90,35 @@ theorem erdos_hajnal_milner_1970 :
     have h2 : (ω : Ordinal.{0}) + 2 = ω + 1 + 1 := by rw [add_assoc, one_add_one_eq_two]
     rw [h2] at hlt'
     exact Order.lt_add_one_iff.1 hlt'
+
+/-- The answer to the official question: no term `ω ^ δ` of the Cantor normal form of `α` is
+predictable at its cardinality. The definition of `Predictable` does not mention graphs, paths or
+independent sets. -/
+def erdos_601.answer : Ordinal.{0} → Prop := fun α =>
+  ∀ p ∈ CNF ω α, ¬ Predictable (ω ^ p.1).card (ω ^ p.1)
+
+/-- The official statement `erdos_601`, with the answer `erdos_601.answer`. -/
+theorem erdos_601 :
+    ∀ α : Ordinal.{0}, Order.IsSuccLimit α →
+      (HasPathOrIndepSetOfType α ↔
+        erdos_601.answer α) :=
+  fun _ hα => positive_iff_not_predictable hα
+
+/-! ### Two values of the answer
+
+Under the continuum hypothesis the answer is not constant on the limit ordinals. In a universe in
+which `P(α)` holds for all limit ordinals it is true for all of them. -/
+
+/-- In `ZFC` the answer is positive for all limit ordinals below `ω₁ ^ (ω + 2)`. -/
+theorem erdos_601.answer_of_lt {α : Ordinal.{0}} (hα : Order.IsSuccLimit α)
+    (hlt : α < ω_ 1 ^ (ω + 2)) : erdos_601.answer α :=
+  (positive_iff_not_predictable hα).1 (erdos_hajnal_milner_1970 α hα hlt)
+
+/-- Under the continuum hypothesis the answer is negative for `ω₁ ^ (ω + 2)`. -/
+theorem erdos_601.not_answer_of_ch (hCH : 2 ^ (ℵ₀ : Cardinal.{0}) = ℵ₁) :
+    ¬ erdos_601.answer (ω_ 1 ^ (ω + 2)) := by
+  have hα : Order.IsSuccLimit (ω_ 1 ^ (ω + 2) : Ordinal.{0}) :=
+    isSuccLimit_opow_left (isSuccLimit_omega 1) (omega0_pos.trans_le le_self_add).ne'
+  exact fun h => not_omega_1_omega_plus_2_of_ch hCH ((positive_iff_not_predictable hα).2 h)
 
 end RaylessOrdinals.Official

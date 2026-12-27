@@ -1,5 +1,5 @@
 import RaylessOrdinals.Criterion
-import RaylessOrdinals.Graph
+import RaylessOrdinals.UniversalFamily
 import RaylessOrdinals.Descent
 import RaylessOrdinals.Ascent
 import RaylessOrdinals.FreeSequences

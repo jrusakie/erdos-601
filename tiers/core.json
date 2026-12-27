@@ -29,13 +29,27 @@
   "RaylessOrdinals.NoRank",
   "RaylessOrdinals.Jump",
   "RaylessOrdinals.Criterion",
-  "RaylessOrdinals.Graph",
+  "RaylessOrdinals.UniversalFamily",
   "RaylessOrdinals.Descent",
   "RaylessOrdinals.Ascent",
   "RaylessOrdinals.Cohen",
   "RaylessOrdinals.Sums",
   "RaylessOrdinals.Forest",
   "RaylessOrdinals.Antichains",
+  "RaylessOrdinals.EvasionNecessary",
+  "RaylessOrdinals.EvasionSufficient",
+  "RaylessOrdinals.Closure",
+  "RaylessOrdinals.Guessing",
+  "RaylessOrdinals.Schedule",
+  "RaylessOrdinals.Answer",
+  "RaylessOrdinals.LeastCandidates",
+  "RaylessOrdinals.Clocks",
+  "RaylessOrdinals.Pools",
+  "RaylessOrdinals.Domination",
+  "RaylessOrdinals.Layers",
+  "RaylessOrdinals.Search",
+  "RaylessOrdinals.Slaloms",
+  "RaylessOrdinals.Dichotomy",
   "RaylessOrdinals.OfficialStatement",
   "Interna.Fuerza",
   "Interna.Fidelidad",
@@ -80,6 +94,10 @@
     "file": "RaylessOrdinals/OfficialStatement.lean"
    },
    {
+    "official": "theorem erdos_601 :",
+    "file": "RaylessOrdinals/OfficialStatement.lean"
+   },
+   {
     "official": "theorem erdos_hajnal_milner_1970 :",
     "file": "RaylessOrdinals/OfficialStatement.lean"
    },
@@ -98,12 +116,14 @@
    ],
    "theorems": {
     "at_omega": "RaylessOrdinals.Official.at_omega",
-    "erdos_hajnal_milner_1970": "RaylessOrdinals.Official.erdos_hajnal_milner_1970"
+    "erdos_hajnal_milner_1970": "RaylessOrdinals.Official.erdos_hajnal_milner_1970",
+    "erdos_601": "RaylessOrdinals.Official.erdos_601"
    },
    "refuted_under_ch": {
     "erdos_601.variants.universal": "RaylessOrdinals.Official.not_universal_of_ch",
     "omega_1_omega_plus_2": "RaylessOrdinals.Official.not_omega_1_omega_plus_2_of_ch"
-   }
+   },
+   "answer": "RaylessOrdinals.Official.erdos_601.answer"
   }
  },
  "mutations": [
@@ -120,6 +140,14 @@
    "old": "theorem not_ch_of_universal (hU : Universal.{u}) : 2 ^ (ℵ₀ : Cardinal.{u}) ≠ ℵ₁ := fun hCH =>",
    "new": "theorem not_ch_of_universal : 2 ^ (ℵ₀ : Cardinal.{u}) ≠ ℵ₁ := fun hCH =>",
    "expect": "Unknown identifier `hU`"
+  },
+  {
+   "name": "altered bound in the definition of predictable ordinals",
+   "file": "RaylessOrdinals/Evasion.lean",
+   "old": "typeLT {y | Evades g (w y)} < b",
+   "new": "typeLT {y | Evades g (w y)} ≤ b",
+   "expect": "(?i)mismatch",
+   "consumer": "RaylessOrdinals/EvasionSufficient.lean"
   },
   {
    "name": "exchanged quantifiers in a definition",
@@ -263,6 +291,38 @@
    "altered": "∀ {θ : Cardinal.{u}}, RaylessOrdinals.Free θ → Consistent (ZFC ∪ {UNI})",
    "term": "Interna.consistent_UNI_of_erdosRelation",
    "expect": "(?i)type mismatch"
+  },
+  {
+   "name": "criterion: negation removed",
+   "open": "Set Ordinal Cardinal RaylessOrdinals",
+   "original": "∀ {α : Ordinal.{u}}, Order.IsSuccLimit α → (HasPathOrIndepSetOfType α ↔ ∀ p ∈ CNF ω α, ¬ Predictable (ω ^ p.1).card (ω ^ p.1))",
+   "altered": "∀ {α : Ordinal.{u}}, Order.IsSuccLimit α → (HasPathOrIndepSetOfType α ↔ ∀ p ∈ CNF ω α, Predictable (ω ^ p.1).card (ω ^ p.1))",
+   "term": "fun h => RaylessOrdinals.positive_iff_not_predictable h",
+   "expect": "(?i)type mismatch"
+  },
+  {
+   "name": "criterion: limit hypothesis removed",
+   "open": "Set Ordinal Cardinal RaylessOrdinals",
+   "original": "∀ {α : Ordinal.{u}}, Order.IsSuccLimit α → (HasPathOrIndepSetOfType α ↔ ∀ p ∈ CNF ω α, ¬ Predictable (ω ^ p.1).card (ω ^ p.1))",
+   "altered": "∀ {α : Ordinal.{u}}, (HasPathOrIndepSetOfType α ↔ ∀ p ∈ CNF ω α, ¬ Predictable (ω ^ p.1).card (ω ^ p.1))",
+   "term": "RaylessOrdinals.positive_iff_not_predictable",
+   "expect": "(?i)type mismatch"
+  },
+  {
+   "name": "criterion: definition written out, evasion weakened",
+   "open": "Set Ordinal Cardinal RaylessOrdinals",
+   "original": "∀ {κ : Cardinal.{u}} {b : Ordinal.{u}}, ℵ₀ ≤ κ → b.card ≤ κ → (∃ w : b.ToType → List (Ix κ), (¬ ∃ f : ℕ → Ix κ, ∀ n : ℕ, ∃ y, List.ofFn (fun i : Fin n => f i) <+: w y) ∧ ∀ g : List (Ix κ) → Ix κ, typeLT {y | ∀ (u : List (Ix κ)) (a : Ix κ), u ++ [a] <+: w y → g u ≠ a} < b) → ¬ HasPathOrIndepSetOfType b",
+   "altered": "∀ {κ : Cardinal.{u}} {b : Ordinal.{u}}, ℵ₀ ≤ κ → b.card ≤ κ → (∃ w : b.ToType → List (Ix κ), (¬ ∃ f : ℕ → Ix κ, ∀ n : ℕ, ∃ y, List.ofFn (fun i : Fin n => f i) <+: w y) ∧ ∀ g : List (Ix κ) → Ix κ, typeLT {y | ∀ (u : List (Ix κ)) (a : Ix κ), u ++ [a] <+: w y → g u ≠ a} ≤ b) → ¬ HasPathOrIndepSetOfType b",
+   "term": "fun h k p => RaylessOrdinals.not_positive_of_predictable h k p",
+   "expect": "(?i)mismatch"
+  },
+  {
+   "name": "below omega_2: altered bound",
+   "open": "Set Ordinal Cardinal RaylessOrdinals",
+   "original": "(∀ α : Ordinal.{u}, Order.IsSuccLimit α → α.card ≤ ℵ₁ → HasPathOrIndepSetOfType α) ∨ ∀ α : Ordinal.{u}, Order.IsSuccLimit α → α.card ≤ ℵ₁ → (HasPathOrIndepSetOfType α ↔ α < (ℵ₁ : Cardinal.{u}).ord ^ (ω + 2))",
+   "altered": "(∀ α : Ordinal.{u}, Order.IsSuccLimit α → α.card ≤ ℵ₁ → HasPathOrIndepSetOfType α) ∨ ∀ α : Ordinal.{u}, Order.IsSuccLimit α → α.card ≤ ℵ₁ → (HasPathOrIndepSetOfType α ↔ α < (ℵ₁ : Cardinal.{u}).ord ^ (ω + 1))",
+   "term": "RaylessOrdinals.dichotomy",
+   "expect": "(?i)type mismatch"
   }
  ],
  "extra_kernels": [
@@ -288,6 +348,10 @@
   "RaylessOrdinals.Threshold",
   "RaylessOrdinals.Singular",
   "RaylessOrdinals.Complete",
+  "RaylessOrdinals.EvasionNecessary",
+  "RaylessOrdinals.EvasionSufficient",
+  "RaylessOrdinals.Answer",
+  "RaylessOrdinals.Dichotomy",
   "RaylessOrdinals.OfficialStatement",
   "Interna.Sentencias",
   "Interna.Fuerza",
@@ -301,6 +365,11 @@
   "universe u"
  ],
  "missing_controls": [
+  {
+   "file": "RaylessOrdinals/OfficialStatement.lean",
+   "old": "theorem erdos_601 :",
+   "new": "theorem erdos_601_renamed :"
+  },
   {
    "file": "RaylessOrdinals/OfficialStatement.lean",
    "old": "theorem not_universal_of_ch ",

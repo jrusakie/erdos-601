@@ -7,8 +7,8 @@ import RaylessOrdinals.Threshold
 `P(α)` holds for a limit ordinal `α` if and only if no exponent `δ` in the Cantor normal form of
 `α` with `κ = |δ|` regular and uncountable has an infinite obstructed quotient `δ / κ`. Exponents of
 countable size are covered by `positive_of_countable`, those of singular size by
-`positive_of_singular`, and those of regular uncountable size by `classification`. The hypothesis
-is used only for the two instances of cardinal arithmetic proved first.
+`positive_of_singular`, both in `ZFC`, and those of regular uncountable size by `classification`.
+The hypothesis is used only for the instance of cardinal arithmetic `regular_power_le_of_gch`.
 -/
 
 open Set Ordinal Cardinal
@@ -51,16 +51,6 @@ theorem regular_power_le_of_gch (gch : ∀ θ : Cardinal.{u}, ℵ₀ ≤ θ → 
     _ ≤ Cardinal.sum fun _ : Ix κ => κ := sum_le_sum _ _ hb
     _ = κ := by rw [sum_const', mk_ord_toType, mul_eq_self hunc.le]
 
-/-- Under the generalized continuum hypothesis `m ^ cof κ < κ` for singular `κ` and `m < κ`. -/
-theorem singular_power_lt_of_gch (gch : ∀ θ : Cardinal.{u}, ℵ₀ ≤ θ → 2 ^ θ = Order.succ θ)
-    {κ : Cardinal.{u}} (hunc : ℵ₀ < κ) (hsing : ¬ κ.IsRegular) (m : Cardinal.{u}) (hm : m < κ) :
-    m ^ κ.ord.cof < κ := by
-  have hs := IsSingular.of_not_isRegular hunc.le hsing
-  have hlt : max ℵ₀ (max m κ.ord.cof) < κ := max_lt hunc (max_lt hm hs.cof_ord_lt)
-  exact (power_le_succ_of_gch gch (le_max_left _ _)
-    ((le_max_left _ _).trans (le_max_right _ _))
-    ((le_max_right _ _).trans (le_max_right _ _))).trans_lt (hs.isSuccLimit.succ_lt hlt)
-
 /-! ### The classification -/
 
 /-- Classification of the principal ordinals `ω ^ δ` under the generalized continuum
@@ -92,9 +82,7 @@ theorem positive_opow_iff_of_gch (gch : ∀ θ : Cardinal.{u}, ℵ₀ ≤ θ →
     · have h := classification hreg hunc (regular_power_le_of_gch gch hreg hunc) hinf hcard hq0 hr
       rw [key]
       exact (not_iff_comm.1 h).symm.trans ⟨fun h _ _ _ => h, fun h => h hreg hunc hinf⟩
-  · exact iff_of_true
-      (positive_of_singular hunc hreg (singular_power_lt_of_gch gch hunc hreg) rfl)
-      fun h => absurd h hreg
+  · exact iff_of_true (positive_of_singular hunc hreg rfl) fun h => absurd h hreg
 
 /-- Complete classification under the generalized continuum hypothesis: `P(α)` holds if and only
 if, for every exponent `δ` of the Cantor normal form of `α` such that `κ = |δ|` is regular and

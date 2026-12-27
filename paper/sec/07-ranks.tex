@@ -1,13 +1,13 @@
-\section{Finite set mappings and rayless graphs}\label{sec:class}
+\section{Set mappings, ranks and the classification under \texorpdfstring{\(\GCH\)}{GCH}}\label{sec:class}
 
-Throughout this section \(\kappa\) is a regular uncountable cardinal. A \emph{set mapping} on an ordinal \(\beta\) is a function
+Throughout this section, except where stated otherwise, \(\kappa\) is a regular uncountable cardinal. A \emph{set mapping} on an ordinal \(\beta\) is a function
 \(F:\beta\to[\kappa]^{<\omega}\) such that \(\otp\{x<\beta:i\notin F(x)\}<\beta\) for every \(i<\kappa\). We write \(\SM_\kappa(\beta)\) if there is one.
 Equivalently, the sets \(M_i=\{x<\beta:i\notin F(x)\}\), \(i<\kappa\), are subsets of \(\beta\) of smaller order type such that the union of any infinitely many of them is \(\beta\). Systems with this \(\omega\)-covering property go back to Erd\H os, Hajnal and Milner. For every \(\beta<\omega_2\) they found \(\omega_1\) subsets of \(\beta\) of types less than \(\omega_1^{\omega+2}\)
 such that the union of any infinitely many of them is \(\beta\) \cite[Theorem~3]{EHM1970}. So \(\SM_{\omega_1}(\beta)\) holds for \(\omega_1^{\omega+2}\le\beta<\omega_2\). In \cite{EHM1978} they studied \(\omega_1\) subsets of powers of \(\omega_2\). They
 bound the ranks of the associated functions modulo the nonstationary ideal \cite[Theorem~1.2]{EHM1978} and construct such systems from strongly increasing sequences of functions \cite[Theorem~1.5]{EHM1978}. Lemma~\ref{lem:descent-rank} and Theorem~\ref{thm:criterion} are the analogues for \(\kappa\) sets and the ideal of finite sets.
 In \cite{EHM1970} the term set mapping itself is used in a different sense, for functions \(f\) with \(x\notin f(x)\) and their free sets.
 
-By Corollary~\ref{cor:setmap}, the failure of \(P(\kappa\cdot\kappa^\eta\cdot q)\) for some \(0<q<\kappa\) implies \(\SM_\kappa(\kappa^\eta)\). For infinite \(e\) with \(|e|\le\kappa\) we now determine
+If \(b\) is predictable at \(\kappa\), then \(\SM_\kappa(b)\) holds: for sequences \(w(y)\) as in Definition~\ref{def:predictable} let \(F(y)=\ran w(y)\), and use the predictors with constant values. By Corollary~\ref{cor:setmap}, the failure of \(P(\kappa\cdot\kappa^\eta\cdot q)\) for some \(0<q<\kappa\) implies \(\SM_\kappa(\kappa^\eta)\). For infinite \(e\) with \(|e|\le\kappa\) we now determine
 when \(\SM_\kappa(\kappa^e)\) holds, and we prove the converse implication for \(|\eta|\le\kappa\) under \(\kappa^{<\kappa}=\kappa\).
 
 \subsection{The rank criterion}
@@ -100,52 +100,46 @@ Fix \(i<\kappa\). For \(\nu\le i\) the points of \(I_\nu\) omitting \(i\) form a
 
 \subsection{From set mappings to rayless graphs}
 
-The next theorem is the source of all negative results in this paper. It replaces the more general construction of
-\cite{AtharvaRayless2026}, which works under a weaker hypothesis.
+A set mapping treats only predictors with constant values. The next definition describes what is needed to treat all of them.
+
+\begin{definition}\label{def:universal}
+A \emph{universal family} at an infinite cardinal \(\kappa\) is a map \(W:[\kappa]^{<\omega}\to\seq\kappa\) such that
+\begin{enumerate}[label=(U\arabic*)]
+\item\label{U1} there is no \(f:\omega\to\kappa\) such that every \(f\res n\) is an initial segment of some \(W(H)\), and
+\item\label{U2} for every predictor \(g\) on \(\kappa\) there is \(i<\kappa\) such that \(W(H)\) does not evade \(g\) for any finite \(H\subseteq\kappa\) with \(i\in H\).
+\end{enumerate}
+\end{definition}
+
+A map with the property corresponding to \ref{U2}, for sets of finite partial functions, is constructed in \cite{AtharvaRayless2026} for \(\kappa=\omega_1\) from the condition \(T_{\omega_1}\).
+
+\begin{lem}\label{lem:universal}
+Let \(\kappa\) be an infinite cardinal with a universal family \(W\).
+\begin{enumerate}[label=(\alph*)]
+\item Let \(|V|\le\kappa\) and \(F:V\to[\kappa]^{<\omega}\). There is a rayless graph on \(V\) such that for every independent set \(A\) there is \(i<\kappa\) with \(i\notin F(x)\) for all \(x\in A\).
+\item Let \(0<|b|\le\kappa\), and let \(F:b\to[\kappa]^{<\omega}\) be such that \(\otp\{y<b:i\notin F(y)\}<b\) for every \(i<\kappa\). Then \(b\) is predictable at \(\kappa\).
+\end{enumerate}
+\end{lem}
+\begin{proof}
+For (a) apply Theorem~\ref{thm:seqgraph} to \(q(x)=W(F(x))\). If \(A\) is independent and \(g\) is evaded by all \(q(x)\), \(x\in A\), take \(i\) from \ref{U2}. For (b) let \(w(y)=W(F(y))\). If \(i\) is as in \ref{U2} for \(g\), then \(i\notin F(y)\) for all \(y\) such that \(w(y)\) evades \(g\).
+\end{proof}
+
+\begin{lem}\label{lem:gate}
+If \(\kappa\) is regular uncountable and \(\kappa^{<\kappa}=\kappa\), then there is a universal family at \(\kappa\).
+\end{lem}
+\begin{proof}
+There are \(\kappa\) pairs \((\beta,f)\) with \(\omega\le\beta<\kappa\) and \(f:\seq\beta\to\beta\). Let \((\beta_i,f_i)\), \(i<\kappa\), enumerate them. Let \(H=\{i_1,\dots,i_n\}\), listed so that \(\beta_{i_1}\le\dots\le\beta_{i_n}\), with a fixed rule if there are equalities. Put
+\[
+   W(H)=\langle n,a_1,\dots,a_n\rangle,\qquad a_k=f_{i_k}(\langle n,a_1,\dots,a_{k-1}\rangle)\quad(1\le k\le n).
+\]
+By induction \(a_k<\beta_{i_k}\), so the arguments belong to the domains of the functions. The first term of \(W(H)\) determines its length, and \ref{U1} follows. Let \(g\) be a predictor. As \(\kappa\) is regular uncountable, there is \(\beta\) with \(\omega\le\beta<\kappa\) and \(g[\seq\beta]\subseteq\beta\). Let \((\beta_i,f_i)=(\beta,g\res\seq\beta)\). If \(i=i_k\in H\), then \(a_k=g(W(H)\res k)\), so \(W(H)\) does not evade \(g\).
+\end{proof}
 
 \begin{thm}\label{thm:graph}
 Let \(\kappa\) be regular uncountable with \(\kappa^{<\kappa}=\kappa\), let \(|V|\le\kappa\) and \(F:V\to[\kappa]^{<\omega}\). There is a rayless graph on \(V\) such that for every
 independent set \(A\) there is \(i<\kappa\) with \(i\notin F(x)\) for all \(x\in A\).
 \end{thm}
-
-A \emph{word} is a finite sequence \(w=\langle(d_1,c_1),\dots,(d_m,c_m)\rangle\), possibly empty, with \(\omega>d_1>\dots>d_m\ge0\) and \(c_i<\kappa\). We call \(d_i\) a rank and \(c_i\) a colour, and write
-\(w\sqsubseteq v\) if \(w\) is an initial segment of \(v\). A \emph{state} is a pair \(\sigma=(w,\ell)\) of a word and a natural number. Its \emph{cone} is
-\[
-   \operatorname{cone}(w,\ell)=\{v:w\sqsubseteq v\text{ and all entries of }v\text{ beyond }w\text{ have rank at least }\ell\}.
-\]
-Let \(m(r)=2^r-1\). The state \((w,\ell)\) is \emph{\(r\)-ready} if every rank in \(w\) is at least \(\ell+m(r)\). So \((\varnothing,0)\) is \(r\)-ready for all \(r\), and an \((r+1)\)-ready state is
-\(r\)-ready. A set \(B\) of words is \emph{thin} if for every \(v\in B\) there is a colour \(c\) such that no member of \(B\) has an initial segment of the form \(v\cat(d,c)\).
-
-\begin{lem}\label{lem:avoid}
-Let \(B\) be thin and let \(\sigma\) be \((r+1)\)-ready. There is an \(r\)-ready state \(\sigma'\) with \(\operatorname{cone}(\sigma')\subseteq\operatorname{cone}(\sigma)\setminus B\).
-\end{lem}
 \begin{proof}
-Let \(\sigma=(w,\ell)\) and \(d=\ell+m(r)\). As \(m(r+1)=2m(r)+1\), all ranks in \(w\) are at least \(d+1+m(r)\). So \((w,d+1)\) is \(r\)-ready, and its cone is contained in \(\operatorname{cone}(\sigma)\).
-If this cone misses \(B\) we are done. Otherwise let \(y\in B\cap\operatorname{cone}(w,d+1)\). All ranks in \(y\) are greater than \(d\). Let \(c\) be a colour that witnesses thinness of \(B\) at \(y\), and
-\(\sigma'=(y\cat(d,c),\ell)\). This is an \(r\)-ready state with \(\operatorname{cone}(\sigma')\subseteq\operatorname{cone}(\sigma)\), and its cone misses \(B\) by the choice of \(c\).
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:graph}]
-\emph{Rules.} Enumerate all states as \(\{\sigma^\xi:\xi<\kappa\}\) and let \(\Sigma_\beta=\{(\varnothing,0)\}\cup\{\sigma^\xi:\xi<\beta\}\) for \(\beta<\kappa\). By \(\kappa^{<\kappa}=\kappa\) there is an enumeration
-\(\{(\beta_i,f_i):i<\kappa\}\) of all pairs \((\beta,f)\) with \(\beta<\kappa\) and \(f:\Sigma_\beta\times\omega\to\Sigma_\beta\).
-
-\emph{The word of a vertex.} Let \(x\in V\) and \(F(x)=\{i_1,\dots,i_n\}\), listed so that \(\beta_{i_1}\le\dots\le\beta_{i_n}\). Let \(\sigma_0=(\varnothing,0)\). For \(1\le k\le n\) let
-\(\sigma_k=f_{i_k}(\sigma_{k-1},n-k)\) if this state is \((n-k)\)-ready and its cone is contained in \(\operatorname{cone}(\sigma_{k-1})\), and let \(\sigma_k=\sigma_{k-1}\) otherwise. By induction \(\sigma_k\) is
-\((n-k)\)-ready and belongs to \(\Sigma_{\beta_{i_k}}\), so the definition makes sense. Let \(w_x\) be the word of \(\sigma_n\). Since the cones decrease, \(w_x\in\operatorname{cone}(\sigma_k)\) for all
-\(k\le n\).
-
-\emph{Every thin set is avoided.} Let \(B\) be thin. We show that there is \(i<\kappa\) such that \(w_x\notin B\) for all \(x\) with \(i\in F(x)\). Let \(\rho(\sigma,r)\) be a state as in
-Lemma~\ref{lem:avoid} if \(\sigma\) is \((r+1)\)-ready, and \(\rho(\sigma,r)=\sigma\) otherwise. As \(\kappa\) is regular uncountable, there is \(\beta<\kappa\) such that \(\Sigma_\beta\) is closed under
-\(\rho(\cdot,r)\) for all \(r<\omega\). Choose \(i\) with \((\beta_i,f_i)=(\beta,\rho\res(\Sigma_\beta\times\omega))\). If \(i=i_k\in F(x)\), then \(\sigma_{k-1}\in\Sigma_\beta\) is \((n-k+1)\)-ready. So
-\(\sigma_k=\rho(\sigma_{k-1},n-k)\), and \(w_x\in\operatorname{cone}(\sigma_k)\) gives \(w_x\notin B\).
-
-\emph{The graph.} Let \(x\mapsto c_x\) be an injection of \(V\) into \(\kappa\). Let \(x\prec y\) mean that \(w_x\cat(d,c_x)\sqsubseteq w_y\) for some \(d\), and join \(x\) and \(y\) if \(x\prec y\) or \(y\prec x\). We check that
-\(\prec\) is a normal order. It is a strict partial order, and \(x\prec y\) implies that \(w_x\) is shorter than \(w_y\). Let \(x\prec z\) and \(y\prec z\), where \(w_x\) is not longer than \(w_y\). If it is shorter, then
-\(w_x\cat(d,c_x)\) is an initial segment of \(w_y\) and \(x\prec y\). If the lengths are equal, then \(w_x=w_y\) and \(c_x=c_y\), so \(x=y\). Hence \(z{\downarrow}\) is linearly ordered and finite. If
-\(x_0\prec x_1\prec\cdots\), then the last ranks of \(w_{x_1},w_{x_2},\dots\) would be strictly decreasing. So \(\prec\) is a normal order, and the graph is rayless by Lemma~\ref{lem:normal}.
-
-Let \(A\) be independent. The set \(B=\{w_x:x\in A\}\) is thin: for \(v=w_x\) with \(x\in A\) use the colour \(c_x\), since \(v\cat(d,c_x)\sqsubseteq w_y\) with \(y\in A\) would give \(x\prec y\). So there is \(i<\kappa\)
-with \(i\notin F(x)\) for all \(x\in A\).
+This follows from Lemmas~\ref{lem:universal}\,(a) and \ref{lem:gate}.
 \end{proof}
 
 \begin{cor}\label{cor:negative}
@@ -162,10 +156,10 @@ Let \(\kappa\) be regular uncountable with \(\kappa^{<\kappa}=\kappa\), let \(0<
 is not obstructed at \(\kappa\). The hypothesis \(\kappa^{<\kappa}=\kappa\) is used only for the failure of \(P(\kappa^e\cdot q)\) when \(e\) is obstructed.
 \end{thm}
 \begin{proof}
-Write \(e=1+\eta\). If \(P(\kappa^eq)\) fails, then \(\SM_\kappa(\kappa^\eta)\) holds by Corollary~\ref{cor:setmap}. If \(e\) is infinite, then \(\eta=e\) and Theorem~\ref{thm:criterion}\,(a) shows that \(e\) is obstructed. If \(e\) is finite,
-then so is \(\eta\). If \(\eta=0\), every \(i<\kappa\) would belong to the finite set \(F(0)\). If \(\eta\ge1\), Lemma~\ref{lem:descent-rank} gives \(v:\kappa\to\eta\) with \(\|v\res A\|\ge\eta\) for all countable \(A\), which contradicts \ref{R3}.
-Conversely, if \(e\) is infinite and obstructed, use Theorem~\ref{thm:criterion}\,(b) and Corollary~\ref{cor:negative}.
+For finite \(e\) this is Corollary~\ref{cor:finite}. Let \(e\) be infinite and write \(e=1+\eta\). If \(P(\kappa^eq)\) fails, then \(\SM_\kappa(\kappa^\eta)\) holds by Corollary~\ref{cor:setmap}. Then \(\eta=e\) and Theorem~\ref{thm:criterion}\,(a) shows that \(e\) is obstructed. Conversely, if \(e\) is obstructed, use Theorem~\ref{thm:criterion}\,(b) and Corollary~\ref{cor:negative}.
 \end{proof}
+
+For infinite \(e\) we have \(\kappa\cdot\kappa^e\cdot q=\kappa^e\cdot q\). So by Corollary~\ref{cor:shift} we can also say that, under the hypotheses of Theorem~\ref{thm:classification}, \(\kappa^e\cdot q\) is predictable if and only if \(e\) is obstructed at \(\kappa\).
 
 \subsection{Successor cardinals and small cases}
 
@@ -204,4 +198,35 @@ By \cite{Larson1987} the positive result extends to an initial segment of the or
 Corollary~\ref{cor:successor} also gives a positive answer to \cite[Question~4.5]{Larson1987}, which asks whether under \(\GCH\) \(P(\alpha)\) holds for some \(\alpha\) with \(\omega_2^{\omega_1+2}<\alpha<\omega_3\). Indeed, let \(2^{\aleph_1}=\aleph_2\) and \(c<\omega_3\). There are at most \(\aleph_2^{\aleph_1}=\aleph_2\) functions from \(\omega_1\) to \(c+1\) (cardinal power),
 so \(F_{\omega_1}(c)<\omega_3\). Hence there are arbitrarily large limit ordinals \(\delta<\omega_3\) with \(F_{\omega_1}(c)<\delta\) for all \(c<\delta\), and \(P(\omega_2^\delta)\) holds for them. This answer was first given in \cite{AtharvaLarson2026}.
 
-\input{sec/05b-singular}
+\subsection{The classification under \texorpdfstring{\(\GCH\)}{GCH}}
+
+\begin{thm}\label{thm:gch}
+Assume \(\GCH\) and let \(\alpha\) be a nonzero limit ordinal. Then \(P(\alpha)\) holds if and only if for every exponent \(\delta\) in the Cantor normal form of \(\alpha\) such that \(\kappa=|\delta|\) is regular and uncountable, the ordinal \(e\) with \(\delta=\kappa e+r\), \(r<\kappa\), is finite or not obstructed at
+\(\kappa\).
+\end{thm}
+\begin{proof}
+By Lemma~\ref{lem:sums} it suffices to consider \(\alpha=\omega^\delta\) with \(\delta>0\). If \(\delta\) is countable, \(P(\omega^\delta)\) holds by Theorem~\ref{thm:small}\,(b). If \(|\delta|\) is singular, it holds by Theorem~\ref{thm:singular}. If \(\kappa=|\delta|\) is regular uncountable and \(\delta=\kappa e+r\), then
+\(0<|e|\le\kappa\) and \(\omega^\delta=\kappa^e\cdot\omega^r\) with \(\omega^r<\kappa\) by \ref{F2}. As \(\GCH\) gives \(\kappa^{<\kappa}=\kappa\), Theorem~\ref{thm:classification} applies.
+\end{proof}
+By Corollary~\ref{cor:successor} the condition can be stated in terms of the ranks \(F_\theta\) if \(\kappa=\theta^+\) with \(\theta\) uncountable and \(e\) is infinite. By Corollary~\ref{cor:ch} it says \(e\le\omega+1\) if \(\kappa=\omega_1\).
+
+\subsection{Lower bounds for predictable ordinals}
+
+The next result is a theorem of \(\ZFC\). The corresponding statement for the score in the second criterion of Atharva is proved in \cite{AtharvaRayless2026}.
+
+\begin{lem}\label{lem:boundedrank}
+Let \(c\) be an ordinal, \(f:A\to\Ord\) and \(I\subseteq A\) with \(f(i)\le c\) for all \(i\in I\). Let \(I\) be infinite, and \(|I|>|c|\) if \(c\) is infinite. Then \(\|f\|\ge c+1\) fails.
+\end{lem}
+\begin{proof}
+We use induction on \(c\). If \(\|f\|\ge c+1\), there is \(g<^*f\) with \(\|g\|\ge c\), and \(g(i)<f(i)\le c\) for all \(i\) in a cofinite subset \(I'\) of \(I\). This is absurd if \(c=0\). If \(c=d+1\), then \(g\le d\) on \(I'\) and \(\|g\|\ge d+1\), against the induction hypothesis for \(d\). Let \(c\) be a limit ordinal. Then \(g\) maps \(I'\) into \(c\) and \(|I'|>|c|\), so \(g\) has a constant value \(d<c\) on a set of size greater than \(|c|\). As \(\|g\|\ge c\ge d+1\), this contradicts the induction hypothesis for \(d\).
+\end{proof}
+
+\begin{prop}\label{prop:least}
+Let \(\kappa\) be regular uncountable. If \(\kappa=\lambda^+\) for a cardinal \(\lambda\), then no ordinal \(b<\kappa^{\lambda+2}\) is predictable at \(\kappa\). If \(\kappa\) is a limit cardinal, then no \(b<\kappa^\kappa\) is predictable at \(\kappa\).
+\end{prop}
+\begin{proof}
+Let \(b\) be predictable at \(\kappa\) and \(|b|\le\kappa\). By Corollary~\ref{cor:shift} \(P(\kappa\cdot b)\) fails. The terms of the Cantor normal form of \(\kappa\cdot b\) have the form \(\kappa\cdot\omega^\gamma=\kappa^e\cdot q\), where \(\kappa^e\le\kappa\cdot b\), \(e>0\) and \(0<q<\kappa\). By Lemma~\ref{lem:sums} \(P(\kappa^e\cdot q)\) fails for one of them. As \(|\kappa\cdot b|=\kappa\), \(e<\kappa^+\). By the part of Theorem~\ref{thm:classification} that does not need \(\kappa^{<\kappa}=\kappa\), \(e\) is infinite and obstructed at \(\kappa\). It suffices to show that \(e\ge\lambda+2\) if \(\kappa=\lambda^+\), and \(e\ge\kappa\) if \(\kappa\) is a limit cardinal: then \(\kappa^e\le\kappa\cdot b\), and since \(\kappa\cdot\kappa^e=\kappa^e\), \(b<\kappa^e\) would imply \(\kappa\cdot b<\kappa^e\).
+
+In case \ref{O1} let \(\delta\le e\) and \(w:\kappa\to\delta\) be as there. If \(\delta\le\lambda\), or if \(\kappa\) is a limit cardinal and \(\delta<\kappa\), then \(w\) has a constant value \(c<\delta\) on a set \(I\) of size \(\kappa\). There is \(A\subseteq I\) of size less than \(\kappa\) that is infinite and of size \(|c|^+\) if \(c\) is infinite, since \(|c|^+\le\lambda\) in the first case for infinite \(c<\lambda\). By Lemma~\ref{lem:boundedrank} \(\|w\res A\|\ge c+1\) fails, although \(\|w\res A\|\ge\delta\). So \(\delta>\lambda\), hence \(e\ge\delta\ge\lambda+\omega\), or \(\delta\ge\kappa\).
+In case \ref{O2} let \(e=b'+1\). If \(b'<\lambda\), or if \(\kappa\) is a limit cardinal and \(b'<\kappa\), we obtain a contradiction to Lemma~\ref{lem:boundedrank} with \(c=b'\) in the same way. If \(\kappa=\lambda^+\), then \(b'=\lambda\) is excluded in \ref{O2}, since \(\lambda\) is a limit ordinal of cofinality less than \(\kappa\). So \(e\ge\lambda+2\).
+\end{proof}

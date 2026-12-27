@@ -1,0 +1,28 @@
+{
+  "axiom_sets": {
+    "Classical.choice": 6,
+    "Classical.choice, Quot.sound, propext": 3542,
+    "Quot.sound": 12,
+    "Quot.sound, propext": 589,
+    "none": 949,
+    "propext": 279
+  },
+  "command": "lean -j1 -DwarningAsError=true Declarations.lean",
+  "cpu_seconds": 17.39,
+  "declarations": 5377,
+  "distinct_names": 5374,
+  "exit": 0,
+  "kinds": {
+    "compiler": 43,
+    "constructor": 153,
+    "def": 1401,
+    "inductive": 74,
+    "recursor": 74,
+    "theorem": 3632
+  },
+  "largest_process_rss_bytes": 4487675904,
+  "log": "declarations.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "seconds": 76.38,
+  "table_sha256": "219cd67c6f0cab73867fcd6951b0382fd5db470d6ddc7090ceb09451cacb6db4"
+}

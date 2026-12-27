@@ -10,6 +10,11 @@
     "normalized_sha256": "19563ccdd2d6acd4c6130c49663ebe7b884698a9e968425b1743b174c90453f7"
   },
   {
+    "declaration": "theorem erdos_601 :",
+    "file": "RaylessOrdinals/OfficialStatement.lean",
+    "normalized_sha256": "34573be87605cade76700c67b3f71eb2be1e711cad11b50b70e7c0d2061c1c6f"
+  },
+  {
     "declaration": "theorem erdos_hajnal_milner_1970 :",
     "file": "RaylessOrdinals/OfficialStatement.lean",
     "normalized_sha256": "18d08fd10775039f11ba8e955c008e66f59972b03abf1fabe43c201cb449d7ea"

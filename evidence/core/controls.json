@@ -76,6 +76,26 @@
       "rejected_because": "(?i)type mismatch"
     },
     {
+      "control": "criterion: negation removed",
+      "detail": "Type mismatch positive_iff_not_predictable h has type HasPathOrIndepSetOfType α✝ ↔ ∀ p ∈ CNF ω α✝, ¬Predictable (ω ^ p.1).card (ω ^ p.1) but is expected to have type HasPathOrIndepSetOfType α✝ ↔ ∀ p ∈ CNF ω α✝, Predictable (ω ^ p.1).card (ω ^ p.1)",
+      "rejected_because": "(?i)type mismatch"
+    },
+    {
+      "control": "criterion: limit hypothesis removed",
+      "detail": "Type mismatch positive_iff_not_predictable has type Order.IsSuccLimit ?m.17 → (HasPathOrIndepSetOfType ?m.17 ↔ ∀ p ∈ CNF ω ?m.17, ¬Predictable (ω ^ p.1).card (ω ^ p.1)) but is expected to have type HasPathOrIndepSetOfType α✝ ↔ ∀ p ∈ CNF ω α✝, ¬Predictable (ω ^ p.1).card (ω ^ p.1) the following varia",
+      "rejected_because": "(?i)type mismatch"
+    },
+    {
+      "control": "criterion: definition written out, evasion weakened",
+      "detail": "Application type mismatch: The argument p has type ∃ w, (¬∃ f, ∀ (n : ℕ), ∃ y, (List.ofFn fun i => f ↑i) <+: w y) ∧ ∀ (g : List (Ix κ✝) → Ix κ✝), typeLT ↑{y | ∀ (u : List (Ix κ✝)) (a : Ix κ✝), u ++ [a] <+: w y → g u ≠ a} ≤ b✝ but is expected to have type Predictable κ✝ b✝ in the application not_posi",
+      "rejected_because": "(?i)mismatch"
+    },
+    {
+      "control": "below omega_2: altered bound",
+      "detail": "Type mismatch dichotomy has type (∀ (α : Ordinal.{?u.43}), Order.IsSuccLimit α → α.card ≤ ℵ_ 1 → HasPathOrIndepSetOfType α) ∨ ∀ (α : Ordinal.{?u.43}), Order.IsSuccLimit α → α.card ≤ ℵ_ 1 → (HasPathOrIndepSetOfType α ↔ α < (ℵ_ 1).ord ^ (ω + 2)) but is expected to have type (∀ (α : Ordinal.{u}), Order",
+      "rejected_because": "(?i)type mismatch"
+    },
+    {
       "control": "altered bound in the source",
       "detail": "RaylessOrdinals/Main.lean:292:2: error: Type mismatch: The rewritten hypothesis h has type ¬HasPathOrIndepSetOfType ((ℵ_ 1).ord ^ (ω + 2)) but is expected to have type ¬HasPathOrIndepSetOfType ((ℵ_ 1).ord ^ (ω + 1))",
       "rejected_because": "(?i)type mismatch"
@@ -84,6 +104,11 @@
       "control": "hypothesis dropped in the source",
       "detail": "RaylessOrdinals/Main.lean:307:22: error(lean.unknownIdentifier): Unknown identifier `hU`",
       "rejected_because": "Unknown identifier `hU`"
+    },
+    {
+      "control": "altered bound in the definition of predictable ordinals",
+      "detail": "RaylessOrdinals/EvasionSufficient.lean:388:66: error: Application type mismatch: The argument small has type ∀ (g : List (Ix κ) → Ix κ), typeLT ↑{y | Evades g (w y)} ≤ b but is expected to have type ∀ (g : List (Ix κ) → Ix κ), typeLT ↑{y | Evades g (w y)} < ?m.23 in the application exists_rayless_of",
+      "rejected_because": "(?i)mismatch"
     },
     {
       "control": "exchanged quantifiers in a definition",
@@ -126,6 +151,11 @@
       "rejected_because": "(axiom .* is not permitted, used by|axiom declared in the project).*auditControl"
     },
     {
+      "control": "missing declaration erdos_601",
+      "detail": "missing headline theorem ['RaylessOrdinals.Official.erdos_601']",
+      "rejected_because": "missing headline theorem"
+    },
+    {
       "control": "missing declaration not_universal_of_ch",
       "detail": "missing headline theorem ['RaylessOrdinals.Official.not_universal_of_ch']",
       "rejected_because": "missing headline theorem"
@@ -157,5 +187,5 @@
     }
   ],
   "export_tested": true,
-  "rejections": 31
+  "rejections": 37
 }

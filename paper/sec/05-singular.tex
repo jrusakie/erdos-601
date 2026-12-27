@@ -1,0 +1,142 @@
+\section{Exponents of singular cardinality and the criterion}\label{sec:singular}
+
+\begin{thm}[Atharva]\label{thm:singular}
+If \(|\delta|\) is a singular cardinal, then \(P(\omega^\delta)\) holds.
+\end{thm}
+
+This is proved in \cite{AtharvaOrdinal2026,AtharvaRayless2026}. The plan of the proof below, Lemmas~\ref{lem:schedule}, \ref{lem:thin} and \ref{lem:expand}, and the recursion are taken from \cite{AtharvaRayless2026}. What we add is a shorter proof of Lemma~\ref{lem:schedule}. It uses only the simplest form of club guessing, and there is no need to code the initial segments of the guessing functions.
+
+\subsection{Schedules}
+
+Let \(\tau\) be an infinite regular cardinal and \(\Lambda=\tau^{++}\). We say that \(x<\Lambda\) is \emph{closed} for \(F:\Lambda\to\Lambda\) if \(F(y)<x\) for all \(y<x\). In particular \(0\) is closed. If \(F_i:\Lambda\to\Lambda\) for \(i<\nu\), \(\nu\le\tau^+\), then the ordinals that are closed for all \(F_i\) are unbounded in \(\Lambda\), and the supremum of a set of such ordinals is again closed for all \(F_i\), if it is less than \(\Lambda\).
+
+\begin{lem}[Shelah]\label{lem:guessing}
+There is a set \(\mathcal D\) of at most \(\Lambda\) functions \(t:\tau\to\Lambda\) such that
+\begin{enumerate}[label=(\roman*)]
+\item for all \(t\in\mathcal D\) and \(j<\tau\) there is \(a<t(j)\) with \(t(k)\le a\) for all \(k<j\),
+\item for every \(F:\Lambda\to\Lambda\) there is \(t\in\mathcal D\) such that all \(t(j)\), \(j<\tau\), are closed for \(F\).
+\end{enumerate}
+\end{lem}
+\begin{proof}
+This is club guessing \cite{Sh420}. We include the proof. For every \(d<\Lambda\) of cofinality \(\tau\) fix a cofinal set \(A_d\subseteq d\) with \(|A_d|\le\tau\). We show that there is a function \(p:\Lambda\to\Lambda\) with \(p(x)\le x\) for all \(x\) such that for every \(F:\Lambda\to\Lambda\) there is \(d\) of cofinality \(\tau\) for which \(p[A_d]\) is cofinal in \(d\) and all its elements are closed for \(F\).
+
+Suppose not, and choose a counterexample \(F_p\) for each \(p\). By recursion on \(i<\tau^+\) let \(p_i(x)\) be the largest \(y\le x\) that is closed for all \(F_{p_j}\), \(j<i\). There is \(d<\Lambda\) of cofinality \(\tau\) such that the ordinals closed for all \(F_{p_i}\), \(i<\tau^+\), are cofinal in \(d\): take the supremum of a strictly increasing sequence of length \(\tau\) of such ordinals. If \(y<d\) is one of them and \(y\le x\in A_d\), then \(y\le p_i(x)\le x\). So \(p_i[A_d]\) is cofinal in \(d\) for every \(i<\tau^+\).
+For \(x\in A_d\) the ordinals \(p_i(x)\) do not increase with \(i\), so they are eventually constant. As \(|A_d|<\tau^+\) there is \(i<\tau^+\) with \(p_i(x)=p_{i+1}(x)\) for all \(x\in A_d\). So all elements of \(p_i[A_d]\) are closed for \(F_{p_i}\), against the choice of \(F_{p_i}\).
+
+Fix such a \(p\). For every \(d\) of cofinality \(\tau\) for which \(p[A_d]\) is cofinal in \(d\) choose a strictly increasing function \(s:\tau\to p[A_d]\), which exists since a cofinal subset of \(d\) has type at least \(\cf d=\tau\), and let \(\mathcal D\) consist of the functions \(t(j)=s(j+1)\). In (i) take \(a=s(j)\).
+\end{proof}
+
+\begin{lem}\label{lem:schedule}
+Let \(\tau\) be an infinite regular cardinal and let \(\lambda_i>\tau^{++}\), \(i<\tau\), be regular cardinals. There are sets \(S_i\) of at most \(\lambda_i\) functions from \(\tau\) to \(\lambda_i\) with the following property. Suppose that for every matrix \(q=(q_h(k))_{h,k<\tau}\) with \(q_h(k)<\lambda_h\), and all \(i,j<\tau\), an ordinal \(B_j(q)(i)<\lambda_i\) is given which depends only on \(i\), \(j\) and the values \(q_h(k)\) with \(h<k<j\). Then there is a matrix \(q\) such that \(q_i\in S_i\) for all
+\(i<\tau\) and \(B_j(q)(i)<q_i(j)\) for all \(i<j<\tau\).
+\end{lem}
+\begin{proof}
+Let \(\Lambda=\tau^{++}\) and let \(\mathcal D\) be as in Lemma~\ref{lem:guessing}. A \emph{curve} in \(\lambda_i\) is a strictly increasing function from \(\Lambda\) to \(\lambda_i\). It is bounded, since \(\Lambda<\lambda_i\). For all \(i\) and \(\sigma<\lambda_i\) such that \(\sigma\) is the supremum of a curve in \(\lambda_i\) fix one such curve \(v_{i,\sigma}\). Let \(S_i\) be the set of all functions
+\[
+   j\mapsto\sup_{\xi<t(j)}v_{i,\sigma}(\xi)\qquad(j<\tau)
+\]
+with \(t\in\mathcal D\) and such \(\sigma\). So \(|S_i|\le\Lambda\cdot\lambda_i=\lambda_i\).
+
+Let \(B\) be given. We define curves \(w_i\), \(i<\tau\), by simultaneous recursion. Suppose that \(w_h(\xi)\) is defined for all \(h<\tau\) and \(\xi<a\). For \(t\in\mathcal D\) let \(q^{a,t}\) be the matrix with \(q^{a,t}_h(k)=\sup\{w_h(\xi):\xi<\min(a,t(k))\}\). Let \(w_i(a)<\lambda_i\) be larger than all \(w_i(\xi)\), \(\xi<a\), and all \(B_j(q^{a,t})(i)\) with \(j<\tau\) and \(t\in\mathcal D\). These are at most \(\Lambda<\lambda_i\) ordinals.
+
+Let \(\sigma_i=\sup_\xi w_i(\xi)\) and \(v_i=v_{i,\sigma_i}\). As \(v_i\) and \(w_i\) are strictly increasing with the same supremum, and \(\Lambda>\tau\) is regular, there is \(F:\Lambda\to\Lambda\) with \(w_i(y)\le v_i(F(y))\) and \(v_i(y)\le w_i(F(y))\) for all \(i<\tau\) and \(y<\Lambda\). Choose \(t\in\mathcal D\) such that all \(t(j)\) are closed for \(F\), and let
+\[
+   q_i(j)=\sup_{\xi<t(j)}w_i(\xi)=\sup_{\xi<t(j)}v_i(\xi) .
+\]
+Then \(q_i\in S_i\). Let \(i<j<\tau\), and let \(a<t(j)\) with \(t(k)\le a\) for all \(k<j\). For \(h<k<j\) we have \(q_h(k)=q^{a,t}_h(k)\). So \(B_j(q)(i)=B_j(q^{a,t})(i)<w_i(a)\le q_i(j)\).
+\end{proof}
+
+\subsection{Thinning and expansion}
+
+\begin{lem}\label{lem:thin}
+Let \(\prec\) be a normal order on \(V\), let \(\lambda\) be regular uncountable, and let \(X_t\), \(t\in T\), be fewer than \(\lambda\) subsets of \(V\) of size at least \(\lambda\). There are pairwise disjoint sets \(Z_t\subseteq X_t\) of size \(\lambda\) such that
+\(\bigcup_tZ_t\) is an antichain.
+\end{lem}
+\begin{proof}
+Let \(D(x)=\{y:x\prec y\}\). For each \(t\) there are \(X'_t\subseteq X_t\) of size \(\lambda\) and a finite set \(C_t\) such that \(|D(x)\cap X'_t|<\lambda\) for all \(x\notin C_t\). If \(|D(x)\cap X_t|\ge\lambda\) for no \(x\), this is clear.
+Otherwise choose \(x_0\prec x_1\prec\cdots\) with \(|D(x_n)\cap X_t|\ge\lambda\) as long as possible. This stops with some \(x_n\). Let \(X'_t\subseteq D(x_n)\cap X_t\) have size \(\lambda\) and let \(C_t\) consist of \(x_n\) and all points below it. If
+\(|D(x)\cap X'_t|=\lambda\), then \(x\) and \(x_n\) are both below some \(y\in X_t'\), so they are comparable, and \(x_n\prec x\) is excluded by the choice of \(x_n\). So \(x\in C_t\).
+
+The set \(C=\bigcup_tC_t\) has size less than \(\lambda\). By recursion of length \(\lambda\) we choose \(\lambda\) points from every \(X'_t\), all of them different, outside \(C\) and pairwise incomparable. This is possible: if \(Z\) is the set of the fewer than \(\lambda\) points chosen before,
+then the points of \(X'_t\) that belong to \(C\cup Z\), or are below a point of \(Z\), or are above a point of \(Z\), are fewer than \(\lambda\), since \(\lambda\) is regular and uncountable and \(Z\cap C=\varnothing\).
+\end{proof}
+
+In the rest of this section, up to the end of the proof of Theorem~\ref{thm:singular}, \(\kappa=|\delta|\) is singular, \(\tau=\cf\kappa\) and \(V=\omega^\delta\). A \emph{request} is a set \(R\subseteq V\) of type \(\omega^\eta\) with \(\eta\ge\kappa\). Then \(|R|=\kappa\), because
+\(\omega^\kappa=\kappa\) and \(|V|=\kappa\).
+
+\begin{lem}\label{lem:expand}
+Let \(R\) be a request of type \(\omega^\eta\) with \(\eta>\kappa\), and \(c(\eta)=\max(\aleph_0,\cf\eta)\). Then \(c(\eta)<\kappa\), and there is a set \(\mathcal C\) of at most \(c(\eta)\) requests \(C\subseteq R\) of types \(\omega^\xi\) with \(\xi<\eta\), such that every
+\(W\subseteq V\) for which \(W\cap C\) is full in \(C\) for all \(C\in\mathcal C\) is full in \(R\), that is, \(\otp(W\cap R)=\omega^\eta\).
+\end{lem}
+\begin{proof}
+As \(|\eta|\le\kappa\) and \(\cf\eta\) is \(1\) or a regular cardinal, \(\cf\eta<\kappa\). If \(\eta=\xi+1\), then \(\xi\ge\kappa\), and \(\mathcal C\) consists of the consecutive blocks of \(R\) of type \(\omega^\xi\). If \(\eta\) is a limit, \(\mathcal C\) consists of the initial segments of \(R\) of types
+\(\omega^\xi\), for \(\xi\) in a cofinal subset of \(\eta\setminus\kappa\) of size \(\cf\eta\).
+\end{proof}
+
+\subsection{The construction}
+
+\begin{proof}[Proof of Theorem~\ref{thm:singular}]
+Let \(\Gamma\) be a rayless graph on \(V\) with a normal order \(\prec\). Let \((m_j)_{j<\tau}\) be a nondecreasing cofinal sequence of cardinals in \(\kappa\) with \(m_0\ge\tau^{++}\). Put \(\lambda_j=m_j^+\), take \(S_j\) from Lemma~\ref{lem:schedule}, and let
+\(\chi_j=\lambda_j^+\). Then \(|S_j|\le\lambda_j<\chi_j<\kappa\).
+
+We describe a construction in \(\tau\) stages. Its data are ordinals \(q_i(j)<\lambda_i\) for \(i<j<\tau\), sets \(N_j\) of requests, and sets \(A_{j,s}\subseteq V\) for \(s\in S_j\). For \(i\le j\) let \(A_i^{\le j}\) be the union of all \(A_{i,s}\) such that \(s(k)=q_i(k)\) for all \(k\) with
+\(i<k\le j\). In particular \(A_j^{\le j}=\bigcup_sA_{j,s}\). Let \(Y_j=\{V\}\cup\bigcup_{i<j}N_i\) and \(U_j^+=\bigcup_{i<j}A_i^{\le j}\). We call two sets \emph{separated} if they are disjoint and no element of one is comparable with an element of the other. We require:
+\begin{enumerate}[label=(\alph*)]
+\item the sets \(A_{j,s}\), \(s\in S_j\), are pairwise disjoint, \(A_j^{\le j}\) is an antichain of size less than \(\kappa\), and it is separated from \(U_j^+\),
+\item \(|A_{j,s}\cap R|\ge\chi_j\) for all \(s\in S_j\) and \(R\in Y_j\),
+\item \(|N_j|\le m_j\), and every element of \(N_j\) is separated from \(U_j^+\),
+\item if \(R\in Y_j\) has type \(\omega^\eta\), \(\eta>\kappa\) and \(c(\eta)\le m_j\), then \(N_j\) contains a set \(\mathcal C\) as in Lemma~\ref{lem:expand} for some full subset of \(R\).
+\end{enumerate}
+By (c) and \(\tau\le m_0\) we have \(|Y_j|\le m_j\) and \(|Y_i\cup N_i|\le m_i\).
+
+The ordinals \(q_i(j)\) are not chosen by us. At stage \(j\) we first determine ordinals \(\beta_i<\lambda_i\) for \(i<j\), which depend on the earlier stages. Then we are given ordinals \(q_i(j)\) with \(\beta_i<q_i(j)<\lambda_i\) for \(i<j\), and we have to find \(N_j\) and \(A_{j,s}\).
+
+\emph{The bounds at stage \(j\).} For \(i<j\) let \(A_i^{<j}\) be the union of all \(A_{i,s}\) such that \(s(k)=q_i(k)\) for all \(k\) with \(i<k<j\), and \(U_j=\bigcup_{i<j}A_i^{<j}\). By (a) for the earlier stages \(U_j\) is an antichain, and every element of \(U_j\) belongs to \(A_{i,s}\) for exactly one
+pair \((i,s)\) with \(A_{i,s}\subseteq A_i^{<j}\). As \(j<\cf\kappa\), \(|U_j|<\kappa\). For \(v\in\prod_{i<j}\lambda_i\) let \(U_j(v)\) be the union of those \(A_{i,s}\subseteq A_i^{<j}\) with \(i<j\) and \(s(j)=v_i\), and for \(R\in Y_j\) let \(R(v)\) be the set of all \(x\in R\) with
+\(x\notin U_j(v)\) that are comparable with no element of \(U_j(v)\).
+
+Let \(B\) be the set of all points that belong to \(U_j\) or are below an element of \(U_j\). Then \(|B|<\kappa\), so \(R\setminus B\) is full in \(R\) by \ref{F1}. Let \(x\in R\setminus B\) and \(x\notin R(v)\). There is \(u\in U_j(v)\) with \(u\prec x\), and \(u\) is the only element of \(U_j\) below \(x\).
+Let \(u\in A_{i,s}\subseteq A_i^{<j}\). If \(R\in N_h\) with \(h<j\), then \(i\ge h\), since otherwise \(u\in A_i^{<j}\subseteq A_i^{\le h}\subseteq U_h^+\), against (c). Put \(h=0\) if \(R=V\). So if \(v'_i\ne v_i\) for all \(i\) with \(h\le i<j\), then \(u\notin U_j(v')\) and \(x\in R(v')\). This shows
+\begin{equation}\label{eq:twovectors}
+   R\setminus B\subseteq R(v)\cup R(v')\qquad\text{whenever }v'_i\ne v_i\text{ for all }i\in[h,j).
+\end{equation}
+For every \(R\in Y_j\) such that \(R(v)\) is not full in \(R\) for some \(v\), choose such a vector \(v^R\). For \(i<j\) let \(\beta_i<\lambda_i\) be an upper bound of the ordinals \(v^R_i\) for all these \(R\) in \(Y_i\cup N_i\). It exists because \(|Y_i\cup N_i|\le m_i<\lambda_i\) and \(\lambda_i\) is regular.
+
+\emph{The sets of stage \(j\).} Let \(\beta_i<q_i(j)<\lambda_i\) for all \(i<j\) and \(v=(q_i(j))_{i<j}\). By \eqref{eq:twovectors} and \ref{F1} the set \(R(v)\) is full in \(R\) for every \(R\in Y_j\). Note that \(U_j(v)=U_j^+\).
+
+For every \(R\in Y_j\) of type \(\omega^\eta\) with \(\eta>\kappa\) and \(c(\eta)\le m_j\) apply Lemma~\ref{lem:expand} to \(R(v)\), and let \(N_j\) be the union of the resulting sets \(\mathcal C\). Finally apply Lemma~\ref{lem:thin} with \(\lambda=\chi_j\), \(T=Y_j\times S_j\) and \(X_{(R,s)}=R(v)\), and let
+\(A_{j,s}=\bigcup_{R\in Y_j}Z_{(R,s)}\). All requirements are satisfied.
+
+\emph{The choice of the \(q_i(j)\).} We make all choices in the construction by a fixed well-order. So for every matrix \(q\) as in Lemma~\ref{lem:schedule} the construction can be carried out with the values \(q_i(j)\) as long as they exceed the bounds. Let \(B_j(q)(i)=\beta_i\) if \(i<j\) and the stages before \(j\) can be carried out with \(q\), and \(B_j(q)(i)=0\) otherwise. This depends only on \(i\), \(j\) and the values \(q_h(k)\) with \(h<k<j\). Lemma~\ref{lem:schedule} gives a matrix \(q\) such that \(q_i\in S_i\) for all \(i\) and
+\(B_j(q)(i)<q_i(j)\) for all \(i<j\). By induction on \(j\) all stages can be carried out with \(q\).
+
+\emph{Conclusion.} Since \(q_i\in S_i\), we have \(A_{i,q_i}\subseteq A_i^{\le j}\) for all \(j\ge i\). By (a) the set \(W=\bigcup_{i<\tau}A_{i,q_i}\) is an antichain. We show by induction on \(\eta\) that \(W\cap R\) is full in \(R\) for every \(R\in\bigcup_jY_j\) of type
+\(\omega^\eta\). If \(\eta=\kappa\), then \(R\) has type \(\kappa\), and (b) gives \(|W\cap R|\ge\chi_j\) for all sufficiently large \(j\), so \(|W\cap R|=\kappa\) and \(\otp(W\cap R)=\kappa\). If \(\eta>\kappa\), choose \(j\) with \(R\in Y_j\) and \(c(\eta)\le m_j\), and use (d) and the induction hypothesis.
+For \(R=V\) we obtain an independent set of type \(\omega^\delta\).
+\end{proof}
+
+\subsection{The criterion}
+
+\begin{thm}\label{thm:answer}
+Let \(\alpha\) be a nonzero limit ordinal. Then \(P(\alpha)\) holds if and only if no term \(\omega^\delta\) of the Cantor normal form of \(\alpha\) is predictable.
+\end{thm}
+\begin{proof}
+By Lemma~\ref{lem:sums} it suffices to show for \(\delta>0\) that \(P(\omega^\delta)\) fails if and only if \(b=\omega^\delta\) is predictable at \(\kappa=|b|\). If \(b\) is predictable at \(\kappa\), then \(P(b)\) fails by Theorem~\ref{thm:kb}\,(a). Conversely let \(P(b)\) fail. Then \(b\) is uncountable by Theorem~\ref{thm:small}\,(b). So \(\kappa=|\delta|\), and \(\kappa\) is regular by Theorem~\ref{thm:singular}. Let \(\delta=\kappa+\delta'\). By \ref{F2} \(b=\kappa\cdot\omega^{\delta'}\), and Corollary~\ref{cor:shift} shows that \(b\) is predictable at \(\kappa\).
+\end{proof}
+
+\begin{cor}\label{cor:universal}
+\(\U\) holds if and only if no infinite ordinal is predictable.
+\end{cor}
+\begin{proof}
+If \(b\) is infinite and predictable at \(\kappa=|b|\), then \(P(\kappa\cdot b)\) fails by Corollary~\ref{cor:shift}, and \(\kappa\cdot b\) is a limit ordinal. The converse follows from Theorem~\ref{thm:answer}.
+\end{proof}
+
+\begin{remark}\label{rem:shift}
+For uncountable \(\kappa=|\delta|\) let \(\delta=\kappa+\delta'\). By Corollary~\ref{cor:shift} and Theorem~\ref{thm:singular}, \(P(\omega^\delta)\) fails if and only if \(\omega^{\delta'}\) is predictable at \(\kappa\). This form of the criterion is close to the first criterion of Atharva \cite{AtharvaOrdinal2026}. There the words are sequences of triples from \(\kappa^+\times\kappa\times\kappa\) with descending first coordinates, a set of words is called thin if for each of its members some second coordinate does not occur at the next place of its extensions
+in the set, and \(P(\kappa\cdot b)\), for \(b=\omega^{\delta'}\) and regular uncountable \(\kappa\), holds if and only if there is no map from \(b\) to the nonempty words such that the preimages of the sets in the ideal generated by the thin sets have types less than \(b\). For a predictor \(g\) on \(\kappa\), the words whose sequences of second coordinates evade \(g\) form a thin set of a special kind.
+\end{remark}
+
+\begin{remark}\label{rem:nature}
+Theorem~\ref{thm:answer} characterizes the ordinals with property \(P\) in \(\ZFC\), relative to the universe in which it is evaluated. It is not a list of ordinals. There can be no list that is correct in all models, since \(P(\omega_1^{\omega+2})\) is independent of \(\ZFC\). The definition of predictability does not mention graphs, paths or independent sets, but it has the same logical form as the failure of \(P\): there is an object of size \(\kappa\) such that for all functions on \(\seq\kappa\) a set of indices has small type. The criterion
+is useful because predictability can be evaluated in many cases. In Section~\ref{sec:class} it is computed in terms of ranks if \(\kappa^{<\kappa}=\kappa\), and in Section~\ref{sec:omega2} it is reduced, for all ordinals below \(\omega_2\), to one statement about \(\omega_1\).
+\end{remark}

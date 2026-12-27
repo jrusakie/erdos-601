@@ -62,6 +62,29 @@ TARGET	RaylessOrdinals.Ascent.rank_const_of_large_bounded	RaylessOrdinals.Ascent
 TARGET	RaylessOrdinals.Ascent.setMapping_limit	RaylessOrdinals.Ascent	type+proof
 TARGET	RaylessOrdinals.Ascent.setMapping_smallCof	RaylessOrdinals.Ascent	type+proof
 TARGET	RaylessOrdinals.Ascent.setMapping_succ	RaylessOrdinals.Ascent	type+proof
+TARGET	RaylessOrdinals.Clocks.ChainBound.add	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Clocks.Full.anti	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Clocks.Full.card_le	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Clocks.Full.exists_blocks	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Clocks.Full.exists_fiber	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Clocks.Full.mono	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Clocks.Full.nonempty	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Clocks.Full.or	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Clocks.chainBound_one	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Clocks.chainBound_principal	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Clocks.chainBound_zero	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Clocks.common_witness	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Clocks.exists_chainBound	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Clocks.exists_children	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Clocks.exists_intervals	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Clocks.exists_monotone	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Clocks.full_of_blocks	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Clocks.full_one	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Clocks.full_univ	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Clocks.full_zero	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.Closure.exists_closed_list	RaylessOrdinals.Closure	type+proof
+TARGET	RaylessOrdinals.Closure.exists_strict_bound	RaylessOrdinals.Closure	type+proof
+TARGET	RaylessOrdinals.Closure.mk_list_Iio_lt	RaylessOrdinals.Closure	type+proof
 TARGET	RaylessOrdinals.Cohen.Agrees.compatible	RaylessOrdinals.Cohen	type+proof
 TARGET	RaylessOrdinals.Cohen.Agrees.weaken	RaylessOrdinals.Cohen	type+proof
 TARGET	RaylessOrdinals.Cohen.child_exists	RaylessOrdinals.Cohen	type+proof
@@ -81,6 +104,18 @@ TARGET	RaylessOrdinals.Descent.rank_of_setMapping_regular	RaylessOrdinals.Descen
 TARGET	RaylessOrdinals.Descent.rank_of_setMapping_succ	RaylessOrdinals.Descent	type+proof
 TARGET	RaylessOrdinals.Descent.typeLT_lt_lexp	RaylessOrdinals.Descent	type+proof
 TARGET	RaylessOrdinals.Descent.typeLT_univ	RaylessOrdinals.Descent	type+proof
+TARGET	RaylessOrdinals.Dominated.mono	RaylessOrdinals.Dichotomy	type+proof
+TARGET	RaylessOrdinals.Domination.clock_eq	RaylessOrdinals.Domination	type+proof
+TARGET	RaylessOrdinals.Domination.clock_mono	RaylessOrdinals.Domination	type+proof
+TARGET	RaylessOrdinals.Domination.exists_colouring	RaylessOrdinals.Domination	type+proof
+TARGET	RaylessOrdinals.Domination.exists_occurrence	RaylessOrdinals.Domination	type+proof
+TARGET	RaylessOrdinals.Domination.exists_predictor	RaylessOrdinals.Domination	type+proof
+TARGET	RaylessOrdinals.Domination.exists_selector	RaylessOrdinals.Domination	type+proof
+TARGET	RaylessOrdinals.Domination.exists_tables	RaylessOrdinals.Domination	type+proof
+TARGET	RaylessOrdinals.Domination.le_clock	RaylessOrdinals.Domination	type+proof
+TARGET	RaylessOrdinals.Domination.ne_univ	RaylessOrdinals.Domination	type+proof
+TARGET	RaylessOrdinals.Domination.recode_append	RaylessOrdinals.Domination	type+proof
+TARGET	RaylessOrdinals.Domination.recode_prefix	RaylessOrdinals.Domination	type+proof
 TARGET	RaylessOrdinals.Erdos.codeColouring_toFinset	RaylessOrdinals.Erdos	type+proof
 TARGET	RaylessOrdinals.Erdos.countable_lists	RaylessOrdinals.Erdos	type+proof
 TARGET	RaylessOrdinals.Erdos.exists_strictMono_mem	RaylessOrdinals.Erdos	type+proof
@@ -98,6 +133,37 @@ TARGET	RaylessOrdinals.Forest.wellFounded_step	RaylessOrdinals.Forest	type+proof
 TARGET	RaylessOrdinals.Free.aleph0_lt	RaylessOrdinals.MainAux	type+proof
 TARGET	RaylessOrdinals.GoodList.of_append	RaylessOrdinals.Jump	type+proof
 TARGET	RaylessOrdinals.GoodList.of_append_right	RaylessOrdinals.Jump	type+proof
+TARGET	RaylessOrdinals.Guessing.exists_closed_gt	RaylessOrdinals.Guessing	type+proof
+TARGET	RaylessOrdinals.Guessing.exists_correction	RaylessOrdinals.Guessing	type+proof
+TARGET	RaylessOrdinals.Guessing.exists_family	RaylessOrdinals.Guessing	type+proof
+TARGET	RaylessOrdinals.Guessing.exists_floor	RaylessOrdinals.Guessing	type+proof
+TARGET	RaylessOrdinals.Guessing.exists_gaps	RaylessOrdinals.Guessing	type+proof
+TARGET	RaylessOrdinals.Guessing.exists_gt	RaylessOrdinals.Guessing	type+proof
+TARGET	RaylessOrdinals.Guessing.exists_isLUB	RaylessOrdinals.Guessing	type+proof
+TARGET	RaylessOrdinals.Guessing.exists_ladder	RaylessOrdinals.Guessing	type+proof
+TARGET	RaylessOrdinals.Guessing.exists_recursion	RaylessOrdinals.Guessing	type+proof
+TARGET	RaylessOrdinals.Guessing.exists_ub	RaylessOrdinals.Guessing	type+proof
+TARGET	RaylessOrdinals.Guessing.nonempty_ix	RaylessOrdinals.Guessing	type+proof
+TARGET	RaylessOrdinals.Machine.Chain.prefix	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Machine.Chain.shift	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Machine.Chain.succ_ne_nil	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Machine.Low.tag_ne	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Machine.Tree.eq_nil_or	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Machine.Tree.low_of_append	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Machine.Tree.prefix_tag	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Machine.below.eq_of_length_eq	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Machine.below.length_lt	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Machine.below.of_length_lt	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Machine.exists_code	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Machine.exists_predictor	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Machine.exists_tree_append	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Machine.exists_tree_of_prefix	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Machine.exists_tree_step	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Machine.normalOrder_below	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Machine.not_chain_low	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Machine.not_chain_tree	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Machine.run_concat	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Machine.wellFounded_extension	RaylessOrdinals.EvasionSufficient	type+proof
 TARGET	RaylessOrdinals.NoRank.Reach.exists_stage	RaylessOrdinals.NoRank	type+proof
 TARGET	RaylessOrdinals.NoRank.Reach.finitary	RaylessOrdinals.NoRank	type+proof
 TARGET	RaylessOrdinals.NoRank.Reach.mono	RaylessOrdinals.NoRank	type+proof
@@ -113,21 +179,43 @@ TARGET	RaylessOrdinals.NoRank.stepBelow_lt	RaylessOrdinals.NoRank	type+proof
 TARGET	RaylessOrdinals.NormalOrder.comp	RaylessOrdinals.Forest	type+proof
 TARGET	RaylessOrdinals.NormalOrder.exists_antichain	RaylessOrdinals.Sums	type+proof
 TARGET	RaylessOrdinals.NormalOrder.exists_antichain_sum	RaylessOrdinals.Sums	type+proof
+TARGET	RaylessOrdinals.NormalOrder.exists_code	RaylessOrdinals.EvasionNecessary	type+proof
+TARGET	RaylessOrdinals.NormalOrder.exists_list	RaylessOrdinals.EvasionNecessary	type+proof
 TARGET	RaylessOrdinals.NormalOrder.exists_pair	RaylessOrdinals.Sums	type+proof
 TARGET	RaylessOrdinals.NormalOrder.exists_pair_of_below	RaylessOrdinals.Sums	type+proof
 TARGET	RaylessOrdinals.NormalOrder.exists_pair_sum	RaylessOrdinals.Sums	type+proof
+TARGET	RaylessOrdinals.NormalOrder.exists_stem	RaylessOrdinals.EvasionNecessary	type+proof
 TARGET	RaylessOrdinals.NormalOrder.exists_tame	RaylessOrdinals.Thinning	type+proof
+TARGET	RaylessOrdinals.NormalOrder.exists_transversal	RaylessOrdinals.EvasionNecessary	type+proof
 TARGET	RaylessOrdinals.NormalOrder.isIndepSet	RaylessOrdinals.Forest	type+proof
 TARGET	RaylessOrdinals.NormalOrder.ncard_lt	RaylessOrdinals.Forest	type+proof
 TARGET	RaylessOrdinals.NormalOrder.rayless	RaylessOrdinals.Forest	type+proof
 TARGET	RaylessOrdinals.NormalOrder.thin_family	RaylessOrdinals.Thinning	type+proof
 TARGET	RaylessOrdinals.Official.at_omega	RaylessOrdinals.OfficialStatement	type+proof
+TARGET	RaylessOrdinals.Official.erdos_601	RaylessOrdinals.OfficialStatement	type+proof
+TARGET	RaylessOrdinals.Official.erdos_601.answer_of_lt	RaylessOrdinals.OfficialStatement	type+proof
+TARGET	RaylessOrdinals.Official.erdos_601.not_answer_of_ch	RaylessOrdinals.OfficialStatement	type+proof
 TARGET	RaylessOrdinals.Official.erdos_hajnal_milner_1970	RaylessOrdinals.OfficialStatement	type+proof
 TARGET	RaylessOrdinals.Official.hasPathOrIndepSetOfType_iff	RaylessOrdinals.OfficialStatement	type+proof
 TARGET	RaylessOrdinals.Official.not_omega_1_omega_plus_2_of_ch	RaylessOrdinals.OfficialStatement	type+proof
+TARGET	RaylessOrdinals.Official.not_omega_1_omega_plus_2_of_slaloms	RaylessOrdinals.Dichotomy	type+proof
 TARGET	RaylessOrdinals.Official.not_universal_of_ch	RaylessOrdinals.OfficialStatement	type+proof
 TARGET	RaylessOrdinals.Official.omega_1_omega_plus_2_iff	RaylessOrdinals.OfficialStatement	type+proof
 TARGET	RaylessOrdinals.Official.universal_iff	RaylessOrdinals.OfficialStatement	type+proof
+TARGET	RaylessOrdinals.Pools.Forced.all	RaylessOrdinals.Pools	type+proof
+TARGET	RaylessOrdinals.Pools.Forced.exists_disjoint	RaylessOrdinals.Pools	type+proof
+TARGET	RaylessOrdinals.Pools.Forced.mono	RaylessOrdinals.Pools	type+proof
+TARGET	RaylessOrdinals.Pools.Forced.single	RaylessOrdinals.Pools	type+proof
+TARGET	RaylessOrdinals.Pools.Hits.mono	RaylessOrdinals.Pools	type+proof
+TARGET	RaylessOrdinals.Pools.Robust.forced	RaylessOrdinals.Pools	type+proof
+TARGET	RaylessOrdinals.Pools.Robust.forced_step	RaylessOrdinals.Pools	type+proof
+TARGET	RaylessOrdinals.Pools.Robust.mono	RaylessOrdinals.Pools	type+proof
+TARGET	RaylessOrdinals.Pools.Robust.of_union	RaylessOrdinals.Pools	type+proof
+TARGET	RaylessOrdinals.Pools.exists_opow_le_Iio	RaylessOrdinals.Pools	type+proof
+TARGET	RaylessOrdinals.Pools.opow_succ_le_of_step	RaylessOrdinals.Pools	type+proof
+TARGET	RaylessOrdinals.Predictable.ord_mul	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.Predictable.pos	RaylessOrdinals.Answer	type+proof
+TARGET	RaylessOrdinals.Predictable.setMapping	RaylessOrdinals.UniversalFamily	type+proof
 TARGET	RaylessOrdinals.RankGE.absorb	RaylessOrdinals.Jump	type+proof
 TARGET	RaylessOrdinals.RankGE.comp	RaylessOrdinals.Rank	type+proof
 TARGET	RaylessOrdinals.RankGE.const_of_card_le	RaylessOrdinals.MainAux	type+proof
@@ -140,21 +228,44 @@ TARGET	RaylessOrdinals.RankGE.mono	RaylessOrdinals.Rank	type+proof
 TARGET	RaylessOrdinals.RankGE.of_finite_fibers	RaylessOrdinals.MainAux	type+proof
 TARGET	RaylessOrdinals.Rayless.comap	RaylessOrdinals.Sums	type+proof
 TARGET	RaylessOrdinals.Rayless.map	RaylessOrdinals.Sums	type+proof
+TARGET	RaylessOrdinals.Schedule.exists_interleaved	RaylessOrdinals.Schedule	type+proof
+TARGET	RaylessOrdinals.Schedule.exists_schedule_of_family	RaylessOrdinals.Schedule	type+proof
+TARGET	RaylessOrdinals.Schedule.isLUB_congr	RaylessOrdinals.Schedule	type+proof
+TARGET	RaylessOrdinals.Schedule.play_of_schedule	RaylessOrdinals.Schedule	type+proof
+TARGET	RaylessOrdinals.Search.Closed.cons	RaylessOrdinals.Search	type+proof
+TARGET	RaylessOrdinals.Search.Evades.of_block	RaylessOrdinals.Search	type+proof
+TARGET	RaylessOrdinals.Search.NoBranch.block	RaylessOrdinals.Search	type+proof
+TARGET	RaylessOrdinals.Search.block_apply	RaylessOrdinals.Search	type+proof
+TARGET	RaylessOrdinals.Search.block_end	RaylessOrdinals.Search	type+proof
+TARGET	RaylessOrdinals.Search.exists_bound	RaylessOrdinals.Search	type+proof
+TARGET	RaylessOrdinals.Search.exists_closed_Iio	RaylessOrdinals.Search	type+proof
+TARGET	RaylessOrdinals.Search.exists_closed_descend	RaylessOrdinals.Search	type+proof
+TARGET	RaylessOrdinals.Search.exists_closed_null	RaylessOrdinals.Search	type+proof
+TARGET	RaylessOrdinals.Search.exists_enum	RaylessOrdinals.Search	type+proof
+TARGET	RaylessOrdinals.Search.exists_pick	RaylessOrdinals.Search	type+proof
+TARGET	RaylessOrdinals.Search.exists_selector	RaylessOrdinals.Search	type+proof
+TARGET	RaylessOrdinals.Search.exists_surjective	RaylessOrdinals.Search	type+proof
+TARGET	RaylessOrdinals.Search.exists_tree	RaylessOrdinals.Search	type+proof
+TARGET	RaylessOrdinals.Search.marked_append	RaylessOrdinals.Search	type+proof
+TARGET	RaylessOrdinals.Search.mem_marked	RaylessOrdinals.Search	type+proof
+TARGET	RaylessOrdinals.Search.noBranch_blocks	RaylessOrdinals.Search	type+proof
+TARGET	RaylessOrdinals.Search.not_evades_blocks	RaylessOrdinals.Search	type+proof
+TARGET	RaylessOrdinals.Search.ofFn_prefix_iff	RaylessOrdinals.Search	type+proof
 TARGET	RaylessOrdinals.SetMapping.mul	RaylessOrdinals.Criterion	type+proof
-TARGET	RaylessOrdinals.SetMapping.negative	RaylessOrdinals.Graph	type+proof
+TARGET	RaylessOrdinals.SetMapping.negative	RaylessOrdinals.UniversalFamily	type+proof
 TARGET	RaylessOrdinals.SetMapping.of_type	RaylessOrdinals.Criterion	type+proof
 TARGET	RaylessOrdinals.Singular.Apart.symm	RaylessOrdinals.Singular	type+proof
 TARGET	RaylessOrdinals.Singular.Good.congr	RaylessOrdinals.Singular	type+proof
 TARGET	RaylessOrdinals.Singular.apart_of_early	RaylessOrdinals.Singular	type+proof
 TARGET	RaylessOrdinals.Singular.chosen_congr	RaylessOrdinals.Singular	type+proof
 TARGET	RaylessOrdinals.Singular.early_congr	RaylessOrdinals.Singular	type+proof
-TARGET	RaylessOrdinals.Singular.exists_answer	RaylessOrdinals.Singular	type+proof
 TARGET	RaylessOrdinals.Singular.exists_antichain	RaylessOrdinals.Singular	type+proof
 TARGET	RaylessOrdinals.Singular.exists_batch	RaylessOrdinals.Singular	type+proof
+TARGET	RaylessOrdinals.Singular.exists_bounds	RaylessOrdinals.Singular	type+proof
 TARGET	RaylessOrdinals.Singular.exists_children	RaylessOrdinals.Singular	type+proof
 TARGET	RaylessOrdinals.Singular.exists_cofinal_cardinals	RaylessOrdinals.Singular	type+proof
-TARGET	RaylessOrdinals.Singular.exists_recursion	RaylessOrdinals.Singular	type+proof
 TARGET	RaylessOrdinals.Singular.exists_stage	RaylessOrdinals.Singular	type+proof
+TARGET	RaylessOrdinals.Singular.exists_strict_bound	RaylessOrdinals.Singular	type+proof
 TARGET	RaylessOrdinals.Singular.exists_subset_type_eq	RaylessOrdinals.Singular	type+proof
 TARGET	RaylessOrdinals.Singular.le_mk_of_opow_le	RaylessOrdinals.Singular	type+proof
 TARGET	RaylessOrdinals.Singular.mem_chosen_of_early	RaylessOrdinals.Singular	type+proof
@@ -167,30 +278,60 @@ TARGET	RaylessOrdinals.Singular.not_rel_of_early	RaylessOrdinals.Singular	type+p
 TARGET	RaylessOrdinals.Singular.opow_le_type_diff	RaylessOrdinals.Singular	type+proof
 TARGET	RaylessOrdinals.Singular.requests_congr	RaylessOrdinals.Singular	type+proof
 TARGET	RaylessOrdinals.Singular.type_univ_set	RaylessOrdinals.Singular	type+proof
-TARGET	RaylessOrdinals.WordCode.below.lastRank_lt	RaylessOrdinals.Graph	type+proof
-TARGET	RaylessOrdinals.WordCode.below.length_lt	RaylessOrdinals.Graph	type+proof
-TARGET	RaylessOrdinals.WordCode.below.trichotomy	RaylessOrdinals.Graph	type+proof
-TARGET	RaylessOrdinals.WordCode.normalOrder_below	RaylessOrdinals.Graph	type+proof
-TARGET	RaylessOrdinals.WordCode.thin_image	RaylessOrdinals.Graph	type+proof
+TARGET	RaylessOrdinals.Slalom.below_concat	RaylessOrdinals.Slaloms	type+proof
+TARGET	RaylessOrdinals.Slalom.exists_blocks	RaylessOrdinals.Slaloms	type+proof
+TARGET	RaylessOrdinals.Slalom.exists_bounds	RaylessOrdinals.Slaloms	type+proof
+TARGET	RaylessOrdinals.Slalom.exists_greedy	RaylessOrdinals.Slaloms	type+proof
+TARGET	RaylessOrdinals.Slalom.exists_not_prefix	RaylessOrdinals.Slaloms	type+proof
+TARGET	RaylessOrdinals.Slalom.exists_words	RaylessOrdinals.Slaloms	type+proof
+TARGET	RaylessOrdinals.UniversalFamily.exists_graph	RaylessOrdinals.UniversalFamily	type+proof
+TARGET	RaylessOrdinals.UniversalFamily.exists_rayless	RaylessOrdinals.Dichotomy	type+proof
+TARGET	RaylessOrdinals.UniversalFamily.exists_sequences	RaylessOrdinals.UniversalFamily	type+proof
+TARGET	RaylessOrdinals.UniversalFamily.exists_sequences_lt_threshold	RaylessOrdinals.Dichotomy	type+proof
+TARGET	RaylessOrdinals.UniversalFamily.exists_step	RaylessOrdinals.UniversalFamily	type+proof
+TARGET	RaylessOrdinals.UniversalFamily.length_extend	RaylessOrdinals.UniversalFamily	type+proof
+TARGET	RaylessOrdinals.UniversalFamily.predictable	RaylessOrdinals.UniversalFamily	type+proof
+TARGET	RaylessOrdinals.UniversalFamily.predictable_of_threshold_le	RaylessOrdinals.Dichotomy	type+proof
+TARGET	RaylessOrdinals.UniversalFamily.prefix_extend	RaylessOrdinals.UniversalFamily	type+proof
 TARGET	RaylessOrdinals.add_opow_add_lt	RaylessOrdinals.Sums	type+proof
 TARGET	RaylessOrdinals.aleph_add_two_le_power	RaylessOrdinals.Threshold	type+proof
 TARGET	RaylessOrdinals.aleph_one_power_le	RaylessOrdinals.Main	type+proof
+TARGET	RaylessOrdinals.card_omega0_add_two_le	RaylessOrdinals.Answer	type+proof
+TARGET	RaylessOrdinals.card_omega0_opow	RaylessOrdinals.Answer	type+proof
+TARGET	RaylessOrdinals.card_omega0_opow_le	RaylessOrdinals.Answer	type+proof
 TARGET	RaylessOrdinals.card_ord_opow_le	RaylessOrdinals.MainAux	type+proof
+TARGET	RaylessOrdinals.card_ord_opow_mul_le	RaylessOrdinals.Answer	type+proof
 TARGET	RaylessOrdinals.card_rank_le	RaylessOrdinals.Jump	type+proof
+TARGET	RaylessOrdinals.card_threshold_le	RaylessOrdinals.Dichotomy	type+proof
 TARGET	RaylessOrdinals.classification	RaylessOrdinals.Main	type+proof
 TARGET	RaylessOrdinals.closureSet_mono	RaylessOrdinals.Jump	type+proof
 TARGET	RaylessOrdinals.cohenMA_aleph0	RaylessOrdinals.Cohen	type+proof
 TARGET	RaylessOrdinals.countable_closureSet	RaylessOrdinals.Jump	type+proof
+TARGET	RaylessOrdinals.dichotomy	RaylessOrdinals.Dichotomy	type+proof
+TARGET	RaylessOrdinals.dichotomy_iff	RaylessOrdinals.Dichotomy	type+proof
+TARGET	RaylessOrdinals.dominated_of_predictable	RaylessOrdinals.Dichotomy	type+proof
+TARGET	RaylessOrdinals.dominated_of_sequences	RaylessOrdinals.Domination	type+proof
 TARGET	RaylessOrdinals.exists_absorb	RaylessOrdinals.Jump	type+proof
 TARGET	RaylessOrdinals.exists_bounded_on_large	RaylessOrdinals.Successor	type+proof
+TARGET	RaylessOrdinals.exists_chain_bound	RaylessOrdinals.Clocks	type+proof
+TARGET	RaylessOrdinals.exists_common_witness	RaylessOrdinals.Clocks	type+proof
 TARGET	RaylessOrdinals.exists_eq_add_of_mem_CNF	RaylessOrdinals.Sums	type+proof
 TARGET	RaylessOrdinals.exists_expansion	RaylessOrdinals.Thinning	type+proof
-TARGET	RaylessOrdinals.exists_graph	RaylessOrdinals.Graph	type+proof
+TARGET	RaylessOrdinals.exists_graph	RaylessOrdinals.UniversalFamily	type+proof
+TARGET	RaylessOrdinals.exists_graph_of_sequences	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.exists_guessing	RaylessOrdinals.Guessing	type+proof
 TARGET	RaylessOrdinals.exists_injective_mem	RaylessOrdinals.Antichains	type+proof
 TARGET	RaylessOrdinals.exists_labels	RaylessOrdinals.Antichains	type+proof
 TARGET	RaylessOrdinals.exists_labels_one	RaylessOrdinals.Antichains	type+proof
+TARGET	RaylessOrdinals.exists_layers	RaylessOrdinals.Layers	type+proof
+TARGET	RaylessOrdinals.exists_layers_opow	RaylessOrdinals.Layers	type+proof
 TARGET	RaylessOrdinals.exists_normalOrder	RaylessOrdinals.Forest	type+proof
 TARGET	RaylessOrdinals.exists_not_rankGE	RaylessOrdinals.SuccessorAux	type+proof
+TARGET	RaylessOrdinals.exists_play	RaylessOrdinals.Schedule	type+proof
+TARGET	RaylessOrdinals.exists_pools	RaylessOrdinals.Pools	type+proof
+TARGET	RaylessOrdinals.exists_predictable_of_not_positive	RaylessOrdinals.Dichotomy	type+proof
+TARGET	RaylessOrdinals.exists_rayless_of_evasion	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.exists_schedule	RaylessOrdinals.Schedule	type+proof
 TARGET	RaylessOrdinals.exists_sum_eq	RaylessOrdinals.Sums	type+proof
 TARGET	RaylessOrdinals.exists_unbounded_below	RaylessOrdinals.SuccessorAux	type+proof
 TARGET	RaylessOrdinals.expansionCost_lt	RaylessOrdinals.Thinning	type+proof
@@ -201,6 +342,7 @@ TARGET	RaylessOrdinals.free_of_erdos	RaylessOrdinals.Erdos	type+proof
 TARGET	RaylessOrdinals.free_of_free_succ	RaylessOrdinals.Threshold	type+proof
 TARGET	RaylessOrdinals.free_of_universal	RaylessOrdinals.Main	type+proof
 TARGET	RaylessOrdinals.isSuccLimit_ord_opow	RaylessOrdinals.MainAux	type+proof
+TARGET	RaylessOrdinals.isSuccLimit_threshold	RaylessOrdinals.Dichotomy	type+proof
 TARGET	RaylessOrdinals.jump_of_not_free	RaylessOrdinals.Jump	type+proof
 TARGET	RaylessOrdinals.labelByHeight_eq	RaylessOrdinals.Antichains	type+proof
 TARGET	RaylessOrdinals.le_rankOf_const	RaylessOrdinals.SuccessorAux	type+proof
@@ -213,28 +355,54 @@ TARGET	RaylessOrdinals.no_descending_seq	RaylessOrdinals.SuccessorAux	type+proof
 TARGET	RaylessOrdinals.no_rank_of_free	RaylessOrdinals.NoRank	type+proof
 TARGET	RaylessOrdinals.notMem_closureSet_of_good	RaylessOrdinals.Jump	type+proof
 TARGET	RaylessOrdinals.not_ch_of_universal	RaylessOrdinals.Main	type+proof
+TARGET	RaylessOrdinals.not_evades_of_prefix	RaylessOrdinals.Slaloms	type+proof
 TARGET	RaylessOrdinals.not_free_aleph	RaylessOrdinals.Threshold	type+proof
 TARGET	RaylessOrdinals.not_obstruction_aleph_one	RaylessOrdinals.Main	type+proof
+TARGET	RaylessOrdinals.not_obstruction_of_lt_limit	RaylessOrdinals.LeastCandidates	type+proof
+TARGET	RaylessOrdinals.not_obstruction_of_lt_succ	RaylessOrdinals.LeastCandidates	type+proof
+TARGET	RaylessOrdinals.not_obstruction_of_small	RaylessOrdinals.LeastCandidates	type+proof
+TARGET	RaylessOrdinals.not_positive_of_predictable	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.not_positive_ord_mul_of_predictable	RaylessOrdinals.EvasionSufficient	type+proof
+TARGET	RaylessOrdinals.not_predictable_aleph0	RaylessOrdinals.Answer	type+proof
+TARGET	RaylessOrdinals.not_predictable_of_cohenMA	RaylessOrdinals.Answer	type+proof
+TARGET	RaylessOrdinals.not_predictable_of_countable	RaylessOrdinals.Answer	type+proof
+TARGET	RaylessOrdinals.not_predictable_of_finite	RaylessOrdinals.Answer	type+proof
+TARGET	RaylessOrdinals.not_predictable_of_lt_limit	RaylessOrdinals.LeastCandidates	type+proof
+TARGET	RaylessOrdinals.not_predictable_of_lt_opow	RaylessOrdinals.LeastCandidates	type+proof
+TARGET	RaylessOrdinals.not_predictable_of_lt_succ	RaylessOrdinals.LeastCandidates	type+proof
+TARGET	RaylessOrdinals.not_predictable_of_lt_threshold	RaylessOrdinals.Answer	type+proof
+TARGET	RaylessOrdinals.not_predictable_of_singular	RaylessOrdinals.Answer	type+proof
+TARGET	RaylessOrdinals.not_predictable_opow_omega0_add_one	RaylessOrdinals.Answer	type+proof
+TARGET	RaylessOrdinals.not_predictable_threshold_of_cohenMA	RaylessOrdinals.Answer	type+proof
 TARGET	RaylessOrdinals.not_rankGE_nat	RaylessOrdinals.MainAux	type+proof
+TARGET	RaylessOrdinals.not_rankGE_of_le	RaylessOrdinals.LeastCandidates	type+proof
 TARGET	RaylessOrdinals.not_setMapping_one	RaylessOrdinals.Main	type+proof
+TARGET	RaylessOrdinals.not_threshold_of_slaloms	RaylessOrdinals.Dichotomy	type+proof
 TARGET	RaylessOrdinals.obstruction_aleph_one	RaylessOrdinals.Main	type+proof
+TARGET	RaylessOrdinals.obstruction_of_predictable	RaylessOrdinals.Answer	type+proof
 TARGET	RaylessOrdinals.obstruction_of_setMapping	RaylessOrdinals.Descent	type+proof
 TARGET	RaylessOrdinals.obstruction_succ_iff	RaylessOrdinals.Successor	type+proof
 TARGET	RaylessOrdinals.obstruction_succ_limit_iff	RaylessOrdinals.Successor	type+proof
 TARGET	RaylessOrdinals.omega0_opow_eq	RaylessOrdinals.Threshold	type+proof
 TARGET	RaylessOrdinals.omega0_opow_lt_ord	RaylessOrdinals.MainAux	type+proof
 TARGET	RaylessOrdinals.omega0_opow_ord	RaylessOrdinals.MainAux	type+proof
+TARGET	RaylessOrdinals.omega0_opow_ord_add	RaylessOrdinals.Answer	type+proof
 TARGET	RaylessOrdinals.one_lt_ord_aleph_one	RaylessOrdinals.Main	type+proof
 TARGET	RaylessOrdinals.ord_aleph_one_ne_zero	RaylessOrdinals.Threshold	type+proof
+TARGET	RaylessOrdinals.ord_mul_opow_mul	RaylessOrdinals.Answer	type+proof
+TARGET	RaylessOrdinals.ord_mul_sum_opow	RaylessOrdinals.LeastCandidates	type+proof
 TARGET	RaylessOrdinals.ord_opow	RaylessOrdinals.MainAux	type+proof
 TARGET	RaylessOrdinals.parallel_antichains	RaylessOrdinals.Antichains	type+proof
 TARGET	RaylessOrdinals.pos_of_mem_CNF	RaylessOrdinals.Sums	type+proof
 TARGET	RaylessOrdinals.positive_below	RaylessOrdinals.Main	type+proof
 TARGET	RaylessOrdinals.positive_below_of_ch	RaylessOrdinals.Main	type+proof
+TARGET	RaylessOrdinals.positive_iff	RaylessOrdinals.Answer	type+proof
 TARGET	RaylessOrdinals.positive_iff_lt_threshold	RaylessOrdinals.Threshold	type+proof
+TARGET	RaylessOrdinals.positive_iff_not_predictable	RaylessOrdinals.Answer	type+proof
 TARGET	RaylessOrdinals.positive_iff_of_ch	RaylessOrdinals.Main	type+proof
 TARGET	RaylessOrdinals.positive_iff_of_gch	RaylessOrdinals.Complete	type+proof
 TARGET	RaylessOrdinals.positive_iff_of_limit	RaylessOrdinals.Successor	type+proof
+TARGET	RaylessOrdinals.positive_iff_of_not_threshold	RaylessOrdinals.Dichotomy	type+proof
 TARGET	RaylessOrdinals.positive_iff_of_succ	RaylessOrdinals.Successor	type+proof
 TARGET	RaylessOrdinals.positive_iff_of_type	RaylessOrdinals.Sums	type+proof
 TARGET	RaylessOrdinals.positive_iff_rankOf_of_limit	RaylessOrdinals.Successor	type+proof
@@ -245,16 +413,30 @@ TARGET	RaylessOrdinals.positive_of_cohenMA_aleph_one	RaylessOrdinals.Threshold	t
 TARGET	RaylessOrdinals.positive_of_countable	RaylessOrdinals.Cohen	type+proof
 TARGET	RaylessOrdinals.positive_of_finite_exponent	RaylessOrdinals.Main	type+proof
 TARGET	RaylessOrdinals.positive_of_free	RaylessOrdinals.Main	type+proof
+TARGET	RaylessOrdinals.positive_of_lt_limit	RaylessOrdinals.LeastCandidates	type+proof
+TARGET	RaylessOrdinals.positive_of_lt_ord_mul	RaylessOrdinals.LeastCandidates	type+proof
+TARGET	RaylessOrdinals.positive_of_lt_succ	RaylessOrdinals.LeastCandidates	type+proof
 TARGET	RaylessOrdinals.positive_of_lt_threshold	RaylessOrdinals.Threshold	type+proof
 TARGET	RaylessOrdinals.positive_of_no_rank	RaylessOrdinals.Main	type+proof
+TARGET	RaylessOrdinals.positive_of_not_dominated	RaylessOrdinals.Dichotomy	type+proof
 TARGET	RaylessOrdinals.positive_of_not_obstruction	RaylessOrdinals.Main	type+proof
 TARGET	RaylessOrdinals.positive_of_powers	RaylessOrdinals.Sums	type+proof
 TARGET	RaylessOrdinals.positive_of_singular	RaylessOrdinals.Singular	type+proof
+TARGET	RaylessOrdinals.positive_opow_iff	RaylessOrdinals.Answer	type+proof
+TARGET	RaylessOrdinals.positive_opow_iff_not_predictable	RaylessOrdinals.Answer	type+proof
 TARGET	RaylessOrdinals.positive_opow_iff_of_gch	RaylessOrdinals.Complete	type+proof
+TARGET	RaylessOrdinals.positive_opow_ord_add_iff	RaylessOrdinals.Answer	type+proof
+TARGET	RaylessOrdinals.positive_ord_add_of_singular	RaylessOrdinals.Answer	type+proof
+TARGET	RaylessOrdinals.positive_ord_mul_iff	RaylessOrdinals.Answer	type+proof
 TARGET	RaylessOrdinals.positive_sum	RaylessOrdinals.Sums	type+proof
 TARGET	RaylessOrdinals.positive_term	RaylessOrdinals.Sums	type+proof
 TARGET	RaylessOrdinals.power_le_succ_of_gch	RaylessOrdinals.Complete	type+proof
 TARGET	RaylessOrdinals.power_ne_of_universal	RaylessOrdinals.Threshold	type+proof
+TARGET	RaylessOrdinals.predictable_aleph_one_iff	RaylessOrdinals.Dichotomy	type+proof
+TARGET	RaylessOrdinals.predictable_iff_obstruction	RaylessOrdinals.Answer	type+proof
+TARGET	RaylessOrdinals.predictable_of_not_positive	RaylessOrdinals.EvasionNecessary	type+proof
+TARGET	RaylessOrdinals.predictable_ord_mul_iff	RaylessOrdinals.Answer	type+proof
+TARGET	RaylessOrdinals.predictable_threshold_of_ch	RaylessOrdinals.Answer	type+proof
 TARGET	RaylessOrdinals.rankGE_iff	RaylessOrdinals.SuccessorAux	type+proof
 TARGET	RaylessOrdinals.rankGE_iff_le_rankOf	RaylessOrdinals.SuccessorAux	type+proof
 TARGET	RaylessOrdinals.rankGE_treeValue	RaylessOrdinals.Jump	type+proof
@@ -262,13 +444,20 @@ TARGET	RaylessOrdinals.rank_of_setMapping	RaylessOrdinals.Descent	type+proof
 TARGET	RaylessOrdinals.regular_power_le_of_gch	RaylessOrdinals.Complete	type+proof
 TARGET	RaylessOrdinals.setMapping_of_negative	RaylessOrdinals.Criterion	type+proof
 TARGET	RaylessOrdinals.setMapping_of_obstruction	RaylessOrdinals.Ascent	type+proof
-TARGET	RaylessOrdinals.singular_power_lt_of_gch	RaylessOrdinals.Complete	type+proof
+TARGET	RaylessOrdinals.strong_failure	RaylessOrdinals.Dichotomy	type+proof
 TARGET	RaylessOrdinals.succ_power_le	RaylessOrdinals.MainAux	type+proof
 TARGET	RaylessOrdinals.uncountable_ix	RaylessOrdinals.Successor	type+proof
+TARGET	RaylessOrdinals.universalFamily_iff_not_threshold	RaylessOrdinals.Dichotomy	type+proof
+TARGET	RaylessOrdinals.universalFamily_of_not_positive	RaylessOrdinals.Dichotomy	type+proof
+TARGET	RaylessOrdinals.universalFamily_of_power_le	RaylessOrdinals.UniversalFamily	type+proof
+TARGET	RaylessOrdinals.universalFamily_of_predictable	RaylessOrdinals.Search	type+proof
+TARGET	RaylessOrdinals.universalFamily_of_predictable_any	RaylessOrdinals.Dichotomy	type+proof
+TARGET	RaylessOrdinals.universalFamily_of_slaloms	RaylessOrdinals.Slaloms	type+proof
+TARGET	RaylessOrdinals.universal_iff_not_predictable	RaylessOrdinals.Answer	type+proof
 TARGET	RaylessOrdinals.universal_iff_of_free	RaylessOrdinals.Main	type+proof
 TARGET	RaylessOrdinals.universal_of_free_of_cohenMA	RaylessOrdinals.Main	type+proof
 TARGET	RaylessOrdinals.wellFounded_goodExt	RaylessOrdinals.Jump	type+proof
-INVENTORY modules=166 local=5007 occurrences=5010 closure=16245 targets=270
+INVENTORY modules=180 local=5374 occurrences=5377 closure=17407 targets=459
 'Interna.Equiconsistencia.consistent_of_L' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Interna.Equiconsistencia.derives_itp_over' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Interna.Equiconsistencia.erd_L' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -333,6 +522,29 @@ INVENTORY modules=166 local=5007 occurrences=5010 closure=16245 targets=270
 'RaylessOrdinals.Ascent.setMapping_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Ascent.setMapping_smallCof' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Ascent.setMapping_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.ChainBound.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.Full.anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.Full.card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.Full.exists_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.Full.exists_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.Full.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.Full.nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.Full.or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.chainBound_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.chainBound_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.chainBound_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.common_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.exists_chainBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.exists_children' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.exists_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.exists_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.full_of_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.full_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.full_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Clocks.full_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Closure.exists_closed_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Closure.exists_strict_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Closure.mk_list_Iio_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Cohen.Agrees.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Cohen.Agrees.weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Cohen.child_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -352,6 +564,18 @@ INVENTORY modules=166 local=5007 occurrences=5010 closure=16245 targets=270
 'RaylessOrdinals.Descent.rank_of_setMapping_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Descent.typeLT_lt_lexp' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Descent.typeLT_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Dominated.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Domination.clock_eq' depends on axioms: [propext]
+'RaylessOrdinals.Domination.clock_mono' depends on axioms: [propext]
+'RaylessOrdinals.Domination.exists_colouring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Domination.exists_occurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Domination.exists_predictor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Domination.exists_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Domination.exists_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Domination.le_clock' depends on axioms: [propext]
+'RaylessOrdinals.Domination.ne_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Domination.recode_append' depends on axioms: [propext, Quot.sound]
+'RaylessOrdinals.Domination.recode_prefix' depends on axioms: [propext, Quot.sound]
 'RaylessOrdinals.Erdos.codeColouring_toFinset' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Erdos.countable_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Erdos.exists_strictMono_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -369,6 +593,37 @@ INVENTORY modules=166 local=5007 occurrences=5010 closure=16245 targets=270
 'RaylessOrdinals.Free.aleph0_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.GoodList.of_append' does not depend on any axioms
 'RaylessOrdinals.GoodList.of_append_right' does not depend on any axioms
+'RaylessOrdinals.Guessing.exists_closed_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Guessing.exists_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Guessing.exists_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Guessing.exists_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Guessing.exists_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Guessing.exists_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Guessing.exists_isLUB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Guessing.exists_ladder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Guessing.exists_recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Guessing.exists_ub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Guessing.nonempty_ix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Machine.Chain.prefix' depends on axioms: [propext]
+'RaylessOrdinals.Machine.Chain.shift' does not depend on any axioms
+'RaylessOrdinals.Machine.Chain.succ_ne_nil' depends on axioms: [propext]
+'RaylessOrdinals.Machine.Low.tag_ne' depends on axioms: [propext, Quot.sound]
+'RaylessOrdinals.Machine.Tree.eq_nil_or' does not depend on any axioms
+'RaylessOrdinals.Machine.Tree.low_of_append' depends on axioms: [propext, Quot.sound]
+'RaylessOrdinals.Machine.Tree.prefix_tag' depends on axioms: [propext, Quot.sound]
+'RaylessOrdinals.Machine.below.eq_of_length_eq' depends on axioms: [propext]
+'RaylessOrdinals.Machine.below.length_lt' depends on axioms: [propext, Quot.sound]
+'RaylessOrdinals.Machine.below.of_length_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Machine.exists_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Machine.exists_predictor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Machine.exists_tree_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Machine.exists_tree_of_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Machine.exists_tree_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Machine.normalOrder_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Machine.not_chain_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Machine.not_chain_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Machine.run_concat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Machine.wellFounded_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.NoRank.Reach.exists_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.NoRank.Reach.finitary' depends on axioms: [propext, Quot.sound]
 'RaylessOrdinals.NoRank.Reach.mono' does not depend on any axioms
@@ -384,21 +639,45 @@ INVENTORY modules=166 local=5007 occurrences=5010 closure=16245 targets=270
 'RaylessOrdinals.NormalOrder.comp' does not depend on any axioms
 'RaylessOrdinals.NormalOrder.exists_antichain' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.NormalOrder.exists_antichain_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.NormalOrder.exists_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.NormalOrder.exists_list' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.NormalOrder.exists_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.NormalOrder.exists_pair_of_below' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.NormalOrder.exists_pair_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.NormalOrder.exists_stem' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.NormalOrder.exists_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.NormalOrder.exists_transversal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.NormalOrder.isIndepSet' does not depend on any axioms
 'RaylessOrdinals.NormalOrder.ncard_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.NormalOrder.rayless' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.NormalOrder.thin_family' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Official.at_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Official.erdos_601' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Official.erdos_601.answer_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Official.erdos_601.not_answer_of_ch' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Official.erdos_hajnal_milner_1970' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Official.hasPathOrIndepSetOfType_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Official.not_omega_1_omega_plus_2_of_ch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Official.not_omega_1_omega_plus_2_of_slaloms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
 'RaylessOrdinals.Official.not_universal_of_ch' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Official.omega_1_omega_plus_2_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Official.universal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Pools.Forced.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Pools.Forced.exists_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Pools.Forced.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Pools.Forced.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Pools.Hits.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Pools.Robust.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Pools.Robust.forced_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Pools.Robust.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Pools.Robust.of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Pools.exists_opow_le_Iio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Pools.opow_succ_le_of_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Predictable.ord_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Predictable.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Predictable.setMapping' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.RankGE.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.RankGE.comp' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.RankGE.const_of_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -411,6 +690,29 @@ INVENTORY modules=166 local=5007 occurrences=5010 closure=16245 targets=270
 'RaylessOrdinals.RankGE.of_finite_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Rayless.comap' depends on axioms: [propext, Quot.sound]
 'RaylessOrdinals.Rayless.map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Schedule.exists_interleaved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Schedule.exists_schedule_of_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Schedule.isLUB_congr' depends on axioms: [propext]
+'RaylessOrdinals.Schedule.play_of_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Search.Closed.cons' depends on axioms: [propext, Quot.sound]
+'RaylessOrdinals.Search.Evades.of_block' depends on axioms: [propext]
+'RaylessOrdinals.Search.NoBranch.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Search.block_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Search.block_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Search.exists_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Search.exists_closed_Iio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Search.exists_closed_descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Search.exists_closed_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Search.exists_enum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Search.exists_pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Search.exists_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Search.exists_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Search.exists_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Search.marked_append' depends on axioms: [propext]
+'RaylessOrdinals.Search.mem_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Search.noBranch_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Search.not_evades_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Search.ofFn_prefix_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.SetMapping.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.SetMapping.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.SetMapping.of_type' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -419,13 +721,13 @@ INVENTORY modules=166 local=5007 occurrences=5010 closure=16245 targets=270
 'RaylessOrdinals.Singular.apart_of_early' depends on axioms: [propext, Quot.sound]
 'RaylessOrdinals.Singular.chosen_congr' depends on axioms: [propext, Quot.sound]
 'RaylessOrdinals.Singular.early_congr' depends on axioms: [propext, Quot.sound]
-'RaylessOrdinals.Singular.exists_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Singular.exists_antichain' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Singular.exists_batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Singular.exists_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Singular.exists_children' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Singular.exists_cofinal_cardinals' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RaylessOrdinals.Singular.exists_recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Singular.exists_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Singular.exists_strict_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Singular.exists_subset_type_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Singular.le_mk_of_opow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Singular.mem_chosen_of_early' depends on axioms: [propext]
@@ -438,30 +740,62 @@ INVENTORY modules=166 local=5007 occurrences=5010 closure=16245 targets=270
 'RaylessOrdinals.Singular.opow_le_type_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.Singular.requests_congr' depends on axioms: [propext, Quot.sound]
 'RaylessOrdinals.Singular.type_univ_set' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RaylessOrdinals.WordCode.below.lastRank_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RaylessOrdinals.WordCode.below.length_lt' depends on axioms: [propext, Quot.sound]
-'RaylessOrdinals.WordCode.below.trichotomy' depends on axioms: [propext, Quot.sound]
-'RaylessOrdinals.WordCode.normalOrder_below' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RaylessOrdinals.WordCode.thin_image' depends on axioms: [propext, Quot.sound]
+'RaylessOrdinals.Slalom.below_concat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Slalom.exists_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Slalom.exists_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Slalom.exists_greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Slalom.exists_not_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.Slalom.exists_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.UniversalFamily.exists_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.UniversalFamily.exists_rayless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.UniversalFamily.exists_sequences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.UniversalFamily.exists_sequences_lt_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RaylessOrdinals.UniversalFamily.exists_step' depends on axioms: [propext]
+'RaylessOrdinals.UniversalFamily.length_extend' depends on axioms: [propext, Quot.sound]
+'RaylessOrdinals.UniversalFamily.predictable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.UniversalFamily.predictable_of_threshold_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.UniversalFamily.prefix_extend' depends on axioms: [propext]
 'RaylessOrdinals.add_opow_add_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.aleph_add_two_le_power' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.aleph_one_power_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.card_omega0_add_two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.card_omega0_opow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.card_omega0_opow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.card_ord_opow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.card_ord_opow_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.card_rank_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.card_threshold_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.closureSet_mono' does not depend on any axioms
 'RaylessOrdinals.cohenMA_aleph0' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.countable_closureSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.dichotomy_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.dominated_of_predictable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.dominated_of_sequences' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.exists_absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.exists_bounded_on_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.exists_chain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.exists_common_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.exists_eq_add_of_mem_CNF' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.exists_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.exists_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.exists_graph_of_sequences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.exists_guessing' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.exists_injective_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.exists_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.exists_labels_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.exists_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.exists_layers_opow' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.exists_normalOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.exists_not_rankGE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.exists_play' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.exists_pools' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.exists_predictable_of_not_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.exists_rayless_of_evasion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.exists_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.exists_sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.exists_unbounded_below' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.expansionCost_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -472,6 +806,7 @@ INVENTORY modules=166 local=5007 occurrences=5010 closure=16245 targets=270
 'RaylessOrdinals.free_of_free_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.free_of_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.isSuccLimit_ord_opow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.isSuccLimit_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.jump_of_not_free' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.labelByHeight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.le_rankOf_const' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -484,28 +819,54 @@ INVENTORY modules=166 local=5007 occurrences=5010 closure=16245 targets=270
 'RaylessOrdinals.no_rank_of_free' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.notMem_closureSet_of_good' depends on axioms: [propext, Quot.sound]
 'RaylessOrdinals.not_ch_of_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.not_evades_of_prefix' depends on axioms: [propext]
 'RaylessOrdinals.not_free_aleph' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.not_obstruction_aleph_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.not_obstruction_of_lt_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.not_obstruction_of_lt_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.not_obstruction_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.not_positive_of_predictable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.not_positive_ord_mul_of_predictable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.not_predictable_aleph0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.not_predictable_of_cohenMA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.not_predictable_of_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.not_predictable_of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.not_predictable_of_lt_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.not_predictable_of_lt_opow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.not_predictable_of_lt_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.not_predictable_of_lt_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.not_predictable_of_singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.not_predictable_opow_omega0_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.not_predictable_threshold_of_cohenMA' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.not_rankGE_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.not_rankGE_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.not_setMapping_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.not_threshold_of_slaloms' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.obstruction_aleph_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.obstruction_of_predictable' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.obstruction_of_setMapping' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.obstruction_succ_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.obstruction_succ_limit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.omega0_opow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.omega0_opow_lt_ord' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.omega0_opow_ord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.omega0_opow_ord_add' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.one_lt_ord_aleph_one' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.ord_aleph_one_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.ord_mul_opow_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.ord_mul_sum_opow' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.ord_opow' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.parallel_antichains' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.pos_of_mem_CNF' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.positive_below' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.positive_below_of_ch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.positive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.positive_iff_lt_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.positive_iff_not_predictable' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.positive_iff_of_ch' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.positive_iff_of_gch' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.positive_iff_of_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.positive_iff_of_not_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.positive_iff_of_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.positive_iff_of_type' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.positive_iff_rankOf_of_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -516,16 +877,30 @@ INVENTORY modules=166 local=5007 occurrences=5010 closure=16245 targets=270
 'RaylessOrdinals.positive_of_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.positive_of_finite_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.positive_of_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.positive_of_lt_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.positive_of_lt_ord_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.positive_of_lt_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.positive_of_lt_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.positive_of_no_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.positive_of_not_dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.positive_of_not_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.positive_of_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.positive_of_singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.positive_opow_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.positive_opow_iff_not_predictable' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.positive_opow_iff_of_gch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.positive_opow_ord_add_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.positive_ord_add_of_singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.positive_ord_mul_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.positive_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.positive_term' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.power_le_succ_of_gch' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.power_ne_of_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.predictable_aleph_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.predictable_iff_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.predictable_of_not_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.predictable_ord_mul_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.predictable_threshold_of_ch' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.rankGE_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.rankGE_iff_le_rankOf' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.rankGE_treeValue' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -533,9 +908,16 @@ INVENTORY modules=166 local=5007 occurrences=5010 closure=16245 targets=270
 'RaylessOrdinals.regular_power_le_of_gch' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.setMapping_of_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.setMapping_of_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
-'RaylessOrdinals.singular_power_lt_of_gch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.strong_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.succ_power_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.uncountable_ix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.universalFamily_iff_not_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.universalFamily_of_not_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.universalFamily_of_power_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.universalFamily_of_predictable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.universalFamily_of_predictable_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.universalFamily_of_slaloms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RaylessOrdinals.universal_iff_not_predictable' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.universal_iff_of_free' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.universal_of_free_of_cohenMA' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RaylessOrdinals.wellFounded_goodExt' depends on axioms: [propext, Classical.choice, Quot.sound]

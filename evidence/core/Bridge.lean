@@ -14,9 +14,17 @@ example (α : Ordinal.{0}) : HasPathOrIndepSetOfType α ↔ RaylessOrdinals.HasP
 
 example (α : Ordinal.{0}) : HasPathOrIndepSetOfType α ↔ RaylessOrdinals.Official.HasPathOrIndepSetOfType α := Iff.rfl
 
+def erdos_601.answer : Ordinal.{0} → Prop := RaylessOrdinals.Official.erdos_601.answer
+
 theorem at_omega :
     HasPathOrIndepSetOfType ω :=
   RaylessOrdinals.Official.at_omega
+
+theorem erdos_601 :
+    ∀ α : Ordinal.{0}, Order.IsSuccLimit α →
+      (HasPathOrIndepSetOfType α ↔
+        erdos_601.answer α) :=
+  RaylessOrdinals.Official.erdos_601
 
 theorem erdos_hajnal_milner_1970 :
     ∀ α : Ordinal.{0},
@@ -36,6 +44,7 @@ theorem omega_1_omega_plus_2.refuted_under_ch (ch : (2 : Cardinal.{0}) ^ ℵ₀ 
 end Official
 
 #print axioms Official.at_omega
+#print axioms Official.erdos_601
 #print axioms Official.erdos_hajnal_milner_1970
 #print axioms Official.erdos_601.variants.universal.refuted_under_ch
 #print axioms Official.omega_1_omega_plus_2.refuted_under_ch

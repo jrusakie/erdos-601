@@ -5,21 +5,21 @@
       "Quot.sound",
       "propext"
     ],
-    "closure": 16245,
+    "closure": 17407,
     "complete": {
       "axioms": [
         "Classical.choice",
         "Quot.sound",
         "propext"
       ],
-      "bytes": 154180187,
-      "declarations": 17935,
-      "project_declarations": 4971,
-      "sha256": "4997968c9937bf2e031f2114cc4925abb5798b56322d310544fba5e80241cefc"
+      "bytes": 165748713,
+      "declarations": 19129,
+      "project_declarations": 5331,
+      "sha256": "fa227017f3640bd4fd32b9397a25fe9aa666253cd490dc6d8adb6a90c85d2501"
     },
-    "export_bytes": 132501417,
-    "export_sha256": "dd8e81fb51393fa528cc50064ed78f3274449ae9735496a27eac3fd61fefb155",
-    "modules_replayed_alone": 12,
+    "export_bytes": 143977783,
+    "export_sha256": "8cda476392ccd36cb514009074a082a5c29431ef567d7afb4816a9b17927f09b",
+    "modules_replayed_alone": 16,
     "negative_checks": [
       "accepted then failed",
       "companion without a checked declaration",
@@ -56,106 +56,113 @@
       "wrong Nanoda count"
     ],
     "ordinary": {
-      "largest_rss_bytes": 5168939008,
-      "seconds": 488.2
+      "largest_rss_bytes": 4887740416,
+      "seconds": 1810.5
     },
-    "report_sha256": "62188e9a6c381e23e884cb7a8f0f2cebe03b7977d85215d31619100cd4029b4e",
+    "report_sha256": "47e2dc34814b52140bd48149b27e22064260456fc6d5c78ed32c204391dd471f",
     "status": "PASS",
     "steps": {
       "changed-kernel": {
         "exit": 1,
-        "largest_rss_bytes": 1121222656,
-        "seconds": 20.8
+        "largest_rss_bytes": 1105870848,
+        "seconds": 24.0
       },
       "changed-nanoda": {
         "exit": 101,
-        "largest_rss_bytes": 1382154240,
-        "seconds": 5.4
+        "largest_rss_bytes": 1361395712,
+        "seconds": 6.8
       },
       "complete-export": {
         "exit": 0,
-        "largest_rss_bytes": 5949587456,
-        "seconds": 8.0
+        "largest_rss_bytes": 3561095168,
+        "seconds": 106.3
       },
       "complete-kernel": {
         "exit": 0,
-        "largest_rss_bytes": 1122926592,
-        "seconds": 22.2
+        "largest_rss_bytes": 1102004224,
+        "seconds": 31.4
       },
       "complete-nanoda": {
         "exit": 0,
-        "largest_rss_bytes": 1342750720,
-        "seconds": 9.9
+        "largest_rss_bytes": 1254850560,
+        "seconds": 15.2
       },
       "deny-axiom": {
         "exit": 1,
-        "largest_rss_bytes": 4079616,
+        "largest_rss_bytes": 3899392,
         "seconds": 0.0
       },
       "export": {
         "exit": 0,
-        "largest_rss_bytes": 5470945280,
-        "seconds": 20.2
+        "largest_rss_bytes": 5425692672,
+        "seconds": 26.0
       },
       "fresh": {
         "exit": 0,
-        "largest_rss_bytes": 4607229952,
-        "seconds": 1337.9
+        "largest_rss_bytes": 4817616896,
+        "seconds": 1930.5
       },
       "inventory": {
         "exit": 0,
-        "largest_rss_bytes": 6094307328,
-        "seconds": 21.8
+        "largest_rss_bytes": 3675815936,
+        "seconds": 81.0
       },
       "kernel": {
         "exit": 0,
-        "largest_rss_bytes": 1104822272,
-        "seconds": 22.5
+        "largest_rss_bytes": 1121337344,
+        "seconds": 24.7
       },
       "nanoda": {
         "exit": 0,
-        "largest_rss_bytes": 1343062016,
-        "seconds": 9.2
+        "largest_rss_bytes": 1256865792,
+        "seconds": 11.3
       },
       "version": {
         "exit": 0,
-        "largest_rss_bytes": 51937280,
-        "seconds": 0.1
+        "largest_rss_bytes": 51871744,
+        "seconds": 0.0
       }
     },
-    "targets": 270
+    "targets": 459
   },
   "bridge": {
     "command": "lean -j1 -DwarningAsError=true Bridge.lean",
-    "cpu_seconds": 6.84,
+    "cpu_seconds": 5.39,
     "exit": 0,
-    "largest_process_rss_bytes": 5742166016,
+    "largest_process_rss_bytes": 5747228672,
     "log": "bridge.log",
-    "log_sha256": "2f35737963d90380b38da03e0111e58d45e271f0603a9a20d064d16b454632ac",
+    "log_sha256": "100570ea2db4aa31c890af5f1f6a2eebec5d9efa5b5fafb3b59e36a803ad2ca2",
     "predicates": [
       "RaylessOrdinals.HasPathOrIndepSetOfType",
       "RaylessOrdinals.Official.HasPathOrIndepSetOfType"
     ],
-    "seconds": 19.64,
-    "source_sha256": "e947761b3f4899098be037a611daabf6443fb00543c0c63a1709414c8c25e253",
+    "seconds": 12.39,
+    "source_sha256": "eb07b80c83428c118a1a9d0473336a3f32eeebf6bc58432cb3ce69a8b167b856",
     "statements": [
       "at_omega",
+      "erdos_601",
       "erdos_hajnal_milner_1970",
       "erdos_601.variants.universal.refuted_under_ch",
       "omega_1_omega_plus_2.refuted_under_ch"
     ]
   },
   "build": {
-    "from_recorded_log": true,
-    "log_sha256": "eb0b68871fc80d922fe4c6043b3886535bb92cc5be6c1b59fb63fbbe33430861",
-    "modules_built": 166,
+    "command": "lake build --no-ansi RaylessOrdinals OAI Puente Positiva Erdos1176 Interna Erdos601",
+    "cpu_seconds": 2412.55,
+    "exit": 0,
+    "jobs": 5,
+    "largest_process_rss_bytes": 5913919488,
+    "log": "build.log",
+    "log_sha256": "60162b0ecfdd86e8c8b23735b2bb99483d19ba493326354a34894f426aea71f2",
+    "modules_built": 180,
     "modules_replayed": 0,
-    "total_lake_jobs": 18588,
+    "seconds": 2482.86,
+    "total_lake_jobs": 18616,
     "warnings": {
       "module-system": 14,
       "unused-section-variable": 52,
       "unused-simp-argument": 7,
-      "unused-variable": 30
+      "unused-variable": 31
     }
   },
   "controls": {
@@ -236,6 +243,26 @@
         "rejected_because": "(?i)type mismatch"
       },
       {
+        "control": "criterion: negation removed",
+        "detail": "Type mismatch positive_iff_not_predictable h has type HasPathOrIndepSetOfType α✝ ↔ ∀ p ∈ CNF ω α✝, ¬Predictable (ω ^ p.1).card (ω ^ p.1) but is expected to have type HasPathOrIndepSetOfType α✝ ↔ ∀ p ∈ CNF ω α✝, Predictable (ω ^ p.1).card (ω ^ p.1)",
+        "rejected_because": "(?i)type mismatch"
+      },
+      {
+        "control": "criterion: limit hypothesis removed",
+        "detail": "Type mismatch positive_iff_not_predictable has type Order.IsSuccLimit ?m.17 → (HasPathOrIndepSetOfType ?m.17 ↔ ∀ p ∈ CNF ω ?m.17, ¬Predictable (ω ^ p.1).card (ω ^ p.1)) but is expected to have type HasPathOrIndepSetOfType α✝ ↔ ∀ p ∈ CNF ω α✝, ¬Predictable (ω ^ p.1).card (ω ^ p.1) the following varia",
+        "rejected_because": "(?i)type mismatch"
+      },
+      {
+        "control": "criterion: definition written out, evasion weakened",
+        "detail": "Application type mismatch: The argument p has type ∃ w, (¬∃ f, ∀ (n : ℕ), ∃ y, (List.ofFn fun i => f ↑i) <+: w y) ∧ ∀ (g : List (Ix κ✝) → Ix κ✝), typeLT ↑{y | ∀ (u : List (Ix κ✝)) (a : Ix κ✝), u ++ [a] <+: w y → g u ≠ a} ≤ b✝ but is expected to have type Predictable κ✝ b✝ in the application not_posi",
+        "rejected_because": "(?i)mismatch"
+      },
+      {
+        "control": "below omega_2: altered bound",
+        "detail": "Type mismatch dichotomy has type (∀ (α : Ordinal.{?u.43}), Order.IsSuccLimit α → α.card ≤ ℵ_ 1 → HasPathOrIndepSetOfType α) ∨ ∀ (α : Ordinal.{?u.43}), Order.IsSuccLimit α → α.card ≤ ℵ_ 1 → (HasPathOrIndepSetOfType α ↔ α < (ℵ_ 1).ord ^ (ω + 2)) but is expected to have type (∀ (α : Ordinal.{u}), Order",
+        "rejected_because": "(?i)type mismatch"
+      },
+      {
         "control": "altered bound in the source",
         "detail": "RaylessOrdinals/Main.lean:292:2: error: Type mismatch: The rewritten hypothesis h has type ¬HasPathOrIndepSetOfType ((ℵ_ 1).ord ^ (ω + 2)) but is expected to have type ¬HasPathOrIndepSetOfType ((ℵ_ 1).ord ^ (ω + 1))",
         "rejected_because": "(?i)type mismatch"
@@ -244,6 +271,11 @@
         "control": "hypothesis dropped in the source",
         "detail": "RaylessOrdinals/Main.lean:307:22: error(lean.unknownIdentifier): Unknown identifier `hU`",
         "rejected_because": "Unknown identifier `hU`"
+      },
+      {
+        "control": "altered bound in the definition of predictable ordinals",
+        "detail": "RaylessOrdinals/EvasionSufficient.lean:388:66: error: Application type mismatch: The argument small has type ∀ (g : List (Ix κ) → Ix κ), typeLT ↑{y | Evades g (w y)} ≤ b but is expected to have type ∀ (g : List (Ix κ) → Ix κ), typeLT ↑{y | Evades g (w y)} < ?m.23 in the application exists_rayless_of",
+        "rejected_because": "(?i)mismatch"
       },
       {
         "control": "exchanged quantifiers in a definition",
@@ -286,6 +318,11 @@
         "rejected_because": "(axiom .* is not permitted, used by|axiom declared in the project).*auditControl"
       },
       {
+        "control": "missing declaration erdos_601",
+        "detail": "missing headline theorem ['RaylessOrdinals.Official.erdos_601']",
+        "rejected_because": "missing headline theorem"
+      },
+      {
         "control": "missing declaration not_universal_of_ch",
         "detail": "missing headline theorem ['RaylessOrdinals.Official.not_universal_of_ch']",
         "rejected_because": "missing headline theorem"
@@ -317,54 +354,54 @@
       }
     ],
     "export_tested": true,
-    "rejections": 31
+    "rejections": 37
   },
   "declarations": {
     "axiom_sets": {
       "Classical.choice": 6,
-      "Classical.choice, Quot.sound, propext": 3311,
+      "Classical.choice, Quot.sound, propext": 3542,
       "Quot.sound": 12,
-      "Quot.sound, propext": 539,
-      "none": 885,
-      "propext": 257
+      "Quot.sound, propext": 589,
+      "none": 949,
+      "propext": 279
     },
     "command": "lean -j1 -DwarningAsError=true Declarations.lean",
-    "cpu_seconds": 14.07,
-    "declarations": 5010,
-    "distinct_names": 5007,
+    "cpu_seconds": 17.39,
+    "declarations": 5377,
+    "distinct_names": 5374,
     "exit": 0,
     "kinds": {
-      "compiler": 36,
-      "constructor": 145,
-      "def": 1311,
-      "inductive": 71,
-      "recursor": 71,
-      "theorem": 3376
+      "compiler": 43,
+      "constructor": 153,
+      "def": 1401,
+      "inductive": 74,
+      "recursor": 74,
+      "theorem": 3632
     },
-    "largest_process_rss_bytes": 4776296448,
+    "largest_process_rss_bytes": 4487675904,
     "log": "declarations.log",
     "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "seconds": 57.21,
-    "table_sha256": "2bd17f7620981081aa4432deecb2c93d7333649e6654c84711600fe48386264a"
+    "seconds": 76.38,
+    "table_sha256": "219cd67c6f0cab73867fcd6951b0382fd5db470d6ddc7090ceb09451cacb6db4"
   },
   "kernels": [
     {
       "command": "con-ron --jobs=1 proof.ndjson",
-      "cpu_seconds": 17.02,
+      "cpu_seconds": 28.25,
       "exit": 0,
-      "export_sha256": "dd8e81fb51393fa528cc50064ed78f3274449ae9735496a27eac3fd61fefb155",
-      "largest_process_rss_bytes": 2272985088,
+      "export_sha256": "8cda476392ccd36cb514009074a082a5c29431ef567d7afb4816a9b17927f09b",
+      "largest_process_rss_bytes": 1970388992,
       "log": "con-ron.log",
-      "log_sha256": "1706ecb7ad85bea3ac4ed7dbae433bf2261ad519f804cb554e92adf9f5f22431",
-      "seconds": 17.13,
+      "log_sha256": "719144065af0e53012a02508e72dadd88cd86ec4b948b8bd4079fb2940ba22ad",
+      "seconds": 32.26,
       "tool_sha256": "7465bff67f9fdb1313bae4ad3cd32a876b8271bd09143e28c78ed452649fa6b3"
     }
   ],
   "sources": {
-    "distributed_files": 187,
-    "inventory_sha256": "c43a9b8d276037de2686b0714fe414568fa3ed0d2718da8c9443b05938844de1",
-    "lines": 33534,
-    "modules": 166,
+    "distributed_files": 222,
+    "inventory_sha256": "6b00b655da9661d6c1c02927c5b1dec773ce0cee213f6c58602ce529b132fb68",
+    "lines": 37225,
+    "modules": 180,
     "packages": {
       "Cli": "50810f72af7618bee62fe9800dc26e806c188703",
       "LeanSearchClient": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
@@ -387,6 +424,11 @@
       "declaration": "def HasPathOrIndepSetOfType",
       "file": "RaylessOrdinals/OfficialStatement.lean",
       "normalized_sha256": "19563ccdd2d6acd4c6130c49663ebe7b884698a9e968425b1743b174c90453f7"
+    },
+    {
+      "declaration": "theorem erdos_601 :",
+      "file": "RaylessOrdinals/OfficialStatement.lean",
+      "normalized_sha256": "34573be87605cade76700c67b3f71eb2be1e711cad11b50b70e7c0d2061c1c6f"
     },
     {
       "declaration": "theorem erdos_hajnal_milner_1970 :",

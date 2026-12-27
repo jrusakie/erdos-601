@@ -4411,6 +4411,34 @@ Puente.Traduccion	Puente.star.eq_1	theorem	Quot.sound, propext
 Puente.Traduccion	Puente.trip	def	Quot.sound, propext
 Puente.Traduccion	Puente.trip.eq_1	theorem	Quot.sound, propext
 Puente.Traduccion	Puente.vr	def	
+RaylessOrdinals.Answer	RaylessOrdinals.Predictable.pos	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.card_omega0_add_two_le	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.card_omega0_opow	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.card_omega0_opow_le	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.card_ord_opow_mul_le	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.not_predictable_aleph0	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.not_predictable_of_cohenMA	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.not_predictable_of_countable	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.not_predictable_of_finite	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.not_predictable_of_finite._proof_1_1	theorem	Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.not_predictable_of_lt_threshold	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.not_predictable_of_singular	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.not_predictable_opow_omega0_add_one	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.not_predictable_threshold_of_cohenMA	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.obstruction_of_predictable	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.omega0_opow_ord_add	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.ord_mul_opow_mul	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.positive_iff	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.positive_iff_not_predictable	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.positive_opow_iff	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.positive_opow_iff_not_predictable	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.positive_opow_ord_add_iff	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.positive_ord_add_of_singular	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.positive_ord_mul_iff	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.predictable_iff_obstruction	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.predictable_ord_mul_iff	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.predictable_threshold_of_ch	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Answer	RaylessOrdinals.universal_iff_not_predictable	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Antichains	RaylessOrdinals.exists_injective_mem	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Antichains	RaylessOrdinals.exists_labels	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Antichains	RaylessOrdinals.exists_labels_one	theorem	Classical.choice, Quot.sound, propext
@@ -4513,6 +4541,41 @@ RaylessOrdinals.Basic	RaylessOrdinals.Universal	def	Classical.choice, Quot.sound
 RaylessOrdinals.Basic	RaylessOrdinals.compGraph	def	
 RaylessOrdinals.Basic	RaylessOrdinals.compGraph._proof_1	theorem	
 RaylessOrdinals.Basic	RaylessOrdinals.compGraph._proof_2	theorem	
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.ChainBound	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.ChainBound.add	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.ChainBound.add._proof_1_1	theorem	Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.ChainBound.add._proof_1_3	theorem	Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.Full	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.Full._proof_1	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.Full.anti	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.Full.card_le	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.Full.congr_simp	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.Full.exists_blocks	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.Full.exists_fiber	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.Full.mono	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.Full.nonempty	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.Full.or	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.chainBound_one	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.chainBound_principal	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.chainBound_principal._proof_1_2	theorem	Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.chainBound_principal._proof_1_3	theorem	Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.chainBound_principal._proof_1_4	theorem	Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.chainBound_zero	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.common_witness	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.exists_chainBound	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.exists_children	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.exists_intervals	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.exists_monotone	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.full_of_blocks	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.full_one	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.full_univ	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Clocks.full_zero	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.Dominated	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.exists_chain_bound	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Clocks	RaylessOrdinals.exists_common_witness	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Closure	RaylessOrdinals.Closure.exists_closed_list	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Closure	RaylessOrdinals.Closure.exists_strict_bound	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Closure	RaylessOrdinals.Closure.mk_list_Iio_lt	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Cohen	RaylessOrdinals.Cohen.Agrees	def	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Cohen	RaylessOrdinals.Cohen.Agrees.compatible	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Cohen	RaylessOrdinals.Cohen.Agrees.weaken	theorem	Classical.choice, Quot.sound, propext
@@ -4621,7 +4684,6 @@ RaylessOrdinals.Complete	RaylessOrdinals.positive_iff_of_gch	theorem	Classical.c
 RaylessOrdinals.Complete	RaylessOrdinals.positive_opow_iff_of_gch	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Complete	RaylessOrdinals.power_le_succ_of_gch	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Complete	RaylessOrdinals.regular_power_le_of_gch	theorem	Classical.choice, Quot.sound, propext
-RaylessOrdinals.Complete	RaylessOrdinals.singular_power_lt_of_gch	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Criterion	RaylessOrdinals.SetMapping.mul	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Criterion	RaylessOrdinals.SetMapping.of_type	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Criterion	RaylessOrdinals.mul_lt_opow_ord	theorem	Classical.choice, Quot.sound, propext
@@ -4656,6 +4718,55 @@ RaylessOrdinals.DescentAux	RaylessOrdinals.Descent.exists_gt_of_card_lt	theorem	
 RaylessOrdinals.DescentAux	RaylessOrdinals.Descent.exists_iterate	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.DescentAux	RaylessOrdinals.Descent.mul_le_typeLT_of_blocks	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.DescentAux	RaylessOrdinals.Descent.ord_le_typeLT	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Dichotomy	RaylessOrdinals.Dominated.mono	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Dichotomy	RaylessOrdinals.Official.not_omega_1_omega_plus_2_of_slaloms	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Dichotomy	RaylessOrdinals.UniversalFamily.exists_rayless	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Dichotomy	RaylessOrdinals.UniversalFamily.exists_sequences_lt_threshold	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Dichotomy	RaylessOrdinals.UniversalFamily.predictable_of_threshold_le	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Dichotomy	RaylessOrdinals.card_threshold_le	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Dichotomy	RaylessOrdinals.dichotomy	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Dichotomy	RaylessOrdinals.dichotomy_iff	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Dichotomy	RaylessOrdinals.dominated_of_predictable	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Dichotomy	RaylessOrdinals.exists_predictable_of_not_positive	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Dichotomy	RaylessOrdinals.isSuccLimit_threshold	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Dichotomy	RaylessOrdinals.not_threshold_of_slaloms	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Dichotomy	RaylessOrdinals.positive_iff_of_not_threshold	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Dichotomy	RaylessOrdinals.positive_of_not_dominated	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Dichotomy	RaylessOrdinals.predictable_aleph_one_iff	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Dichotomy	RaylessOrdinals.strong_failure	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Dichotomy	RaylessOrdinals.universalFamily_iff_not_threshold	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Dichotomy	RaylessOrdinals.universalFamily_of_not_positive	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Dichotomy	RaylessOrdinals.universalFamily_of_predictable_any	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.before	def	
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.clock	def	propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.clock._f	def	propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.clock._sunfold	def	propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.clock._unsafe_rec	compiler	propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.clock.eq_1	theorem	propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.clock.eq_2	theorem	propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.clock.match_1	def	
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.clock_eq	theorem	propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.clock_mono	theorem	propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.exists_colouring	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.exists_occurrence	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.exists_predictor	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.exists_selector	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.exists_selector._proof_1_1	theorem	Quot.sound, propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.exists_selector._proof_1_2	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.exists_tables	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.exists_tables._simp_1_1	theorem	Quot.sound, propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.le_clock	theorem	propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.ne_univ	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.recode	def	
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.recode._f	def	
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.recode._sunfold	def	
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.recode._unsafe_rec	compiler	
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.recode.eq_1	theorem	
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.recode.eq_2	theorem	
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.recode.match_1	def	
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.recode_append	theorem	Quot.sound, propext
+RaylessOrdinals.Domination	RaylessOrdinals.Domination.recode_prefix	theorem	Quot.sound, propext
+RaylessOrdinals.Domination	RaylessOrdinals.dominated_of_sequences	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Erdos	RaylessOrdinals.Erdos.codeColouring	def	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Erdos	RaylessOrdinals.Erdos.codeColouring._proof_1	theorem	propext
 RaylessOrdinals.Erdos	RaylessOrdinals.Erdos.codeColouring._proof_2	theorem	propext
@@ -4669,6 +4780,86 @@ RaylessOrdinals.Erdos	RaylessOrdinals.free_of_erdos._proof_1_3	theorem	Quot.soun
 RaylessOrdinals.Erdos	RaylessOrdinals.free_of_erdos._proof_1_4	theorem	Quot.sound, propext
 RaylessOrdinals.Erdos	RaylessOrdinals.free_of_erdos._proof_1_5	theorem	Quot.sound, propext
 RaylessOrdinals.Erdos	RaylessOrdinals.free_of_erdos._proof_1_6	theorem	Quot.sound, propext
+RaylessOrdinals.Evasion	RaylessOrdinals.Evades	def	
+RaylessOrdinals.Evasion	RaylessOrdinals.Predictable	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Evasion	RaylessOrdinals.Predictable._proof_1	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionNecessary	RaylessOrdinals.NormalOrder.exists_code	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionNecessary	RaylessOrdinals.NormalOrder.exists_code._proof_1_1	theorem	Quot.sound, propext
+RaylessOrdinals.EvasionNecessary	RaylessOrdinals.NormalOrder.exists_code._proof_1_2	theorem	Quot.sound, propext
+RaylessOrdinals.EvasionNecessary	RaylessOrdinals.NormalOrder.exists_list	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionNecessary	RaylessOrdinals.NormalOrder.exists_stem	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionNecessary	RaylessOrdinals.NormalOrder.exists_transversal	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionNecessary	RaylessOrdinals.predictable_of_not_positive	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionNecessary	RaylessOrdinals.predictable_of_not_positive.match_1_1	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionNecessary	RaylessOrdinals.predictable_of_not_positive.match_1_3	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionNecessary	_private.RaylessOrdinals.EvasionNecessary.0.RaylessOrdinals.getElem?_flatMap_pair	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Chain	def	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Chain.prefix	theorem	propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Chain.shift	theorem	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Chain.succ_ne_nil	theorem	propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Low	def	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Low.tag_ne	theorem	Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Low.tag_ne._proof_1_1	theorem	Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Tree	inductive	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Tree.below	inductive	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Tree.below.casesOn	def	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Tree.below.jump	constructor	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Tree.below.nil	constructor	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Tree.below.rec	recursor	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Tree.below.up	constructor	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Tree.brecOn	theorem	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Tree.casesOn	def	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Tree.eq_nil_or	theorem	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Tree.jump	constructor	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Tree.low_of_append	theorem	Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Tree.nil	constructor	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Tree.prefix_tag	theorem	Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Tree.rec	recursor	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Tree.recOn	def	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Tree.up	constructor	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.Word	def	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.below	def	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.below.eq_of_length_eq	theorem	propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.below.length_lt	theorem	Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.below.length_lt._proof_1_1	theorem	Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.below.of_length_lt	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.exists_code	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.exists_predictor	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.exists_tree_append	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.exists_tree_of_prefix	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.exists_tree_step	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.normalOrder_below	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.normalOrder_below.match_1_1	def	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.normalOrder_below.match_1_3	def	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.not_chain_low	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.not_chain_tree	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.run	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.run.eq_1	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.runRev	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.runRev._f	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.runRev._sunfold	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.runRev.eq_1	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.runRev.eq_2	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.runRev.match_1	def	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.run_concat	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.step	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.step.eq_1	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.step.match_1	def	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.wellFounded_extension	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.wellFounded_extension._proof_1_3	theorem	Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.wellFounded_extension._proof_1_4	theorem	Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.wellFounded_extension._proof_1_5	theorem	Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Machine.wellFounded_extension.match_1_1	def	
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Predictable.ord_mul	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.Predictable.ord_mul.match_1_1	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.exists_graph_of_sequences	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.exists_graph_of_sequences.match_1_1	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.exists_rayless_of_evasion	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.not_positive_of_predictable	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	RaylessOrdinals.not_positive_ord_mul_of_predictable	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.EvasionSufficient	_private.RaylessOrdinals.EvasionSufficient.0.RaylessOrdinals.Machine.step.match_1.eq_1	theorem	
+RaylessOrdinals.EvasionSufficient	_private.RaylessOrdinals.EvasionSufficient.0.RaylessOrdinals.Machine.step.match_1.eq_2	theorem	
+RaylessOrdinals.EvasionSufficient	_private.RaylessOrdinals.EvasionSufficient.0.RaylessOrdinals.Machine.step.match_1.splitter	def	
 RaylessOrdinals.Forest	RaylessOrdinals.Forest.NormalOn	inductive	
 RaylessOrdinals.Forest	RaylessOrdinals.Forest.NormalOn.adj	theorem	
 RaylessOrdinals.Forest	RaylessOrdinals.Forest.NormalOn.casesOn	def	
@@ -4710,41 +4901,23 @@ RaylessOrdinals.Forest	RaylessOrdinals.NormalOrder.rayless._proof_1_1	theorem	Qu
 RaylessOrdinals.Forest	RaylessOrdinals.NormalOrder.rayless._proof_1_2	theorem	Quot.sound, propext
 RaylessOrdinals.Forest	RaylessOrdinals.exists_normalOrder	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.FreeSequences	RaylessOrdinals.free_iff	theorem	Classical.choice, Quot.sound, propext
-RaylessOrdinals.Graph	RaylessOrdinals.SetMapping.negative	theorem	Classical.choice, Quot.sound, propext
-RaylessOrdinals.Graph	RaylessOrdinals.WordCode.below	def	
-RaylessOrdinals.Graph	RaylessOrdinals.WordCode.below.lastRank_lt	theorem	Classical.choice, Quot.sound, propext
-RaylessOrdinals.Graph	RaylessOrdinals.WordCode.below.length_lt	theorem	Quot.sound, propext
-RaylessOrdinals.Graph	RaylessOrdinals.WordCode.below.length_lt._proof_1_1	theorem	Quot.sound, propext
-RaylessOrdinals.Graph	RaylessOrdinals.WordCode.below.trichotomy	theorem	Quot.sound, propext
-RaylessOrdinals.Graph	RaylessOrdinals.WordCode.lastRank	def	
-RaylessOrdinals.Graph	RaylessOrdinals.WordCode.lastRank.match_1	def	
-RaylessOrdinals.Graph	RaylessOrdinals.WordCode.normalOrder_below	theorem	Classical.choice, Quot.sound, propext
-RaylessOrdinals.Graph	RaylessOrdinals.WordCode.thin_image	theorem	Quot.sound, propext
-RaylessOrdinals.Graph	RaylessOrdinals.exists_graph	theorem	Classical.choice, Quot.sound, propext
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.Desc	def	
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.Ready	def	propext
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.Ready.down	theorem	Quot.sound, propext
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.Ready.down._proof_1_1	theorem	Quot.sound, propext
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.Ready.mem_cone	theorem	Quot.sound, propext
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.State	def	
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.Thin	def	
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.Thin.exists_refinement	theorem	Classical.choice, Quot.sound, propext
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.Thin.exists_refinement._proof_1_1	theorem	Quot.sound, propext
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.Thin.exists_refinement._proof_1_2	theorem	Quot.sound, propext
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.Thin.exists_refinement._proof_1_3	theorem	Quot.sound, propext
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.Thin.exists_refinement._proof_1_4	theorem	Quot.sound, propext
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.Word	def	
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.cone	def	
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.exists_closure_point	theorem	Classical.choice, Quot.sound, propext
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.exists_state_of_rules	theorem	Classical.choice, Quot.sound, propext
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.exists_strict_bound	theorem	Classical.choice, Quot.sound, propext
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.exists_table	theorem	Classical.choice, Quot.sound, propext
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.exists_words	theorem	Classical.choice, Quot.sound, propext
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.mk_state	theorem	Classical.choice, Quot.sound, propext
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.ready_nil	theorem	Quot.sound, propext
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.room	def	propext
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.room_succ	theorem	Quot.sound, propext
-RaylessOrdinals.GraphAux	RaylessOrdinals.WordCode.room_succ._proof_1_1	theorem	Quot.sound, propext
+RaylessOrdinals.Guessing	RaylessOrdinals.Guessing.Closed	def	
+RaylessOrdinals.Guessing	RaylessOrdinals.Guessing.Gaps	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Guessing	RaylessOrdinals.Guessing.Gaps._proof_1	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Guessing	RaylessOrdinals.Guessing.Ladder	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Guessing	RaylessOrdinals.Guessing.exists_closed_gt	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Guessing	RaylessOrdinals.Guessing.exists_correction	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Guessing	RaylessOrdinals.Guessing.exists_family	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Guessing	RaylessOrdinals.Guessing.exists_floor	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Guessing	RaylessOrdinals.Guessing.exists_gaps	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Guessing	RaylessOrdinals.Guessing.exists_gt	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Guessing	RaylessOrdinals.Guessing.exists_isLUB	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Guessing	RaylessOrdinals.Guessing.exists_isLUB.match_1_1	def	propext
+RaylessOrdinals.Guessing	RaylessOrdinals.Guessing.exists_ladder	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Guessing	RaylessOrdinals.Guessing.exists_recursion	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Guessing	RaylessOrdinals.Guessing.exists_ub	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Guessing	RaylessOrdinals.Guessing.nonempty_ix	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Guessing	RaylessOrdinals.exists_guessing	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Jump	RaylessOrdinals.GoodExt	def	
 RaylessOrdinals.Jump	RaylessOrdinals.GoodList	def	
 RaylessOrdinals.Jump	RaylessOrdinals.GoodList._f	def	
@@ -4775,6 +4948,19 @@ RaylessOrdinals.Jump	RaylessOrdinals.treeValue.congr_simp	theorem	Classical.choi
 RaylessOrdinals.Jump	RaylessOrdinals.treeValue.eq_1	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Jump	RaylessOrdinals.wellFounded_goodExt	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Jump	RaylessOrdinals.wellFounded_goodExt.match_1_1	def	
+RaylessOrdinals.Layers	RaylessOrdinals.exists_layers	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Layers	RaylessOrdinals.exists_layers_opow	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.LeastCandidates	RaylessOrdinals.not_obstruction_of_lt_limit	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.LeastCandidates	RaylessOrdinals.not_obstruction_of_lt_succ	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.LeastCandidates	RaylessOrdinals.not_obstruction_of_small	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.LeastCandidates	RaylessOrdinals.not_predictable_of_lt_limit	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.LeastCandidates	RaylessOrdinals.not_predictable_of_lt_opow	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.LeastCandidates	RaylessOrdinals.not_predictable_of_lt_succ	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.LeastCandidates	RaylessOrdinals.not_rankGE_of_le	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.LeastCandidates	RaylessOrdinals.ord_mul_sum_opow	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.LeastCandidates	RaylessOrdinals.positive_of_lt_limit	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.LeastCandidates	RaylessOrdinals.positive_of_lt_ord_mul	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.LeastCandidates	RaylessOrdinals.positive_of_lt_succ	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Main	RaylessOrdinals.aleph_one_power_le	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Main	RaylessOrdinals.classification	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Main	RaylessOrdinals.free_of_universal	theorem	Classical.choice, Quot.sound, propext
@@ -4859,12 +5045,43 @@ RaylessOrdinals.NoRank	RaylessOrdinals.no_rank_of_free.match_1_1	def	Quot.sound,
 RaylessOrdinals.OfficialStatement	RaylessOrdinals.Official.HasPathOrIndepSetOfType	def	Classical.choice, Quot.sound, propext
 RaylessOrdinals.OfficialStatement	RaylessOrdinals.Official.HasPathOrIndepSetOfType._proof_1	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.OfficialStatement	RaylessOrdinals.Official.at_omega	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.OfficialStatement	RaylessOrdinals.Official.erdos_601	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.OfficialStatement	RaylessOrdinals.Official.erdos_601.answer	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.OfficialStatement	RaylessOrdinals.Official.erdos_601.answer_of_lt	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.OfficialStatement	RaylessOrdinals.Official.erdos_601.not_answer_of_ch	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.OfficialStatement	RaylessOrdinals.Official.erdos_hajnal_milner_1970	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.OfficialStatement	RaylessOrdinals.Official.hasPathOrIndepSetOfType_iff	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.OfficialStatement	RaylessOrdinals.Official.not_omega_1_omega_plus_2_of_ch	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.OfficialStatement	RaylessOrdinals.Official.not_universal_of_ch	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.OfficialStatement	RaylessOrdinals.Official.omega_1_omega_plus_2_iff	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.OfficialStatement	RaylessOrdinals.Official.universal_iff	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Forced	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Forced.all	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Forced.exists_disjoint	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Forced.exists_disjoint._simp_1_1	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Forced.exists_disjoint._simp_1_2	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Forced.mono	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Forced.single	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Hits	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Hits._proof_1	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Hits.eq_1	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Hits.mono	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Robust	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Robust._proof_1	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Robust.congr_simp	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Robust.eq_1	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Robust.forced	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Robust.forced_step	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Robust.forced_step._simp_1_5	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Robust.forced_step._simp_1_6	theorem	propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Robust.forced_step.match_1_2	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Robust.mono	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Robust.of_union	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Robust.of_union._simp_1_3	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.Robust.of_union._simp_1_4	theorem	propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.exists_opow_le_Iio	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.Pools.opow_succ_le_of_step	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Pools	RaylessOrdinals.exists_pools	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Rank	RaylessOrdinals.RankGE.comp	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Rank	RaylessOrdinals.RankGE.const_succ	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Rank	RaylessOrdinals.RankGE.finite	theorem	Classical.choice, Quot.sound, propext
@@ -4875,10 +5092,118 @@ RaylessOrdinals.Rank	RaylessOrdinals.RankGE.mono	theorem	Classical.choice, Quot.
 RaylessOrdinals.Rank	RaylessOrdinals.RankGE.mono._simp_1_1	theorem	propext
 RaylessOrdinals.Rank	RaylessOrdinals.RankGE.mono._simp_1_2	theorem	propext
 RaylessOrdinals.Rank	RaylessOrdinals.RankGE.mono._simp_1_3	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Schedule	RaylessOrdinals.Schedule.exists_interleaved	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Schedule	RaylessOrdinals.Schedule.exists_schedule_of_family	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Schedule	RaylessOrdinals.Schedule.isLUB_congr	theorem	propext
+RaylessOrdinals.Schedule	RaylessOrdinals.Schedule.play_of_schedule	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Schedule	RaylessOrdinals.exists_play	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Schedule	RaylessOrdinals.exists_schedule	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Closed	def	
+RaylessOrdinals.Search	RaylessOrdinals.Search.Closed.cons	theorem	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Evades.of_block	theorem	propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.NoBranch	def	
+RaylessOrdinals.Search	RaylessOrdinals.Search.NoBranch.block	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.NoBranch.block._proof_1_2	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.NoBranch.block._proof_1_3	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.NoBranch.block._proof_1_4	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.NoBranch.block._proof_1_5	theorem	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.NoBranch.block._proof_1_6	theorem	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.NoBranch.block._proof_1_7	theorem	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.NoBranch.block._simp_1_1	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.NoBranch.eq_1	theorem	
+RaylessOrdinals.Search	RaylessOrdinals.Search.Null	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Null._f	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Null._sunfold	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Null._unsafe_rec	compiler	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Null.match_1	def	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree	inductive	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree._sizeOf_1	def	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree._sizeOf_inst	def	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.below	def	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.brecOn	def	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.brecOn.eq	theorem	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.brecOn.go	def	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.casesOn	def	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.ctorElim	def	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.ctorElimType	def	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.ctorIdx	def	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.ctorIdx._impl	compiler	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.leaf	constructor	
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.leaf.elim	def	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.leaf.inj	theorem	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.leaf.injEq	theorem	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.leaf.noConfusion	def	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.leaf.sizeOf_spec	theorem	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.noConfusion	def	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.noConfusionType	def	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.node	constructor	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.node.elim	def	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.node.inj	theorem	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.node.injEq	theorem	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.node.noConfusion	def	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.node.sizeOf_spec	theorem	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.rec	recursor	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.Tree.recOn	def	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.block	def	
+RaylessOrdinals.Search	RaylessOrdinals.Search.block.eq_1	theorem	
+RaylessOrdinals.Search	RaylessOrdinals.Search.block_apply	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.block_apply._f	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.block_apply.match_1_1	def	
+RaylessOrdinals.Search	RaylessOrdinals.Search.block_end	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.block_end._proof_1_4	theorem	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.blocks	def	
+RaylessOrdinals.Search	RaylessOrdinals.Search.blocks._f	def	
+RaylessOrdinals.Search	RaylessOrdinals.Search.blocks._sunfold	def	
+RaylessOrdinals.Search	RaylessOrdinals.Search.blocks._unsafe_rec	compiler	
+RaylessOrdinals.Search	RaylessOrdinals.Search.blocks.eq_1	theorem	
+RaylessOrdinals.Search	RaylessOrdinals.Search.blocks.eq_2	theorem	
+RaylessOrdinals.Search	RaylessOrdinals.Search.blocks.match_1	def	
+RaylessOrdinals.Search	RaylessOrdinals.Search.descend	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.descend._f	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.descend._proof_1	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.descend._sunfold	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.descend.match_1	def	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.exists_bound	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.exists_bound._f	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.exists_bound.match_1_1	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.exists_bound.match_1_3	def	
+RaylessOrdinals.Search	RaylessOrdinals.Search.exists_closed_Iio	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.exists_closed_descend	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.exists_closed_descend._f	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.exists_closed_descend.match_1_1	def	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.exists_closed_null	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.exists_closed_null._f	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.exists_closed_null.match_1_1	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.exists_enum	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.exists_pick	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.exists_pick._simp_1_1	theorem	propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.exists_selector	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.exists_surjective	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.exists_tree	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.marked	def	
+RaylessOrdinals.Search	RaylessOrdinals.Search.marked._f	def	
+RaylessOrdinals.Search	RaylessOrdinals.Search.marked._sunfold	def	
+RaylessOrdinals.Search	RaylessOrdinals.Search.marked._unsafe_rec	compiler	
+RaylessOrdinals.Search	RaylessOrdinals.Search.marked.eq_1	theorem	
+RaylessOrdinals.Search	RaylessOrdinals.Search.marked.eq_2	theorem	
+RaylessOrdinals.Search	RaylessOrdinals.Search.marked.match_1	def	
+RaylessOrdinals.Search	RaylessOrdinals.Search.marked_append	theorem	propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.mem_marked	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.mem_marked._simp_1_3	theorem	propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.noBranch_blocks	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.not_evades_blocks	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.not_evades_blocks._f	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.not_evades_blocks.match_1_1	def	
+RaylessOrdinals.Search	RaylessOrdinals.Search.ofFn_prefix_iff	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.Search.ofFn_prefix_iff._simp_1_1	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.universalFamily_of_predictable	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.universalFamily_of_predictable._proof_1_3	theorem	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.universalFamily_of_predictable._proof_1_4	theorem	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.universalFamily_of_predictable._proof_1_5	theorem	Quot.sound, propext
+RaylessOrdinals.Search	RaylessOrdinals.universalFamily_of_predictable._simp_1_1	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Singular	RaylessOrdinals.Singular.Apart	def	
 RaylessOrdinals.Singular	RaylessOrdinals.Singular.Apart.symm	theorem	
 RaylessOrdinals.Singular	RaylessOrdinals.Singular.Good	inductive	Quot.sound, propext
-RaylessOrdinals.Singular	RaylessOrdinals.Singular.Good.answer_mem	theorem	Quot.sound, propext
 RaylessOrdinals.Singular	RaylessOrdinals.Singular.Good.anti	theorem	Quot.sound, propext
 RaylessOrdinals.Singular	RaylessOrdinals.Singular.Good.apart	theorem	Quot.sound, propext
 RaylessOrdinals.Singular	RaylessOrdinals.Singular.Good.casesOn	def	Classical.choice, Quot.sound, propext
@@ -4918,13 +5243,13 @@ RaylessOrdinals.Singular	RaylessOrdinals.Singular.chosen_congr	theorem	Quot.soun
 RaylessOrdinals.Singular	RaylessOrdinals.Singular.early	def	propext
 RaylessOrdinals.Singular	RaylessOrdinals.Singular.early.eq_1	theorem	propext
 RaylessOrdinals.Singular	RaylessOrdinals.Singular.early_congr	theorem	Quot.sound, propext
-RaylessOrdinals.Singular	RaylessOrdinals.Singular.exists_answer	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Singular	RaylessOrdinals.Singular.exists_antichain	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Singular	RaylessOrdinals.Singular.exists_batch	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Singular	RaylessOrdinals.Singular.exists_bounds	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Singular	RaylessOrdinals.Singular.exists_children	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Singular	RaylessOrdinals.Singular.exists_cofinal_cardinals	theorem	Classical.choice, Quot.sound, propext
-RaylessOrdinals.Singular	RaylessOrdinals.Singular.exists_recursion	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Singular	RaylessOrdinals.Singular.exists_stage	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Singular	RaylessOrdinals.Singular.exists_strict_bound	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Singular	RaylessOrdinals.Singular.exists_subset_type_eq	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Singular	RaylessOrdinals.Singular.le_mk_of_opow_le	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Singular	RaylessOrdinals.Singular.mem_chosen_of_early	theorem	propext
@@ -4941,6 +5266,26 @@ RaylessOrdinals.Singular	RaylessOrdinals.Singular.rest	def	propext
 RaylessOrdinals.Singular	RaylessOrdinals.Singular.shadow	def	propext
 RaylessOrdinals.Singular	RaylessOrdinals.Singular.type_univ_set	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Singular	RaylessOrdinals.positive_of_singular	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Slaloms	RaylessOrdinals.Evades.eq_1	theorem	
+RaylessOrdinals.Slaloms	RaylessOrdinals.Slalom.Below	def	
+RaylessOrdinals.Slaloms	RaylessOrdinals.Slalom.Block	def	
+RaylessOrdinals.Slaloms	RaylessOrdinals.Slalom.below_concat	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Slaloms	RaylessOrdinals.Slalom.below_concat._proof_1_1	theorem	Quot.sound, propext
+RaylessOrdinals.Slaloms	RaylessOrdinals.Slalom.exists_blocks	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Slaloms	RaylessOrdinals.Slalom.exists_blocks._simp_1_2	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Slaloms	RaylessOrdinals.Slalom.exists_blocks._simp_1_3	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Slaloms	RaylessOrdinals.Slalom.exists_bounds	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Slaloms	RaylessOrdinals.Slalom.exists_greedy	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Slaloms	RaylessOrdinals.Slalom.exists_greedy._proof_1_1	theorem	Quot.sound, propext
+RaylessOrdinals.Slaloms	RaylessOrdinals.Slalom.exists_greedy._proof_1_2	theorem	Quot.sound, propext
+RaylessOrdinals.Slaloms	RaylessOrdinals.Slalom.exists_greedy._proof_1_3	theorem	Quot.sound, propext
+RaylessOrdinals.Slaloms	RaylessOrdinals.Slalom.exists_not_prefix	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Slaloms	RaylessOrdinals.Slalom.exists_words	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Slaloms	RaylessOrdinals.Slalom.induced	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Slaloms	RaylessOrdinals.Slalom.induced.eq_1	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Slaloms	RaylessOrdinals.not_evades_of_prefix	theorem	propext
+RaylessOrdinals.Slaloms	RaylessOrdinals.universalFamily_of_slaloms	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.Slaloms	RaylessOrdinals.universalFamily_of_slaloms._simp_1_1	theorem	propext
 RaylessOrdinals.Successor	RaylessOrdinals.exists_bounded_on_large	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Successor	RaylessOrdinals.free_iff_rankOf	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Successor	RaylessOrdinals.mk_le_mk_ix	theorem	Classical.choice, Quot.sound, propext
@@ -5008,3 +5353,25 @@ RaylessOrdinals.Threshold	RaylessOrdinals.positive_iff_lt_threshold	theorem	Clas
 RaylessOrdinals.Threshold	RaylessOrdinals.positive_of_cohenMA_aleph_one	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Threshold	RaylessOrdinals.positive_of_lt_threshold	theorem	Classical.choice, Quot.sound, propext
 RaylessOrdinals.Threshold	RaylessOrdinals.power_ne_of_universal	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.Predictable.setMapping	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.SetMapping.negative	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.UniversalFamily	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.UniversalFamily.exists_graph	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.UniversalFamily.exists_sequences	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.UniversalFamily.exists_sequences.match_1_1	def	Classical.choice, Quot.sound, propext
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.UniversalFamily.exists_step	theorem	propext
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.UniversalFamily.extend	def	
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.UniversalFamily.extend._f	def	
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.UniversalFamily.extend._sunfold	def	
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.UniversalFamily.extend._unsafe_rec	compiler	
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.UniversalFamily.extend.eq_1	theorem	
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.UniversalFamily.extend.eq_2	theorem	
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.UniversalFamily.extend.match_1	def	
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.UniversalFamily.length_extend	theorem	Quot.sound, propext
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.UniversalFamily.length_extend._proof_1_3	theorem	Quot.sound, propext
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.UniversalFamily.predictable	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.UniversalFamily.prefix_extend	theorem	propext
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.exists_graph	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.universalFamily_of_power_le	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.universalFamily_of_power_le._proof_1_1	theorem	Classical.choice, Quot.sound, propext
+RaylessOrdinals.UniversalFamily	RaylessOrdinals.universalFamily_of_power_le._proof_1_2	theorem	Classical.choice, Quot.sound, propext

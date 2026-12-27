@@ -1,54 +1,51 @@
 {
  "status": "PASS",
- "phases": 2,
- "one_uninterrupted_clean_run": false,
- "inventory_sha256": "c43a9b8d276037de2686b0714fe414568fa3ed0d2718da8c9443b05938844de1",
- "table_sha256": "2bd17f7620981081aa4432deecb2c93d7333649e6654c84711600fe48386264a",
+ "phases": 1,
+ "one_uninterrupted_clean_run": true,
+ "inventory_sha256": "6b00b655da9661d6c1c02927c5b1dec773ce0cee213f6c58602ce529b132fb68",
+ "table_sha256": "219cd67c6f0cab73867fcd6951b0382fd5db470d6ddc7090ceb09451cacb6db4",
  "build": {
   "command": "lake build --no-ansi RaylessOrdinals OAI Puente Positiva Erdos1176 Interna Erdos601",
-  "cpu_seconds": 2583.91,
+  "cpu_seconds": 2412.55,
   "exit": 0,
-  "jobs": 6,
-  "largest_process_rss_bytes": 5938315264,
+  "jobs": 5,
+  "largest_process_rss_bytes": 5913919488,
   "log": "build.log",
-  "log_sha256": "eb0b68871fc80d922fe4c6043b3886535bb92cc5be6c1b59fb63fbbe33430861",
-  "modules_built": 166,
+  "log_sha256": "60162b0ecfdd86e8c8b23735b2bb99483d19ba493326354a34894f426aea71f2",
+  "modules_built": 180,
   "modules_replayed": 0,
-  "seconds": 2114.32,
-  "total_lake_jobs": 18588,
+  "seconds": 2482.86,
+  "total_lake_jobs": 18616,
   "warnings": {
    "module-system": 14,
    "unused-section-variable": 52,
    "unused-simp-argument": 7,
-   "unused-variable": 30
-  },
-  "started_local": "2026-12-26 23:23:42 CET",
-  "finished_local": "2026-12-26 23:58:58 CET"
- },
- "whole_runs": [
-  {
-   "command": "verify.sh --quick --jobs 6",
-   "exit": 0,
-   "seconds": 2126.63,
-   "peak_rss_bytes": 6100271104
-  },
-  {
-   "command": "verify.sh --full --reuse-build --build-log LOG --jobs 3",
-   "exit": 0,
-   "seconds": 1847.34,
-   "peak_rss_bytes": 6098059264
+   "unused-variable": 31
   }
- ],
+ },
+ "whole_run": {
+  "command": "verify.sh --full --jobs 5",
+  "exit": 0,
+  "seconds": 6010.22,
+  "peak_rss_bytes": 5989859328,
+  "started": "2026-12-27 04:59:13 CET",
+  "finished": "2026-12-27 06:39:23 CET"
+ },
  "counts": {
-  "modules": 166,
-  "lines": 33534,
-  "declarations": 5010,
-  "distinct_names": 5007,
-  "theorems": 3376,
-  "distinct_theorems": 3373,
-  "compiler": 36,
-  "con_ron": 15160,
-  "headline_theorems": 270,
+  "modules": 180,
+  "lines": 37225,
+  "declarations": 5377,
+  "distinct_names": 5374,
+  "theorems": 3632,
+  "distinct_theorems": 3629,
+  "repeated_names": [
+   "Interna.cap.congr_simp",
+   "Interna.sdif.congr_simp",
+   "Interna.sect.congr_simp"
+  ],
+  "compiler": 43,
+  "con_ron": 16299,
+  "headline_theorems": 459,
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -56,246 +53,278 @@
   ],
   "axiom_sets": {
    "Classical.choice": 6,
-   "Classical.choice, Quot.sound, propext": 3311,
+   "Classical.choice, Quot.sound, propext": 3542,
    "Quot.sound": 12,
-   "Quot.sound, propext": 539,
-   "none": 885,
-   "propext": 257
+   "Quot.sound, propext": 589,
+   "none": 949,
+   "propext": 279
   }
  },
  "headline_export": {
-  "sha256": "dd8e81fb51393fa528cc50064ed78f3274449ae9735496a27eac3fd61fefb155",
-  "bytes": 132501417,
-  "declarations": 16245
+  "sha256": "8cda476392ccd36cb514009074a082a5c29431ef567d7afb4816a9b17927f09b",
+  "bytes": 143977783,
+  "declarations": 17407
  },
  "complete_export": {
-  "sha256": "4997968c9937bf2e031f2114cc4925abb5798b56322d310544fba5e80241cefc",
-  "bytes": 154180187,
-  "declarations": 17935,
-  "project_declarations": 4971
+  "sha256": "fa227017f3640bd4fd32b9397a25fe9aa666253cd490dc6d8adb6a90c85d2501",
+  "bytes": 165748713,
+  "declarations": 19129,
+  "project_declarations": 5331
  },
  "negative_controls": {
-  "statements_proofs_axioms_pins_exports": 31,
+  "statements_proofs_axioms_pins_exports": 37,
   "altered_logs_and_files": 16,
   "validator_tests": 33,
   "altered_exports_refused_by_the_kernels": 3,
   "not_rejected": 0
  },
- "report_sha256": "62188e9a6c381e23e884cb7a8f0f2cebe03b7977d85215d31619100cd4029b4e",
+ "report_sha256": "47e2dc34814b52140bd48149b27e22064260456fc6d5c78ed32c204391dd471f",
  "steps": [
   {
-   "step": "clean build (lake build, 6 jobs)",
+   "step": "clean build (lake build, 5 jobs)",
    "exit": 0,
-   "seconds": 2114.32,
-   "peak_rss_bytes": 5938315264
+   "seconds": 2482.86,
+   "peak_rss_bytes": 5913919488
   },
   {
    "step": "axioms of every declaration",
    "exit": 0,
-   "seconds": 57.21,
-   "peak_rss_bytes": 4776296448,
-   "started": "2026-12-26T23:03:03.418608+00:00",
-   "finished": "2026-12-26T23:04:00.631738+00:00"
+   "seconds": 76.38,
+   "peak_rss_bytes": 4487675904,
+   "started": "2026-12-27T04:40:37.215471+00:00",
+   "finished": "2026-12-27T04:41:53.596817+00:00"
   },
   {
    "step": "statement bridge",
    "exit": 0,
-   "seconds": 19.64,
-   "peak_rss_bytes": 5742166016,
-   "started": "2026-12-26T23:04:00.642804+00:00",
-   "finished": "2026-12-26T23:04:20.283773+00:00"
+   "seconds": 12.39,
+   "peak_rss_bytes": 5747228672,
+   "started": "2026-12-27T04:41:53.607706+00:00",
+   "finished": "2026-12-27T04:42:06.000740+00:00"
   },
   {
    "step": "headline export (leanexport)",
    "exit": 0,
-   "seconds": 20.175627,
-   "peak_rss_bytes": 5470945280,
-   "started": "2026-12-26T23:04:22.405823+00:00",
-   "finished": "2026-12-26T23:04:42.581285+00:00"
+   "seconds": 26.000786,
+   "peak_rss_bytes": 5425692672,
+   "started": "2026-12-27T04:42:08.259744+00:00",
+   "finished": "2026-12-27T04:42:34.260213+00:00"
   },
   {
    "step": "inventory of the compiled environment",
    "exit": 0,
-   "seconds": 21.810321,
-   "peak_rss_bytes": 6094307328,
-   "started": "2026-12-26T23:04:46.035781+00:00",
-   "finished": "2026-12-26T23:05:07.845922+00:00"
+   "seconds": 81.039275,
+   "peak_rss_bytes": 3675815936,
+   "started": "2026-12-27T04:42:38.928263+00:00",
+   "finished": "2026-12-27T04:43:59.967023+00:00"
   },
   {
    "step": "headline export, leanchecker",
    "exit": 0,
-   "seconds": 22.549093,
-   "peak_rss_bytes": 1104822272,
-   "started": "2026-12-26T23:05:07.952307+00:00",
-   "finished": "2026-12-26T23:05:30.501224+00:00"
+   "seconds": 24.723906,
+   "peak_rss_bytes": 1121337344,
+   "started": "2026-12-27T04:44:00.085007+00:00",
+   "finished": "2026-12-27T04:44:24.808626+00:00"
   },
   {
    "step": "headline export, Nanoda",
    "exit": 0,
-   "seconds": 9.151483,
-   "peak_rss_bytes": 1343062016,
-   "started": "2026-12-26T23:05:30.502521+00:00",
-   "finished": "2026-12-26T23:05:39.653862+00:00"
+   "seconds": 11.327235,
+   "peak_rss_bytes": 1256865792,
+   "started": "2026-12-27T04:44:24.810468+00:00",
+   "finished": "2026-12-27T04:44:36.137582+00:00"
   },
   {
    "step": "propext not permitted, Nanoda (must fail)",
    "exit": 1,
-   "seconds": 0.007506,
-   "peak_rss_bytes": 4079616,
-   "started": "2026-12-26T23:05:39.707900+00:00",
-   "finished": "2026-12-26T23:05:39.715387+00:00"
+   "seconds": 0.01102,
+   "peak_rss_bytes": 3899392,
+   "started": "2026-12-27T04:44:36.202905+00:00",
+   "finished": "2026-12-27T04:44:36.213899+00:00"
   },
   {
    "step": "altered conclusion, leanchecker (must fail)",
    "exit": 1,
-   "seconds": 20.830106,
-   "peak_rss_bytes": 1121222656,
-   "started": "2026-12-26T23:05:39.890116+00:00",
-   "finished": "2026-12-26T23:06:00.720089+00:00"
+   "seconds": 23.967267,
+   "peak_rss_bytes": 1105870848,
+   "started": "2026-12-27T04:44:36.415975+00:00",
+   "finished": "2026-12-27T04:45:00.383029+00:00"
   },
   {
    "step": "altered conclusion, Nanoda (must fail)",
    "exit": 101,
-   "seconds": 5.430382,
-   "peak_rss_bytes": 1382154240,
-   "started": "2026-12-26T23:06:00.720809+00:00",
-   "finished": "2026-12-26T23:06:06.151134+00:00"
+   "seconds": 6.767897,
+   "peak_rss_bytes": 1361395712,
+   "started": "2026-12-27T04:45:00.384609+00:00",
+   "finished": "2026-12-27T04:45:07.152420+00:00"
   },
   {
    "step": "complete export (leanexport)",
    "exit": 0,
-   "seconds": 7.956546,
-   "peak_rss_bytes": 5949587456,
-   "started": "2026-12-26T23:07:47.984088+00:00",
-   "finished": "2026-12-26T23:07:55.940818+00:00"
+   "seconds": 106.334511,
+   "peak_rss_bytes": 3561095168,
+   "started": "2026-12-27T04:56:24.646174+00:00",
+   "finished": "2026-12-27T04:58:10.980291+00:00"
   },
   {
    "step": "complete export, leanchecker",
    "exit": 0,
-   "seconds": 22.247317,
-   "peak_rss_bytes": 1122926592,
-   "started": "2026-12-26T23:07:59.368783+00:00",
-   "finished": "2026-12-26T23:08:21.615911+00:00"
+   "seconds": 31.409556,
+   "peak_rss_bytes": 1102004224,
+   "started": "2026-12-27T04:58:16.653081+00:00",
+   "finished": "2026-12-27T04:58:48.062449+00:00"
   },
   {
    "step": "complete export, Nanoda",
    "exit": 0,
-   "seconds": 9.924777,
-   "peak_rss_bytes": 1342750720,
-   "started": "2026-12-26T23:08:21.617072+00:00",
-   "finished": "2026-12-26T23:08:31.541741+00:00"
+   "seconds": 15.190065,
+   "peak_rss_bytes": 1254850560,
+   "started": "2026-12-27T04:58:48.064162+00:00",
+   "finished": "2026-12-27T04:59:03.254412+00:00"
   },
   {
    "step": "leanchecker --fresh Erdos601",
    "exit": 0,
-   "seconds": 1337.869366,
-   "peak_rss_bytes": 4607229952,
-   "started": "2026-12-26T23:08:31.605400+00:00",
-   "finished": "2026-12-26T23:30:49.467854+00:00"
+   "seconds": 1930.522161,
+   "peak_rss_bytes": 4817616896,
+   "started": "2026-12-27T04:59:03.328707+00:00",
+   "finished": "2026-12-27T05:31:13.841711+00:00"
   },
   {
    "step": "leanchecker RaylessOrdinals.Main",
    "exit": 0,
-   "seconds": 42.780432,
-   "peak_rss_bytes": 4048830464,
-   "started": "2026-12-26T23:30:49.469947+00:00",
-   "finished": "2026-12-26T23:31:32.250141+00:00"
+   "seconds": 35.868253,
+   "peak_rss_bytes": 4887740416,
+   "started": "2026-12-27T05:31:13.844241+00:00",
+   "finished": "2026-12-27T05:31:49.712094+00:00"
   },
   {
    "step": "leanchecker RaylessOrdinals.Successor",
    "exit": 0,
-   "seconds": 42.779797,
-   "peak_rss_bytes": 4048502784,
-   "started": "2026-12-26T23:30:49.470061+00:00",
-   "finished": "2026-12-26T23:31:32.249552+00:00"
+   "seconds": 35.869304,
+   "peak_rss_bytes": 4883103744,
+   "started": "2026-12-27T05:31:13.844350+00:00",
+   "finished": "2026-12-27T05:31:49.713462+00:00"
   },
   {
    "step": "leanchecker RaylessOrdinals.Threshold",
    "exit": 0,
-   "seconds": 42.791572,
-   "peak_rss_bytes": 4048797696,
-   "started": "2026-12-26T23:30:49.470142+00:00",
-   "finished": "2026-12-26T23:31:32.261466+00:00"
+   "seconds": 35.868368,
+   "peak_rss_bytes": 4883709952,
+   "started": "2026-12-27T05:31:13.844486+00:00",
+   "finished": "2026-12-27T05:31:49.712666+00:00"
   },
   {
    "step": "leanchecker RaylessOrdinals.Singular",
    "exit": 0,
-   "seconds": 42.763075,
-   "peak_rss_bytes": 4140843008,
-   "started": "2026-12-26T23:31:32.250895+00:00",
-   "finished": "2026-12-26T23:32:15.013709+00:00"
+   "seconds": 35.882639,
+   "peak_rss_bytes": 4885069824,
+   "started": "2026-12-27T05:31:13.844694+00:00",
+   "finished": "2026-12-27T05:31:49.727124+00:00"
   },
   {
    "step": "leanchecker RaylessOrdinals.Complete",
    "exit": 0,
-   "seconds": 42.74427,
-   "peak_rss_bytes": 4140957696,
-   "started": "2026-12-26T23:31:32.251095+00:00",
-   "finished": "2026-12-26T23:32:14.995040+00:00"
+   "seconds": 35.869856,
+   "peak_rss_bytes": 4886659072,
+   "started": "2026-12-27T05:31:13.847418+00:00",
+   "finished": "2026-12-27T05:31:49.717096+00:00"
+  },
+  {
+   "step": "leanchecker RaylessOrdinals.EvasionNecessary",
+   "exit": 0,
+   "seconds": 90.159201,
+   "peak_rss_bytes": 3105275904,
+   "started": "2026-12-27T05:31:49.714086+00:00",
+   "finished": "2026-12-27T05:33:19.872808+00:00"
+  },
+  {
+   "step": "leanchecker RaylessOrdinals.EvasionSufficient",
+   "exit": 0,
+   "seconds": 90.199478,
+   "peak_rss_bytes": 3104997376,
+   "started": "2026-12-27T05:31:49.714332+00:00",
+   "finished": "2026-12-27T05:33:19.913317+00:00"
+  },
+  {
+   "step": "leanchecker RaylessOrdinals.Answer",
+   "exit": 0,
+   "seconds": 90.161809,
+   "peak_rss_bytes": 3106275328,
+   "started": "2026-12-27T05:31:49.714392+00:00",
+   "finished": "2026-12-27T05:33:19.875740+00:00"
+  },
+  {
+   "step": "leanchecker RaylessOrdinals.Dichotomy",
+   "exit": 0,
+   "seconds": 90.15423,
+   "peak_rss_bytes": 3106668544,
+   "started": "2026-12-27T05:31:49.718693+00:00",
+   "finished": "2026-12-27T05:33:19.872128+00:00"
   },
   {
    "step": "leanchecker RaylessOrdinals.OfficialStatement",
    "exit": 0,
-   "seconds": 42.734751,
-   "peak_rss_bytes": 4140679168,
-   "started": "2026-12-26T23:31:32.261935+00:00",
-   "finished": "2026-12-26T23:32:14.996445+00:00"
+   "seconds": 90.145949,
+   "peak_rss_bytes": 3106422784,
+   "started": "2026-12-27T05:31:49.727853+00:00",
+   "finished": "2026-12-27T05:33:19.873345+00:00"
   },
   {
    "step": "leanchecker Interna.Sentencias",
    "exit": 0,
-   "seconds": 56.022035,
-   "peak_rss_bytes": 3204530176,
-   "started": "2026-12-26T23:32:14.996409+00:00",
-   "finished": "2026-12-26T23:33:11.018139+00:00"
+   "seconds": 212.56347,
+   "peak_rss_bytes": 2109997056,
+   "started": "2026-12-27T05:33:19.876574+00:00",
+   "finished": "2026-12-27T05:36:52.438969+00:00"
   },
   {
    "step": "leanchecker Interna.Fuerza",
    "exit": 0,
-   "seconds": 56.031366,
-   "peak_rss_bytes": 3215982592,
-   "started": "2026-12-26T23:32:14.998638+00:00",
-   "finished": "2026-12-26T23:33:11.029686+00:00"
+   "seconds": 212.56054,
+   "peak_rss_bytes": 2117255168,
+   "started": "2026-12-27T05:33:19.876985+00:00",
+   "finished": "2026-12-27T05:36:52.436466+00:00"
   },
   {
    "step": "leanchecker Interna.Fidelidad",
    "exit": 0,
-   "seconds": 56.003653,
-   "peak_rss_bytes": 3204775936,
-   "started": "2026-12-26T23:32:15.014257+00:00",
-   "finished": "2026-12-26T23:33:11.017542+00:00"
+   "seconds": 212.555965,
+   "peak_rss_bytes": 2110046208,
+   "started": "2026-12-27T05:33:19.880844+00:00",
+   "finished": "2026-12-27T05:36:52.435507+00:00"
   },
   {
    "step": "leanchecker Interna.Final",
    "exit": 0,
-   "seconds": 21.196826,
-   "peak_rss_bytes": 5157568512,
-   "started": "2026-12-26T23:33:11.018751+00:00",
-   "finished": "2026-12-26T23:33:32.215461+00:00"
+   "seconds": 212.558576,
+   "peak_rss_bytes": 2112962560,
+   "started": "2026-12-27T05:33:19.881151+00:00",
+   "finished": "2026-12-27T05:36:52.438674+00:00"
   },
   {
    "step": "leanchecker Interna.Equiconsistencia",
    "exit": 0,
-   "seconds": 21.196524,
-   "peak_rss_bytes": 5163794432,
-   "started": "2026-12-26T23:33:11.018921+00:00",
-   "finished": "2026-12-26T23:33:32.215241+00:00"
+   "seconds": 212.541584,
+   "peak_rss_bytes": 2114977792,
+   "started": "2026-12-27T05:33:19.913890+00:00",
+   "finished": "2026-12-27T05:36:52.454389+00:00"
   },
   {
    "step": "leanchecker Interna.Independencia",
    "exit": 0,
-   "seconds": 21.189605,
-   "peak_rss_bytes": 5168939008,
-   "started": "2026-12-26T23:33:11.030204+00:00",
-   "finished": "2026-12-26T23:33:32.219690+00:00"
+   "seconds": 117.504809,
+   "peak_rss_bytes": 2425094144,
+   "started": "2026-12-27T05:36:52.439789+00:00",
+   "finished": "2026-12-27T05:38:49.943672+00:00"
   },
   {
    "step": "headline export, con-ron",
    "exit": 0,
-   "seconds": 17.13,
-   "peak_rss_bytes": 2272985088,
-   "started": "2026-12-26T23:33:32.920403+00:00",
-   "finished": "2026-12-26T23:33:50.054475+00:00"
+   "seconds": 32.26,
+   "peak_rss_bytes": 1970388992,
+   "started": "2026-12-27T05:38:51.081309+00:00",
+   "finished": "2026-12-27T05:39:23.343514+00:00"
   }
  ]
 }
