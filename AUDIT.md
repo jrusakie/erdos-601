@@ -18,6 +18,7 @@ reviewed the project.
 | 6 | The edition with separated claims: Sections 1–4 and 6, Sections 2, 5 and 7, the types of the theorems named in the paper in each of the two Lean libraries, the workflow, and the public record of the problem | 6 | The readers found no unjustified inference in Sections 1–7, granting the cited theorems, no vacuous formal statement, and no difference between the formal statements and the text beyond those listed in `CLAIMS.md`. 31 remarks on the text, the attributions, the list of claims and the workflow, all processed |
 | 7 | The assembled distribution: the mathematics as a whole, the formal statements and their definitions, the attributions against the sources, reproducibility from a copy, and the documents, by readers with different roles | 6 | No mathematical error was found. 56 remarks, 17 of them important. These concern missing credits, a gap in the list of definitions to be trusted, the identification of the formal structure with L, which was explained only for a different rule, a sentence of the README that was false for e = 0, a remark missing in `CLAIMS.md` and Table 2, unclear statements on human review, on novelty and on the criteria of Atharva, dead links in the PDF, and an acceptance script that did not compare the results with the files. All were processed |
 | 8 | Only what had changed after round 7: the new passages of the paper and their sources, the documents against the records, the acceptance script, the guide | 3 | No mathematical error was found. 16 remarks, 4 of them important: an incomplete attribution introduced after round 7, in three places, and an acceptance script that refused output directories with a space in the name. All were processed |
+| 9 | After the first publication (commit `d5f6510`): a summary of the work against the published files, the distribution from the point of view of an external referee, and new claims by others | 3 | No mathematical error was found. 17 remarks, 10 of them important, most of them on the summary. In the distribution two other equivalents of P(α) in ZFC and a preprint of Yu were not cited, and the paper said that some papers could not be consulted although four of them are free on the pages of the publishers. All were processed |
 
 ## Errors that were found and corrected
 
@@ -99,13 +100,13 @@ with the text of Formal Conjectures by definitional equality (`OfficialStatement
 
 * No human expert has reviewed the paper or the formal statements.
 * Before publication the verification had been run in two phases on one computer. An uninterrupted run is made by the public workflow, after publication. A run by a third party is not known (`REPRODUCIBILITY.md`).
-* Not consulted at first hand: Larson 1986, 1987, 1990, 2006 and Baumgartner–Larson 1990. Their results are quoted from reviews and later papers. The same
+* Not read at first hand: Larson 1986, 1987, 1990, 2006 and Baumgartner–Larson 1990. Their results are quoted from reviews and later papers. All except the first are free on the pages of the publishers, but automated access was refused. The same
   holds for Devlin 1973, Devlin–Paris 1973, Devlin–Jensen 1975, Galvin–Hajnal 1975, Jung 1969, Kanamori 2003, Magidor 1990, Silver 1970 and Silver 1971, which are
   cited for standard facts.
   The comments in `paper/refs.bib` say for each entry what was read.
 * The cited theorems themselves have not been checked. Jensen's covering theorem, the theory of 0^♯ and Koepke's theorems are used only in the parts without formal counterpart.
   The formal proofs do not use a cited theorem as a hypothesis.
-* The recent projects of Atharva, Tharunekam, Yu and Lee were read as far as the comments in `paper/refs.bib` say. Their Lean code was not rebuilt here.
+* The recent projects of Atharva, Tharunekam, Yu and Lee and the two contributions to `open-math-agents` were read as far as the comments in `paper/refs.bib` say. Their Lean code was not rebuilt here.
 * The search for earlier work was bounded (web, arXiv, Zenodo, GitHub, Palomar, the problem pages, the bibliography). It did not include MathSciNet, and it cannot exclude
   unpublished or unindexed work. No claim of priority is made.
 * The paper quotes the theorem of Atharva on exponents of singular cardinality in its ZFC form in Sections 1 and 5.4 and does not prove it in that form. It proves

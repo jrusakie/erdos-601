@@ -13,8 +13,8 @@ The general answer slot in Formal Conjectures remains open in this development.
 Three assertions have to be kept apart.
 
 1. **The main question: for which nonzero limit ordinals α does P(α) hold?** This work answers it only under GCH, by the
-   criterion in item 3. Atharva gave two criteria in ZFC that apply to every limit ordinal (December 2026), and we do not
-   give another one. The term `erdos_601.answer` in Formal Conjectures is not filled.
+   criterion in item 3. Atharva gave two criteria in ZFC that apply to every limit ordinal (December 2026), two further
+   equivalents in ZFC were made public in the same month (Section 1 of the paper), and we do not give another one. The term `erdos_601.answer` in Formal Conjectures is not filled.
 2. **The universal assertion U: P(α) holds for every nonzero limit ordinal α.** An ω-Erdős cardinal is a cardinal θ with
    θ → (ω)^{<ω}₂.
    - *Upper bound.* If θ is ω-Erdős, then U holds after adding θ Cohen reals. So Con(ZFC + "there is an ω-Erdős
@@ -114,5 +114,7 @@ work, and no external report exists. No claim of priority is made. Before public
 computer, in two phases on 26 and 27 December 2026. Runs of the public workflow come after publication, so this text cannot record their results. They are
 listed on the page [Actions](https://github.com/jrusakie/erdos-601/actions/workflows/lean.yml) of the repository. No third party is known to have repeated the verification
 ([`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)).
+
+Licence: Apache License 2.0 ([`LICENSE`](LICENSE)). [`NOTICE`](NOTICE) names the files of third parties.
 
 Juan Rusakiewicz Serna, Independent Researcher, Spain, juan@rusakiewicz.com, ORCID [0009-0005-3830-8689](https://orcid.org/0009-0005-3830-8689)

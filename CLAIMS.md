@@ -54,7 +54,7 @@ of such a reading by AI systems. No human expert has checked them.
 |---|---|---|---|---|
 | P(α), Section 1 | definition | `HasPathOrIndepSetOfType`, `Universal`, `ErdosRelation` | `RaylessOrdinals/Basic.lean` | full. The first one is the text of Formal Conjectures |
 | Definition 2.1 (p. 4), normal orders | definition | `NormalOrder` | `RaylessOrdinals/Basic.lean` | full |
-| Lemma 2.2 (p. 4), normal orders | G rayless | `exists_normalOrder`, `NormalOrder.rayless` | `RaylessOrdinals/Forest.lean` | full |
+| Lemma 2.2 (p. 5), normal orders | G rayless | `exists_normalOrder`, `NormalOrder.rayless` | `RaylessOrdinals/Forest.lean` | full |
 | Lemma 2.3 (p. 5), finite sums | α a nonzero limit | `positive_iff_terms`, `positive_of_powers` | `RaylessOrdinals/Sums.lean` | full |
 | Lemma 3.1 (p. 6) | type ω^γ with γ > 0, all elements open for p | `Cohen.exists_good` | `RaylessOrdinals/CohenAux2.lean` | full |
 | Proposition 3.2 (p. 6), full antichains from generic functions | Martin's axiom for Fn(l, 2) and l dense sets | `Cohen.exists_antichain_power` | `RaylessOrdinals/Cohen.lean` | partial: a consequence of Martin's axiom, not a statement about forcing |
@@ -75,12 +75,12 @@ of such a reading by AI systems. No human expert has checked them.
 | Theorem 4.10 (b) (p. 10), preservation of Free | M a model of ZFC, K the successor cardinal of T in M, Free(K) in M, G generic over M for Fn(K, 2) | `Interna.free_ext` | `Interna/Conserva.lean` | partial: Free(θ⁺) and χ = θ⁺ |
 | Definition 5.1 (p. 11) | definition | `SetMapping`, `Obstruction` | `RaylessOrdinals/Basic.lean` | full. In Lean e may be finite in the definition, but all theorems assume ω ≤ e |
 | Theorem 5.2 (p. 11), rank criterion | κ regular uncountable, e ≥ ω. Only for (b): \|e\| ≤ κ | `obstruction_of_setMapping`, `setMapping_of_obstruction` | `RaylessOrdinals/Descent.lean`, `RaylessOrdinals/Ascent.lean` | full |
-| Lemma 5.3 (p. 11) | κ regular uncountable, bounds on the exponent as in the paper | `Ascent.exists_map_of_rank` | `RaylessOrdinals/AscentAux2.lean` | full |
-| Theorem 5.4 (p. 12), the graph | κ regular uncountable, κ^{<κ} = κ | `exists_graph` | `RaylessOrdinals/Graph.lean` | full |
+| Lemma 5.3 (p. 12) | κ regular uncountable, bounds on the exponent as in the paper | `Ascent.exists_map_of_rank` | `RaylessOrdinals/AscentAux2.lean` | full |
+| Theorem 5.4 (p. 13), the graph | κ regular uncountable, κ^{<κ} = κ | `exists_graph` | `RaylessOrdinals/Graph.lean` | full |
 | Lemma 5.5 (p. 13) | as in the paper | `WordCode.Thin.exists_refinement` | `RaylessOrdinals/GraphAux.lean` | full |
-| Corollary 5.6 (p. 13) | κ regular uncountable, κ^{<κ} = κ | `SetMapping.mul`, `SetMapping.negative` | `RaylessOrdinals/Criterion.lean`, `RaylessOrdinals/Graph.lean` | full |
-| Theorem 5.7 (p. 13), classification | κ regular uncountable, κ^{<κ} = κ, ω ≤ e, \|e\| ≤ κ, 0 < q < κ | `classification` | `RaylessOrdinals/Main.lean` | full |
-| Theorem 5.7 (p. 13), P(κ^e·q) without a hypothesis on powers | κ regular uncountable, 0 < q < κ, e not obstructed or e finite and positive | `positive_of_not_obstruction`, `positive_of_finite_exponent` | `RaylessOrdinals/Main.lean` | full |
+| Corollary 5.6 (p. 14) | κ regular uncountable, κ^{<κ} = κ | `SetMapping.mul`, `SetMapping.negative` | `RaylessOrdinals/Criterion.lean`, `RaylessOrdinals/Graph.lean` | full |
+| Theorem 5.7 (p. 14), classification | κ regular uncountable, κ^{<κ} = κ, ω ≤ e, \|e\| ≤ κ, 0 < q < κ | `classification` | `RaylessOrdinals/Main.lean` | full |
+| Theorem 5.7 (p. 14), P(κ^e·q) without a hypothesis on powers | κ regular uncountable, 0 < q < κ, e not obstructed or e finite and positive | `positive_of_not_obstruction`, `positive_of_finite_exponent` | `RaylessOrdinals/Main.lean` | full |
 | Corollary 5.8 (p. 14) and Theorem 1.3 (a), (b) (p. 2) | θ > ℵ₀, 2^θ = θ⁺, ω ≤ e, \|e\| ≤ θ⁺, 0 < q < θ⁺, and the two kinds of exponents of the text | `positive_iff_rankOf_of_limit`, `positive_iff_rankOf_of_succ` | `RaylessOrdinals/Successor.lean` | full |
 | Corollary 5.9 (p. 14) and Theorem 1.3 (p. 2), κ = ω₁, positive part | 0 < e ≤ ω + 1, 0 < q < ω₁ | `positive_below` | `RaylessOrdinals/Main.lean` | full |
 | Corollary 5.9 (p. 14) and Theorem 1.3 (p. 2), κ = ω₁, equivalence | CH, 0 < e < ω₂, 0 < q < ω₁ | `positive_iff_of_ch` | `RaylessOrdinals/Main.lean` | full |
@@ -88,7 +88,7 @@ of such a reading by AI systems. No human expert has checked them.
 | P(α) ⟺ α < ω₁^{ω+2} for limit α < ω₂ | CH | `positive_iff_lt_threshold` | `RaylessOrdinals/Threshold.lean` | full |
 | Theorem 5.10 (p. 15), \|δ\| singular | κ = \|δ\| singular, μ^{cf κ} < κ for all μ < κ | `positive_of_singular` | `RaylessOrdinals/Singular.lean` | full |
 | Lemma 5.11 (p. 15) and Lemma 5.12 (p. 15) | λ regular uncountable, fewer than λ sets. κ singular for the bound on the number of pieces | `NormalOrder.thin_family`, `exists_expansion`, `expansionCost_lt` | `RaylessOrdinals/Thinning.lean` | full. In Lean Lemma 5.12 is stated for sets of type at least ω^η |
-| Theorem 5.13 (p. 16), the criterion under GCH | 2^θ = θ⁺ for all infinite θ, α a nonzero limit | `positive_iff_of_gch` | `RaylessOrdinals/Complete.lean` | full. The Lean statement writes e as the quotient of δ by κ |
+| Theorem 5.13 (p. 17), the criterion under GCH | 2^θ = θ⁺ for all infinite θ, α a nonzero limit | `positive_iff_of_gch` | `RaylessOrdinals/Complete.lean` | full. The Lean statement writes e as the quotient of δ by κ |
 | Proposition 6.1 (p. 17) and Theorem 1.2 (b) (p. 2) | θ > ℵ₀, 2^θ = θ⁺, Free(θ) fails | `negative_of_not_free` | `RaylessOrdinals/Main.lean` | full for θ > ℵ₀. For θ = ℵ₀ see the next row |
 | Proposition 6.1 (p. 17) for θ = ℵ₀, with b = ω | CH | `negative_of_ch` | `RaylessOrdinals/Main.lean` | full |
 | Lemma 6.2 (p. 17) | θ ≥ ℵ₀, Free(θ⁺) | `free_of_free_succ`, `not_free_aleph` | `RaylessOrdinals/Threshold.lean` | full |
@@ -102,13 +102,13 @@ of such a reading by AI systems. No human expert has checked them.
 | Lemma 6.4 (p. 17), Step 1 | M a model of ZFC, some nonempty well-ordered set of M has free sequences | `free_L` | `Interna/BajaL.lean` | partial: in models, and in the conclusion the well-ordered set of L need not be the given one. This suffices for Theorem 6.5 |
 | Lemma 6.4 (p. 17), Steps 2 and 3 | N a model of ZFC and V = L, Free(T) for a nonempty well-ordered set T of N | `erd_of_free_cst` | `Interna/ErdosL.lean` | full in models |
 | Theorem 6.5 (p. 18), first proof | Jensen's covering theorem and the theory of 0^♯ are cited | Paper only | | paper only. The theorem itself is `Interna.erd_L_of_uni` |
-| Lemma 6.6 (p. 18), 2^{ℶ_ω} = (ℶ_ω)⁺ | 0^♯ does not exist. The covering theorem is cited | Paper only | | paper only |
+| Lemma 6.6 (p. 19), 2^{ℶ_ω} = (ℶ_ω)⁺ | 0^♯ does not exist. The covering theorem is cited | Paper only | | paper only |
 | Remark 6.7 (p. 19), ZFC + U proves Con(ZFC) | facts about inaccessible cardinals in L are cited | Paper only | | paper only |
 | Proposition 6.8 (p. 19), measurable cardinals | 2^{ℵ_ω} = ℵ_{ω+1}. Theorems of Koepke are cited | Paper only | | paper only |
-| Theorem 7.1 (p. 19), covering | N a model of ZFC, no nonempty well-ordered set of L has free sequences in L, θ a limit ordinal with 2^{ℵ₀} < \|θ\| | `exists_cover` | `Interna/Cubierta.lean` | full in models. The text assumes that θ is a strong limit cardinal |
+| Theorem 7.1 (p. 20), covering | N a model of ZFC, no nonempty well-ordered set of L has free sequences in L, θ a limit ordinal with 2^{ℵ₀} < \|θ\| | `exists_cover` | `Interna/Cubierta.lean` | full in models. The text assumes that θ is a strong limit cardinal |
 | Lemma 7.2 (a), (b) (p. 21) | as in Section 7 | `chi_of_not`, `exists_min` | `Interna/Minimo.lean` | full in models |
 | Section 7, choice of X ≺ H_ρ and of the embedding j | N a model of ZFC | `exists_cap` | `Interna/Captura.lean` | full in models. The elementary submodel is replaced by the finitely many properties of j that are used |
-| Lemma 7.3 (p. 21), lifting | an embedding j as given by `exists_cap` | `exists_lev` | `Interna/Levanta.lean` | full in models |
+| Lemma 7.3 (p. 22), lifting | an embedding j as given by `exists_cap` | `exists_lev` | `Interna/Levanta.lean` | full in models |
 | Lemma 7.4 (p. 22) | an embedding j as given by `exists_cap` | `Cubierta.cover_large`, `cover_of_lev` | `Interna/Cubierta.lean`, `Interna/Levanta.lean` | full in models |
 | Lemma 7.5 (p. 23), fixed point | an embedding j as given by `exists_cap` | `lev_fix` | `Interna/Fijo.lean` | full in models |
 | Lemma 7.6 (p. 23), the tree | Free fails for a nonempty well-ordered set | `exists_alg` | `Interna/Arbol.lean` | full in models |

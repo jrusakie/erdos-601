@@ -2,9 +2,11 @@ ORIGIN AND LICENCES OF THE CONTENTS
 
 1. Licence of this distribution
 
+Apache License 2.0, see LICENSE.
+
 Copyright 2026 Juan Rusakiewicz Serna for the paper, the documents, the scripts and the Lean files that
-are not named in sections 2 and 3. No licence is granted for this material at present. The files named in
-sections 2 and 3 are works of third parties or repeat parts of them, under the licences given there.
+are not named in sections 2 and 3. The files named in sections 2 and 3 are works of third parties or
+repeat parts of them, under the licences given there.
 
 2. Formal Conjectures (Google LLC and contributors), Apache License 2.0
 

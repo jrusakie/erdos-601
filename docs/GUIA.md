@@ -53,7 +53,7 @@ Hay que separar tres cosas.
 **2. La versión «sí, para todos».** Esta parte se cierra sin hipótesis añadidas, pero la conclusión no es un «sí» ni un «no». Los axiomas habituales no bastan para demostrar el «sí, para todos», cosa que ya se sabía. Lo que, hasta donde sabemos, no se había demostrado antes es que tampoco permiten descartarlo, salvo que sea contradictoria la hipótesis de los cardinales ω-Erdős, y que esa hipótesis es la medida exacta de lo que cuesta el «sí».
 
 **3. El criterio para cada ordinal.** Si se acepta la hipótesis generalizada del continuo, el artículo dice exactamente cuándo la respuesta es «sí» y cuándo es «no». En los casos pequeños el criterio se calcula del todo. En otros se expresa con una propiedad de los cardinales que puede depender a su vez de los axiomas.
-Una parte del criterio, la de los ordinales con un exponente de tamaño «singular», es un resultado previo de Atharva; el artículo incluye una demostración más corta, válida bajo esa misma hipótesis. Atharva dio también, en diciembre de 2026, dos criterios distintos que valen para todos los ordinales límite sin esa hipótesis.
+Una parte del criterio, la de los ordinales con un exponente de tamaño «singular», es un resultado previo de Atharva; el artículo incluye una demostración más corta, válida bajo esa misma hipótesis. Atharva dio también, en diciembre de 2026, dos criterios distintos que valen para todos los ordinales límite sin esa hipótesis. Otras dos personas publicaron ese mes sendas equivalencias, también sin ella; el artículo las cita.
 
 ## Qué ha comprobado el ordenador
 
@@ -82,5 +82,4 @@ Las demostraciones, el código y los textos los escribieron sistemas de intelige
 ## Qué falta
 
 * Que lo lea una persona experta. Hasta ahora lo han revisado solo sistemas de IA.
-* La licencia del material propio. Por ahora no se concede ninguna (véase `NOTICE`).
 * Un dictamen externo. No había ninguno al publicar esta versión.
