@@ -1,0 +1,87 @@
+{
+  "build_log": true,
+  "controls": [
+    {
+      "control": "empty build log",
+      "detail": "incomplete build log",
+      "rejected_because": "incomplete build log"
+    },
+    {
+      "control": "truncated build log",
+      "detail": "incomplete build log",
+      "rejected_because": "incomplete build log"
+    },
+    {
+      "control": "build log without one module",
+      "detail": "modules built from source: missing 1 ['Erdos601'] extra 0 []",
+      "rejected_because": "modules built from source"
+    },
+    {
+      "control": "build log with a module not built",
+      "detail": "a project module was not built from source",
+      "rejected_because": "a project module was not built from source"
+    },
+    {
+      "control": "build log with an error",
+      "detail": "error in the build log",
+      "rejected_because": "error in the build log"
+    },
+    {
+      "control": "build log with an unknown warning",
+      "detail": "unexpected warning: ['control']",
+      "rejected_because": "unexpected warning"
+    },
+    {
+      "control": "empty declaration table",
+      "detail": "empty or incomplete declaration table",
+      "rejected_because": "empty or incomplete declaration table"
+    },
+    {
+      "control": "truncated declaration table",
+      "detail": "empty or incomplete declaration table",
+      "rejected_because": "empty or incomplete declaration table"
+    },
+    {
+      "control": "declaration table cut within a line",
+      "detail": "empty or incomplete declaration table",
+      "rejected_because": "empty or incomplete declaration table"
+    },
+    {
+      "control": "declaration table without a headline theorem",
+      "detail": "missing headline theorem ['Interna.Equiconsistencia.consistent_of_L']",
+      "rejected_because": "missing headline theorem"
+    },
+    {
+      "control": "declaration table with another axiom",
+      "detail": "axiom not permitted, used by Interna.Equiconsistencia.consistent_of_L",
+      "rejected_because": "axiom not permitted"
+    },
+    {
+      "control": "declaration audit with a message",
+      "detail": "unexpected output of the declaration audit",
+      "rejected_because": "unexpected output"
+    },
+    {
+      "control": "altered byte in a distributed file",
+      "detail": "== core: sources REJECTED SHA-256 mismatch: lean/RaylessOrdinals/Main.lean",
+      "rejected_because": "SHA-256 mismatch: lean/RaylessOrdinals/Main\\.lean"
+    },
+    {
+      "control": "altered line of SHA256SUMS",
+      "detail": "== core: sources REJECTED SHA-256 mismatch: .github/workflows/lean.yml",
+      "rejected_because": "SHA-256 mismatch: "
+    },
+    {
+      "control": "missing file",
+      "detail": "== core: sources REJECTED SHA256SUMS: missing ['lean/RaylessOrdinals/Main.lean'] extra []",
+      "rejected_because": "SHA256SUMS: missing \\['lean/RaylessOrdinals/Main\\.lean"
+    },
+    {
+      "control": "extra file",
+      "detail": "== core: sources REJECTED SHA256SUMS: missing [] extra ['control.txt']",
+      "rejected_because": "extra \\['control.txt'\\]"
+    }
+  ],
+  "declaration_table": true,
+  "rejections": 16
+}

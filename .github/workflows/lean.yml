@@ -1,0 +1,175 @@
+name: Lean
+on:
+  workflow_dispatch:
+    inputs:
+      target_ref:
+        description: "Commit to verify, 40 characters. Required for the full run. Empty: the commit of the selected branch"
+        required: false
+        default: ""
+        type: string
+      full:
+        description: "Also run the exports, the kernels, the replays (including --fresh) and the negative controls"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Clean build and axiom audit${{ inputs.full && ', kernels, replays and controls' || '' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      MODE: ${{ inputs.full && 'full' || 'quick' }}
+      JOBS: "2"
+    steps:
+      # A full run is evidence for one commit, so the commit has to be named.
+      - name: Check the request
+        shell: bash
+        env:
+          TARGET_REF: ${{ inputs.target_ref }}
+        run: |
+          set -euo pipefail
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          if [[ "$MODE" == full || -n "$TARGET_REF" ]]; then
+            [[ "$TARGET_REF" =~ ^[0-9a-f]{40}$ ]] || { echo "target_ref must be a commit hash of 40 characters" >&2; exit 1; }
+          fi
+
+      - name: Check out the selected commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ inputs.target_ref || github.sha }}
+          persist-credentials: false
+
+      # Before anything is downloaded: the commit is the requested one, and neither the copy nor the
+      # runner contains compiled files, exports or a Mathlib cache.
+      - name: Confirm the commit and the absence of build products
+        shell: bash
+        env:
+          TARGET_REF: ${{ inputs.target_ref }}
+          WORKFLOW_FILE_SHA: ${{ github.workflow_sha }}
+        run: |
+          set -euo pipefail
+          checked_sha=$(git rev-parse HEAD)
+          test "$checked_sha" = "${TARGET_REF:-$GITHUB_SHA}"
+          test -z "$(git status --porcelain --ignored)"
+          found=$(find . -path ./.git -prune -o \( -name .lake -o -name .dev -o -name '*.olean*' -o -name '*.ilean' \
+            -o -name '*.ndjson' -o -name '*.trace' \) -print)
+          test -z "$found" || { echo "build products in the copy: $found" >&2; exit 1; }
+          test ! -e "$HOME/.cache/mathlib"
+          mkdir -p "$RUNNER_TEMP/reports"
+          {
+            echo "checked_out_sha=$checked_sha"
+            echo "checked_out_tree=$(git rev-parse 'HEAD^{tree}')"
+            echo "workflow_file_sha=$WORKFLOW_FILE_SHA"
+            if [[ "$WORKFLOW_FILE_SHA" == "$checked_sha" ]]; then
+              echo "workflow_file_from=the checked commit"
+            else
+              echo "workflow_file_from=another commit"
+            fi
+            echo "dispatched_ref=$GITHUB_REF"
+            echo "mode=$MODE"
+            echo "jobs=$JOBS"
+            echo "runner_os=$(uname -srmo)"
+            echo "runner_image=${ImageOS:-unknown} ${ImageVersion:-unknown}"
+            echo "cpu_count=$(nproc)"
+            echo "memory_kib=$(awk '/MemTotal/ {print $2}' /proc/meminfo)"
+            echo "python=$(python3 --version)"
+            echo "sha256sums=$(sha256sum SHA256SUMS | cut -d' ' -f1)"
+            echo "utc_start=$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          } | tee "$RUNNER_TEMP/reports/environment.txt"
+          df -h /
+
+      - name: Compare the embedded official statement with its upstream revision
+        shell: bash
+        run: |
+          set -euo pipefail
+          url=$(python3 -c 'import json; print(json.load(open("checks/pins.json"))["official"]["url"])')
+          curl --fail --location --retry 3 "$url" --output "$RUNNER_TEMP/601.lean"
+          cmp "$RUNNER_TEMP/601.lean" lean/spec/601.lean.txt
+          sha256sum lean/spec/601.lean.txt | tee "$RUNNER_TEMP/reports/official.log"
+
+      - name: Check hashes, pins, module inventory, sources, statement text and the list of claims
+        shell: bash
+        run: |
+          set -euo pipefail
+          bash verify.sh --sources --out "$RUNNER_TEMP/sources" | tee "$RUNNER_TEMP/reports/sources.log"
+          python3 -I -B checks/claims.py | tee "$RUNNER_TEMP/reports/claims.log"
+
+      # The toolchain and the official Mathlib objects only. No project object is restored.
+      - name: Install Lean and fetch the official Mathlib cache
+        uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c # v1
+        with:
+          lake-package-directory: lean
+          use-github-cache: "false"
+          use-mathlib-cache: "true"
+          auto-config: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+
+      # verify.sh refuses to start if the project already has a build directory. In both modes it
+      # builds every module from source, audits the axioms of every declaration and elaborates the
+      # official statement. REPRODUCIBILITY.md lists what the full mode adds. Any failure gives a
+      # nonzero exit code.
+      - name: Build from source and verify
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -e lean/.lake/build
+          /usr/bin/time -v bash verify.sh "--$MODE" --jobs "$JOBS" --out "$RUNNER_TEMP/verification" \
+            2>&1 | tee "$RUNNER_TEMP/reports/verify.log"
+
+      # The last line must name the mode and, in a full run, the replay from an empty environment.
+      # accept.py then requires each step, its exit code and the number of controls, and refuses
+      # altered copies of these results.
+      - name: Accept the result only if every check of the mode was made
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$MODE" == full ]]; then fresh=1; else fresh=0; fi
+          grep -Fq "VERIFICATION OK tier=core mode=$MODE fresh=$fresh" "$RUNNER_TEMP/reports/verify.log"
+          python3 -I -B checks/accept.py --self-test --mode "$MODE" --out "$RUNNER_TEMP/verification" \
+            --log "$RUNNER_TEMP/reports/verify.log" 2>&1 | tee "$RUNNER_TEMP/reports/accept.log"
+          git diff --exit-code
+
+      - name: Write the job summary
+        if: always()
+        shell: bash
+        env:
+          JOB_STATUS: ${{ job.status }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          reports="$RUNNER_TEMP/reports"
+          mkdir -p "$reports"
+          {
+            echo "# Verification ($MODE)"
+            echo
+            echo "- Run: $RUN_URL (attempt $GITHUB_RUN_ATTEMPT)"
+            echo "- Status: $JOB_STATUS"
+            echo "- UTC completed: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            echo "- GitHub Actions cache: not used. Mathlib objects: official cache. Project: built from source."
+            echo
+            echo '```'
+            cat "$reports/environment.txt" 2>/dev/null || true
+            grep -E '^(RESULT ACCEPTED|REFUSED:|NOT REFUSED:)' "$reports/accept.log" 2>/dev/null || echo "The result was not accepted."
+            echo '```'
+            echo
+            cat "$RUNNER_TEMP/verification/SUMMARY.md" 2>/dev/null || echo "No complete verification."
+          } | tee "$reports/REPORT.md" >> "$GITHUB_STEP_SUMMARY"
+          if [[ -d "$RUNNER_TEMP/verification" ]]; then
+            rsync -a --exclude='*.ndjson' --exclude='controls/' "$RUNNER_TEMP/verification/" "$reports/verification/"
+          fi
+
+      # GitHub deletes artifacts after some time. The report meant to last is described in REPRODUCIBILITY.md.
+      - name: Upload the report and logs
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: verification-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/reports/
+          if-no-files-found: error
+          retention-days: 90

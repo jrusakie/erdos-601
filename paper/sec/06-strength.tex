@@ -1,0 +1,149 @@
+\section{The consistency strength of \texorpdfstring{\(\U\)}{U}}\label{sec:strength}
+
+\subsection{Cardinal arithmetic}
+
+\begin{prop}\label{prop:local}
+Let \(\theta\) be an infinite cardinal with \(2^\theta=\theta^+\) and let \(\kappa=\theta^+\). If \(\Free(\theta)\) fails, then \(P(\kappa^{b+2})\) fails for some ordinal \(b\) with \(\omega\le b<\kappa\).
+\end{prop}
+\begin{proof}
+There is \(b\) with \(\omega\le b<\kappa\) such that \(\|\const b\|\ge b+1\) on the set \(\theta\). For uncountable \(\theta\) this is Lemma~\ref{lem:flat}, and for \(\theta=\aleph_0\) we can take \(b=\omega\), as shown in the proof of
+Corollary~\ref{cor:ch}. By \ref{R4} we have \(\|\const{b+1}\|\ge b+2\) on \(\theta\), and by \ref{R2} the same holds on every \(A\in[\kappa]^{<\kappa}\). So \(b+2\) is obstructed at \(\kappa\) by \ref{O2}. As \(\kappa^{<\kappa}=\kappa\), the claim follows from
+Theorem~\ref{thm:classification}.
+\end{proof}
+
+\begin{lem}\label{lem:down}
+If \(\theta\) is an infinite cardinal and \(\Free(\theta^+)\) holds, then \(\Free(\theta)\) holds. In particular \(\Free(\aleph_n)\) fails for all \(n<\omega\).
+\end{lem}
+\begin{proof}
+Suppose that \(\Free(\theta)\) fails. As in the previous proof there is \(b\) such that \(\|\const b\|\ge b+1\) on \(\theta\). Let \(\alpha<\theta^+\). By \ref{R2} we have \(\|\const b\|\ge b+1\) on \(\alpha\). Here \(\const b\) is a map from \(\alpha\) to \(b+1\).
+So Lemma~\ref{lem:norank} for \(\eta=b+1\) shows that \(\Free(\theta^+)\) fails. The last statement follows by induction, since \(\Free(\aleph_0)\) fails.
+\end{proof}
+
+\begin{cor}\label{cor:continuum}
+Assume \(\U\). Then \(\Free(\theta)\) holds for every infinite cardinal \(\theta\) with \(2^\theta=\theta^+\), and \(2^{\aleph_n}\ge\aleph_{n+2}\) for every \(n<\omega\).
+\end{cor}
+\begin{proof}
+This is immediate from Proposition~\ref{prop:local} and Lemma~\ref{lem:down}.
+\end{proof}
+
+Theorem~\ref{thm:free} is the conjunction of Theorem~\ref{thm:large}, Theorem~\ref{thm:suff}\,(a), Proposition~\ref{prop:local} and Corollary~\ref{cor:continuum}, and Theorem~\ref{thm:class} is the conjunction of Corollaries~\ref{cor:successor} and~\ref{cor:ch}.
+
+\subsection{From free sequences to a partition relation in \texorpdfstring{\(L\)}{L}}
+
+For the equivalent free subset property the following lemma is known, see \cite[Theorem~3.3 and Corollary~3.4\,(b),(e)]{Dougherty1997} and \cite{Devlin1973,DevlinParis1973}. We include a proof.
+
+\begin{lem}\label{lem:descent}
+If \(\theta\) is an infinite cardinal and \(\Free(\theta)\) holds in \(V\), then \(L\models\erd\theta\).
+\end{lem}
+\begin{proof}
+\emph{Step 1: \(L\models\Free(\theta)\).} Let \(T\in L\) assign to each finite list from \(\theta\) a subset of
+\(\theta\) that is countable in \(L\). Consider in \(L\) the tree of all finite increasing sequences
+\((x_0,\dots,x_{n-1})\) from \(\theta\) such that \(x_i\notin T(s)\) for every \(i<n\) and every finite list
+\(s\) from \(\{x_j:i<j<n\}\). An infinite branch is the same as a free sequence for \(T\). If \(L\) had no
+branch, then \(L\) would contain an ordinal-valued function on the tree that decreases along proper extensions.
+This function would exclude a branch in \(V\) as well, contrary to \(\Free(\theta)\) in \(V\).
+
+From now on we work in \(L\). Note that \(\theta\) is an uncountable cardinal there, since \(\Free(\aleph_0)\) fails.
+
+\emph{Step 2: two hulls with the same collapse.} Suppose that some \(c:[\theta]^{<\omega}\to2\) has no infinite set that is
+homogeneous in every arity, and let \(c\) be the least such colouring in the canonical well-order of \(L\).
+By reflection choose a limit ordinal \(\Gamma\) such that \(\theta,c\in L_\Gamma\), \(L_\Gamma\) is closed under finite
+subsets, and \(c\) is the unique solution in \(L_\Gamma\) of a formula with the single parameter \(\theta\).
+Fix countably many Skolem functions for \((L_\Gamma,\in)\) and write \(H(B)\) for the hull of \(\{\theta\}\cup B\)
+when \(B\subseteq\theta\). Apply \(\Free(\theta)\) to \(T(s)=H(\ran s)\cap\theta\), which is countable, to get
+\(z_0<z_1<\cdots\). Put \(H_i=H(\{z_j:j\ge i\})\). An element of a hull depends on finitely many generators, so
+\[
+  H_{i+1}\prec H_i\prec L_\Gamma,\qquad z_i\in H_i\setminus H_{i+1}.
+\]
+The ordinals \(\otp(H_i\cap\Gamma)\) and \(\otp(H_i\cap\theta)\) do not increase with \(i\). Fix \(i\) such that both
+have the same values, \(\beta\) and \(\tau\), at \(i\) and at \(i+1\). By condensation the transitive collapses
+\(\pi_i\) of \(H_i\) and \(\pi_{i+1}\) of \(H_{i+1}\) both have range \(L_\beta\). They send \(\theta\) to
+\(\tau\), and they send \(c\) to the same \(\bar c\), the unique solution in \(L_\beta\) of the defining formula
+at \(\tau\). Therefore
+\[
+  j=\pi_i\circ\pi_{i+1}^{-1}:L_\beta\longrightarrow L_\beta
+\]
+is an elementary embedding with \(j(\tau)=\tau\) and \(j(\bar c)=\bar c\). Its range omits \(\pi_i(z_i)<\tau\), so
+\(j\) moves some ordinal below \(\tau\).
+
+\emph{Step 3: a homogeneous set.} Let \(a_0<\tau\) be the least ordinal moved by \(j\) and \(a_{k+1}=j(a_k)\). Then
+\(a_0<a_1<\cdots<\tau\). Let \(0=d_0<\dots<d_{q-1}\), \(q\ge1\), and \(p\ge0\). For every increasing \(p\)-tuple
+\(y\) below \(a_0\) we have \(j(y)=y\), so by elementarity
+\begin{equation}\label{eq:shift}
+  \bar c(y\cup\{a_{d_0},\dots,a_{d_{q-1}}\})=\bar c(y\cup\{a_{d_0+1},\dots,a_{d_{q-1}+1}\}).
+\end{equation}
+The statement ``\eqref{eq:shift} holds for every increasing \(p\)-tuple \(y\) below \(a_0\)'' is a statement in \(L_\beta\) about
+\(\bar c\), \(a_0\) and the displayed ordinals. Applying \(j\) to it \(h\) times gives, for \emph{every}
+increasing \(p\)-tuple \(y\) below \(a_h\),
+\[
+  \bar c(y\cup\{a_{h+d_0},\dots,a_{h+d_{q-1}}\})=\bar c(y\cup\{a_{h+d_0+1},\dots,a_{h+d_{q-1}+1}\}).
+\]
+So a nonempty final segment of an increasing tuple of the \(a_k\) can be shifted by one step while its initial segment stays
+fixed, without changing the colour. Every tuple \((a_{k_0},\dots,a_{k_{r-1}})\) with \(k_0<\dots<k_{r-1}\) arises
+from \((a_0,\dots,a_{r-1})\) by finitely many such shifts: shift the whole tuple \(k_0\) times, and then for
+\(m=1,\dots,r-1\) shift the segment that starts at position \(m\) exactly \(k_m-k_{m-1}-1\) times. Hence
+\(\{a_k:k<\omega\}\) is homogeneous for \(\bar c\) in every arity. The elements \(\pi_i^{-1}(a_k)\) lie below \(\theta\), and
+by elementarity of \(\pi_i^{-1}:L_\beta\to L_\Gamma\) on finite tuples they form an infinite set homogeneous for \(c\) in every arity.
+This contradicts the choice of \(c\).
+\end{proof}
+
+\subsection{The lower bound}
+
+By Corollary~\ref{cor:continuum} and Lemma~\ref{lem:descent}, \(\U\) gives \(L\models\erd\theta\) if there is an infinite cardinal \(\theta\) with \(2^\theta=\theta^+\). We show that otherwise the conclusion holds for a different reason.
+
+\begin{thm}\label{thm:lower}
+Assume \(\U\). Then \(L\models\exists\theta\;\erd\theta\).
+\end{thm}
+
+We give two proofs. The first one uses Jensen's covering theorem and the theory of \(0^\sharp\). The second one, in Section~\ref{sec:direct}, uses neither of them. It is the one that has been formalized.
+
+The following is a special case of \cite[Theorem~2.1]{Mitchell2010}. We include the short proof, since the same counting is used in Section~\ref{sec:direct}.
+
+\begin{lem}\label{lem:sch}
+If \(0^\sharp\) does not exist, then \(2^{\beth_\omega}=(\beth_\omega)^+\).
+\end{lem}
+\begin{proof}
+Put \(\theta=\beth_\omega\). Let \(f:\omega\to\theta\). By Jensen's covering theorem
+\cite{DevlinJensen1975}, \cite[Theorem~1.1]{Mitchell2010} there is \(Y\in L\) with
+\(\ran(f)\cup\omega_1\subseteq Y\) and \(|Y|=\aleph_1\). Then \(B=Y\cap\theta\) is a constructible subset of
+\(\theta\) of size at most \(\aleph_1\) containing \(\ran(f)\). As \(\theta\) is a cardinal of \(L\) and
+\(\GCH\) holds in \(L\), there are at most \(|(\theta^+)^L|\le\theta^+\) constructible subsets of
+\(\theta\). For each \(B\) of size at most \(\aleph_1\) there are at most
+\(\aleph_1^{\aleph_0}\le2^{\aleph_0}<\theta\) maps from \(\omega\) to \(B\). So
+\(\theta^{\aleph_0}\le\theta^+\). Finally \(A\subseteq\theta\) is determined by the sequence of the sets
+\(A\cap\beth_n\), and there are \(\beth_{n+1}<\theta\) subsets of \(\beth_n\). Hence
+\(\theta^+\le2^\theta\le\theta^{\aleph_0}\le\theta^+\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:lower}]
+Suppose first that \(0^\sharp\) does not exist, and let \(\theta=\beth_\omega\). By Lemma~\ref{lem:sch} and Corollary~\ref{cor:continuum}, \(\Free(\theta)\) holds. Apply Lemma~\ref{lem:descent}.
+
+Suppose that \(0^\sharp\) exists. Then all uncountable cardinals of \(V\) are Silver indiscernibles for \(L\), and every element of \(L\) is definable in \(L\) from finitely many Silver indiscernibles
+\cite{Silver1971}, \cite[\S9]{Kanamori2003}. Let \(\theta=\aleph_\omega\), let \(c:[\theta]^{<\omega}\to2\) belong to \(L\), and fix indiscernibles \(u_0<\dots<u_{r-1}\) from which \(c\) is definable. For some \(n_0\ge1\) no \(u_l\) lies in
+\([\aleph_{n_0},\aleph_\omega)\). Any two finite subsets of \(\{\aleph_n:n\ge n_0\}\) of the same size have the same position relative to the \(u_l\), so they get the same colour. The tree of the finite increasing sequences from \(\theta\) that are homogeneous for \(c\), in the sense that the colour of a
+subset depends only on its size, belongs to \(L\) and has an infinite branch in \(V\). As in Step 1 of the proof of Lemma~\ref{lem:descent} it has one in \(L\). So \(L\models\erd\theta\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Part (a) follows from Lemma~\ref{lem:erdosfree} and Theorem~\ref{thm:suff}\,(b), since a cardinal \(\theta\) with \(\erd\theta\) is uncountable. Part (b) is Theorem~\ref{thm:lower}. The equivalence follows by the usual treatment of forcing and of \(L\) in finitary relative consistency proofs. It is a theorem about
+formal derivations which can be proved in a weak theory of arithmetic. See Section~\ref{sec:lean} for the version that has been formalized.
+\end{proof}
+
+\begin{remark}\label{rem:strength}
+The least cardinal \(\theta\) with \(L\models\erd\theta\) is inaccessible in \(L\) \cite{Silver1971,Kanamori2003}, so \(L_\theta\models\ZFC\), and \(\ZFC+\U\) proves \(\Con(\ZFC)\). Hence \(\ZFC\) does not prove that \(\Con(\ZFC)\) implies \(\Con(\ZFC+\U)\), if \(\ZFC+\U\) is consistent. Otherwise \(\ZFC+\U\) would prove its own consistency,
+against G\"odel's second incompleteness theorem.
+\end{remark}
+
+The strength of \(\U\) increases with additional assumptions on cardinal arithmetic. The following is a consequence of work of Koepke \cite{Koepke1984}. It is not needed in the rest of the paper and has not been formalized.
+
+\begin{prop}\label{prop:measurable}
+The theories \(\ZFC+\U+2^{\aleph_\omega}=\aleph_{\omega+1}\) and \(\ZFC\) + ``there is a measurable cardinal'' are equiconsistent.
+\end{prop}
+\begin{proof}
+For \(\theta=\aleph_\omega\) the property \(\Free(\theta)\) is equivalent to the free subset property \(\mathrm{Fr}_\omega(\omega_\omega,\omega)\) \cite[Observation~2.5\,(5)]{Sh513}. This also follows from \cite[Theorem~B]{CorsonShelah2024}, since both properties pass to larger cardinals. If \(\U\) and \(2^{\aleph_\omega}=\aleph_{\omega+1}\) hold, then \(\Free(\aleph_\omega)\) holds by Corollary~\ref{cor:continuum}, and by
+\cite[Theorem~2.2]{Koepke1984} there is an inner model with a measurable cardinal.
+
+Conversely, by \cite[Theorem~4.4]{Koepke1984} the consistency of a measurable cardinal implies that of \(\Free(\aleph_\omega)\). Starting from a model of \(\Free(\aleph_\omega)\), first force with the functions from subsets of \(\omega_{\omega+1}\) of size at most \(\aleph_\omega\) to the power set of \(\omega_\omega\), ordered by extension. This adds no new functions
+from \(\omega_\omega\) to the ground model. So it preserves \(\aleph_{\omega+1}\) and \(\Free(\aleph_\omega)\), and it gives \(2^{\aleph_\omega}=\aleph_{\omega+1}\). Then add \(\aleph_{\omega+1}\) Cohen reals. By Theorem~\ref{thm:suff}\,(b) \(\U\) holds in the extension, and by counting names \(2^{\aleph_\omega}=\aleph_{\omega+1}\) still holds.
+\end{proof}
+Lee \cite{Lee2026} derived the consistency strength of the positive answer to Erd\H os Problem \#623 from the same theorems of Koepke, by an equivalence with \(\mathrm{Fr}_\omega(\omega_\omega,\omega)\).

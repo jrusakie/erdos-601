@@ -1,0 +1,175 @@
+\section{A direct proof of the lower bound}\label{sec:direct}
+
+In this section we prove Theorem~\ref{thm:lower} without the covering theorem and without \(0^\sharp\). The method is that of the known proofs of covering theorems by directed systems of hulls, see \cite{Mitchell2010}. Proofs of the covering theorem that avoid fine structure were given by Silver and by Magidor \cite{Magidor1990}. In our case the assumption
+that no cardinal has the free sequence property in \(L\) plays the role of the non-existence of \(0^\sharp\). The argument is simpler than for the full covering theorem, since we work with hulls for finitely many formulas of bounded depth, and since the covering sets may have any size below the strong limit cardinal.
+
+\begin{thm}\label{thm:cover}
+Assume that \(\Free(\zeta)\) fails in \(L\) for every uncountable cardinal \(\zeta\) of \(L\). Let \(\theta\) be an uncountable strong limit cardinal. Then every countable subset of \(\theta\) is contained in a constructible set of size less than \(\theta\).
+\end{thm}
+
+\begin{proof}[Proof of Theorem~\ref{thm:lower} from Theorem~\ref{thm:cover}]
+Assume \(\U\), and suppose that \(L\models\neg\exists\theta\;\erd\theta\). Steps 2 and 3 of the proof of Lemma~\ref{lem:descent} show, inside \(L\), that \(\Free(\zeta)\) fails in \(L\) for every uncountable cardinal \(\zeta\) of \(L\). Let \(\theta=\beth_\omega\).
+As in the proof of Lemma~\ref{lem:sch}, Theorem~\ref{thm:cover} gives \(\theta^{\aleph_0}\le\theta^+\): there are at most \(\theta^+\) constructible subsets of \(\theta\), and for each \(B\subseteq\theta\) with \(|B|<\theta\) there are fewer than \(\theta\) maps from \(\omega\) to \(B\). Hence
+\(2^\theta=\theta^+\). By Corollary~\ref{cor:continuum} \(\Free(\theta)\) holds, and Lemma~\ref{lem:descent} gives \(L\models\erd\theta\), a contradiction.
+\end{proof}
+
+The rest of the section is the proof of Theorem~\ref{thm:cover}.
+
+\subsection{Levels and hulls}
+
+We use a form of the constructible hierarchy in which every ordinal codes one constructible set. There are a formula \(\varphi_0(x)\) and a relation \(E\) on the ordinals such that, with \(\mathcal L_y=(\{z:z<y\},<,E)\),
+\begin{equation}\label{eq:rule}
+   x\mathrel Ey\quad\Longleftrightarrow\quad x<y\ \text{ and }\ \mathcal L_y\models\varphi_0(x),
+\end{equation}
+and \((\Ord,E)\) is isomorphic to \((L,\in)\). For instance, let \(F_0,\dots,F_n\) be G\"odel's operations, including the unordered pair. Order the triples \((i,a,b)\) with \(i\le n\) and \(a,b<y\) first by \(\max(a,b)\) and then lexicographically. Let the set \(c_y\) coded by \(y\) be \(F_i(c_a,c_b)\) for the first triple such that
+\(F_i(c_a,c_b)\) is a subset of \(\{c_z:z<y\}\) and is not one of the sets \(c_z\), \(z<y\), and let \(c_y=\{c_z:z<y\}\) if there is no such triple. By induction the sets \(\{c_z:z<y\}\) are transitive. In the second case \(\{c_z:z<y\}\) is closed under pairs. Hence it is closed under all \(F_i\), since the elements of \(F_i(c_a,c_b)\) are obtained from elements of the transitive closure of \(\{c_a,c_b\}\) by finitely many pairings. This case occurs for unboundedly many
+\(y\): if it did not occur for \(y\ge y_0\), then all sets \(c_z\) would belong to the closure of the set \(\{c_z:z<y_0\}\) under the operations \(F_i\), which is a set, while the \(c_z\) are pairwise distinct. So \(\{c_z:z\in\Ord\}\) is a transitive and almost universal class that is closed under G\"odel's operations, and therefore it contains \(L\).
+Since the recursion can be carried out in \(L\), it is equal to \(L\). Let \(x\mathrel Ey\) mean that \(c_x\in c_y\). This implies \(x<y\), since \(c_y\subseteq\{c_z:z<y\}\) and the sets \(c_z\) are pairwise distinct. As \(\{c_z:z<y\}\) is transitive, the following statements about \(i\le n\) and \(a,b,x<y\) can be expressed by first-order formulas in \(\mathcal L_y\):
+\(c_x\) is an element of \(F_i(c_a,c_b)\), every element of \(F_i(c_a,c_b)\) is one of the sets \(c_z\) with \(z<y\), and \(F_i(c_a,c_b)\) is none of these sets. The order of the triples is definable from \(<\). This gives the formula \(\varphi_0\), and \eqref{eq:rule} holds.
+
+The condition \eqref{eq:rule} determines \(E\) by recursion. It is absolute for \(L\) and for transitive models of \(\ZFC\) without the power set axiom, in particular for \(H_\rho\) and for the
+transitive collapses of its elementary submodels. We say that \(\mathcal L_y\) is the level \(y\).
+
+Formulas are built from atomic formulas in the language \(\{<,E\}\) with \(\neg\), \(\wedge\) and \(\exists\), and \(\forall x\) abbreviates \(\neg\exists x\neg\). Fix a finite set \(\Phi\) of formulas which is closed under subformulas and contains \(\varphi_0\) and the formulas listed at the end of this section. They do not depend on
+the cardinals and embeddings considered below. Let \(m\) be a bound for the quantifier depth of the elements of \(\Phi\), and for \(k<\omega\) let \(\Phi_k\) be the set of all \(\varphi\in\Phi\) of quantifier depth at most \(k\). So \(\Phi_k=\Phi\) for \(k\ge m\). The least witness for \(\exists x\,\psi(v,x)\) at level \(y\) is the least \(x<y\) with \(\mathcal L_y\models\psi(v,x)\), if there is one.
+
+Let \(H\subseteq\xi\) and \(k\le m\). We call \(H\) \emph{\(k\)-closed} at \(\xi\) if it contains
+\begin{enumerate}[label=(C\arabic*)]
+\item\label{C1} the least witnesses at level \(y\) for all \(\exists x\,\psi\in\Phi\) and all parameters in \(H\cap y\), for every \(y\in H\),
+\item\label{C2} the least witnesses at level \(\xi\) for all \(\exists x\,\psi\in\Phi_k\) and all parameters in \(H\).
+\end{enumerate}
+For \(X\subseteq\xi\) let \(h^\xi_k(X)\) be the least \(k\)-closed set at \(\xi\) that contains \(X\). It is the union of the sets \(X_n\), \(n<\omega\), where \(X_0=X\), and \(X_{n+1}\) is obtained from \(X_n\) by adding the least witnesses in \ref{C1} and \ref{C2} for parameters and levels in \(X_n\). So its size is at most
+\(\max(|X|,\aleph_0)\), and it is absolute for the models mentioned above if they contain \(\xi\) and \(X\). Let \(H\) be \(k\)-closed at \(\xi\), and let \(\pi:H\to r\) be the order isomorphism onto its order type.
+
+\begin{enumerate}[label=(H\arabic*)]
+\item\label{H1} \(\pi\) is an isomorphism of \((H,<,E)\) onto \(\mathcal L_r\). For \(\varphi\in\Phi\), \(y\in H\) and \(v\) in \(H\cap y\), \(\mathcal L_y\models\varphi(v)\) if and only if \(\mathcal L_{\pi(y)}\models\varphi(\pi(v))\). For \(\varphi\in\Phi_k\) and \(v\) in \(H\),
+\(\mathcal L_\xi\models\varphi(v)\) if and only if \(\mathcal L_r\models\varphi(\pi(v))\).
+\item\label{H2} If \(X\subseteq H\), then \(\pi[h^\xi_k(X)]=h^r_k(\pi[X])\).
+\end{enumerate}
+By Tarski's criterion, \ref{C1} implies that \((H\cap y,<,E)\) and \(\mathcal L_y\) satisfy the same formulas of \(\Phi\) for parameters in \(H\cap y\), if \(y\in H\), and \ref{C2} gives the same for \(\xi\) and \(\Phi_k\). So it suffices to show for \ref{H1} that \(\pi\) preserves \(E\). Assume this for the elements of \(H\)
+below \(y\in H\). For \(x\in H\cap y\) we have \(x\mathrel Ey\) if and only if \((H\cap y,<,E)\models\varphi_0(x)\), if and only if \(\mathcal L_{\pi(y)}\models\varphi_0(\pi(x))\), if and only if \(\pi(x)\mathrel E\pi(y)\).
+For \ref{H2} it suffices to show that \(A\subseteq H\) is \(k\)-closed at \(\xi\) if and only if \(\pi[A]\) is \(k\)-closed at \(r\). Since \(H\) is \(k\)-closed, the least witnesses for parameters in \(H\) which are considered in \ref{C1} and \ref{C2} belong to \(H\), and by \ref{H1} \(\pi\) maps them to the least witnesses for the images of
+the parameters.
+
+Let \(\tau\) be a limit ordinal. A pair \((\xi,k)\) with \(\xi\ge\tau\) and \(k\le m\) is \emph{large} if there are \(\delta<\tau\) and a finite \(a\subseteq\xi\) with \(\tau\subseteq h^\xi_k(\delta\cup a)\).
+
+\begin{lem}\label{lem:least}\leavevmode
+\begin{enumerate}[label=(\alph*)]
+\item If there is no large pair, then \(\otp h^\xi_k(\delta\cup a)<\tau\) for all \(\xi\ge\tau\), \(k\le m\), \(\delta<\tau\) and finite \(a\subseteq\xi\).
+\item Let \((\xi,k)\) be the lexicographically least large pair. Then \(k\ge1\), and \(\otp h^\xi_{k-1}(\delta\cup a)<\tau\) for all \(\delta<\tau\) and finite \(a\subseteq\xi\).
+\end{enumerate}
+\end{lem}
+\begin{proof}
+Let \(H=h^\xi_j(\delta\cup a)\) have order type \(r\ge\tau\), and let \(\pi:H\to r\) be the isomorphism. Then \(r\le\xi\), \(\pi\) is the identity on \(\delta\), and \(r=\pi[H]=h^r_j(\delta\cup\pi[a])\) by \ref{H2}. So \((r,j)\) is large. This proves (a), and also (b) for \(j=k-1\) if \(k\ge1\). Now suppose that \((\xi,0)\) is the least large pair and
+\(\tau\subseteq h^\xi_0(\delta\cup a)\). The set \(\Phi_0\) contains no formula \(\exists x\,\psi\), and \ref{C1} for \(y\) only requires elements less than \(y\). So if \(a\subseteq\tau\), then \(h^\xi_0(\delta\cup a)\) is contained in an ordinal less than \(\tau\), which is impossible. Hence \(a\) has a largest element \(\zeta\ge\tau\). The set
+\(\{\zeta\}\cup h^\zeta_m(\delta\cup(a\setminus\{\zeta\}))\) is \(0\)-closed at \(\xi\) and contains \(\delta\cup a\). So \(\tau\subseteq h^\zeta_m(\delta\cup(a\setminus\{\zeta\}))\), and \((\zeta,m)\) is large. As \(\zeta<\xi\), this is a contradiction.
+\end{proof}
+
+\subsection{Lifting an embedding}
+
+Let \(\theta\) be an uncountable strong limit cardinal and \(X_0\subseteq\theta\) countable. Choose a sufficiently large regular cardinal \(\rho\) and an elementary submodel \(X\prec H_\rho\) with \(X_0\cup\{\theta\}\subseteq X\), \(|X|=2^{\aleph_0}\) and \({}^\omega X\subseteq X\). Let \(\sigma:M\to X\) be the inverse of the transitive collapse of \(X\), let
+\(\sigma(\tau)=\theta\) and \(j=\sigma\res\tau\). Then \({}^\omega M\subseteq M\), \(j:\tau\to\theta\) is strictly increasing, and \(X_0\subseteq X\cap\theta=j[\tau]\). Moreover \(\tau\) is a limit ordinal, \(\tau<\theta\) since \(|\tau|\le2^{\aleph_0}\), and \(j(n)=n\) for \(n\le\omega\). For \(y<\tau\) the
+structure \(\mathcal L_y\) belongs to \(M\) and \(\sigma(\mathcal L_y)=\mathcal L_{j(y)}\).
+
+\begin{lem}\label{lem:lift}
+Let \(\xi\ge\tau\) and \(k\le m\) be such that \(\otp h^\xi_k(\delta\cup a)<\tau\) for all \(\delta<\tau\) and finite \(a\subseteq\xi\). There are \(\xi'\) and a strictly increasing map \(J:\xi\to\xi'\) with \(J\res\tau=j\) such that
+\begin{enumerate}[label=(J\arabic*)]
+\item\label{J1} for \(\varphi\in\Phi\), \(y<\xi\) and \(v\) in \(y\), \(\mathcal L_y\models\varphi(v)\) if and only if \(\mathcal L_{J(y)}\models\varphi(J(v))\). If \(\exists x\,\psi\in\Phi\) and \(x\) is the least witness for \(\psi(v,\cdot)\) at level \(y\), then \(J(x)\) is the least witness for \(\psi(J(v),\cdot)\) at level \(J(y)\),
+\item\label{J2} if \(\exists x\,\psi\in\Phi_{k+1}\) and \(x\) is the least witness for \(\psi(v,\cdot)\) at level \(\xi\), then \(J(x)\) is the least witness for \(\psi(J(v),\cdot)\) at level \(\xi'\).
+\end{enumerate}
+\end{lem}
+\begin{proof}
+Let \(I\) be the set of all \(i=(\delta,a)\) with \(\delta<\tau\) and \(a\subseteq\xi\) finite, ordered by inclusion in both coordinates. For \(i=(\delta,a)\in I\) let \(H_i=h^\xi_k(\delta\cup a)\), \(r_i=\otp H_i<\tau\), and let \(\pi_i:H_i\to r_i\) be the isomorphism. If \(i\le i'\), then \(H_i\subseteq H_{i'}\), and we put
+\(s_{ii'}=\pi_{i'}\circ\pi_i^{-1}:r_i\to r_{i'}\). By \ref{H2} the range of \(s_{ii'}\) is \(h^{r_{i'}}_k(\delta\cup\pi_{i'}[a])\), and \(s_{ii'}\) is its increasing enumeration. Since \(r_{i'}<\tau\) and \(\delta\cup\pi_{i'}[a]\in M\), this set and \(s_{ii'}\) belong to \(M\), and \(s_{ii'}^{-1}\) has the properties in \ref{H1} for \(\xi=r_{i'}\). By elementarity the maps
+\(\sigma(s_{ii'}):j(r_i)\to j(r_{i'})\) commute, and they have the same properties. In particular they preserve \(<\) and \(E\). Let \((D,<_D,E_D)\) be the direct limit of the structures \(\mathcal L_{j(r_i)}\) with respect to these maps, and let \(u_i:j(r_i)\to D\) be the limit maps.
+
+\emph{\(D\) is well-ordered.} Suppose that \(w_0>_Dw_1>_D\cdots\). Since \(I\) is directed there are \(i_0\le i_1\le\cdots\) in \(I\) and \(t_n<j(r_{i_n})\) with \(u_{i_n}(t_n)=w_n\). Hence \(t_{n+1}<\sigma(s_n)(t_n)\), where \(s_n=s_{i_ni_{n+1}}\). The sequence \((s_n)\) belongs to \(M\), and \(\sigma\) maps it to
+\((\sigma(s_n))\). By elementarity there is a sequence \((t'_n)\) with \(t'_n<r_{i_n}\) and \(t'_{n+1}<s_n(t'_n)\) for all \(n\). Then the ordinals \(\pi_{i_n}^{-1}(t'_n)\) decrease, a contradiction. So we may assume that \(D\) is an ordinal \(\xi'\) and \(<_D\) is its usual order.
+
+\emph{Truth in \(D\).} For \(w<\xi'\) let \(\mathcal D_w=(w,<,E_D)\). By induction on \(\varphi\in\Phi\) we show for all \(i\), \(y<j(r_i)\) and \(v\) in \(y\) that \(\mathcal L_y\models\varphi(v)\) if and only if \(\mathcal D_{u_i(y)}\models\varphi(u_i(v))\). Let \(\varphi=\exists x\,\psi\) and let \(w<u_i(y)\) be a witness on the right side. There is
+\(i'\ge i\) with \(w=u_{i'}(x)\) for some \(x\). With \(s=\sigma(s_{ii'})\) the induction hypothesis gives \(\mathcal L_{s(y)}\models\psi(s(v),x)\), hence \(\mathcal L_{s(y)}\models\varphi(s(v))\) and \(\mathcal L_y\models\varphi(v)\). The other steps are clear. In the same way \(\mathcal L_{j(r_i)}\models\varphi(v)\) if and only if
+\((\xi',<,E_D)\models\varphi(u_i(v))\), for \(\varphi\in\Phi_k\). The first statement for \(\varphi_0\) shows that \(E_D\) satisfies \eqref{eq:rule}. Hence \(E_D\) is the restriction of \(E\) to \(\xi'\), and \(\mathcal D_w=\mathcal L_w\).
+
+\emph{The map \(J\).} For \(x<\xi\) let \(J(x)=u_i(j(\pi_i(x)))\) for any \(i\) with \(x\in H_i\). This does not depend on \(i\), since for \(i\le i'\) we have \(\sigma(s_{ii'})(j(\pi_i(x)))=j(s_{ii'}(\pi_i(x)))=j(\pi_{i'}(x))\). Clearly \(J\) is strictly increasing. Let \(i=(\delta,a)\). The maps \(s_{ii'}\) are the identity on \(\delta\), so the maps
+\(\sigma(s_{ii'})\) are the identity on \(j(\delta)\). If \(w<u_i(t)\) and \(t<j(\delta)\), then \(w=u_{i'}(t')\) for some \(i'\ge i\) and \(t'<\sigma(s_{ii'})(t)=t\), so \(w=u_{i'}(\sigma(s_{ii'})(t'))=u_i(t')\). Hence \(u_i\) maps \(j(\delta)\) increasingly onto an initial segment of \(\xi'\), and it is the identity there. For \(x<\tau\) and \(i=(x+1,\varnothing)\) this gives \(J(x)=u_i(j(x))=j(x)\).
+
+Put \(\pi_i(\xi)=r_i\), \(u_i(j(r_i))=\xi'\) and \(J(\xi)=\xi'\). Let \(y\le\xi\) and \(\varphi\in\Phi\), where \(\varphi\in\Phi_k\) if \(y=\xi\). By \ref{H1} for \(\pi_i\), the elementarity of \(\sigma\), and the truth lemma for \(u_i\), where \(i\) is chosen such that \(H_i\) contains \(v\) and \(y\) (if \(y<\xi\)), we have
+\(\mathcal L_y\models\varphi(v)\) if and only if \(\mathcal L_{J(y)}\models\varphi(J(v))\). This is the first part of \ref{J1}. Now let \(x\) be the least witness for \(\psi(v,\cdot)\) at level \(y\), where \(\exists x\,\psi\in\Phi\), and \(\exists x\,\psi\in\Phi_{k+1}\) if \(y=\xi\). In the second case \(\psi\in\Phi_k\). So \(J(x)\) is a witness for
+\(\psi(J(v),\cdot)\) at level \(J(y)\). Suppose that there is a smaller witness \(w\). Choose \(i\) such that \(v\), \(x\) and \(y\) (if \(y<\xi\)) are in \(H_i\) and \(w=u_i(t)\) for some \(t\). Then \(t<j(\pi_i(x))\) is a witness for \(\psi(j(\pi_i(v)),\cdot)\) at level \(j(\pi_i(y))\). By elementarity there is a witness \(t'<\pi_i(x)\) for \(\psi(\pi_i(v),\cdot)\) at level
+\(\pi_i(y)\), and by \ref{H1} \(\pi_i^{-1}(t')<x\) is a witness for \(\psi(v,\cdot)\) at level \(y\). This is a contradiction.
+\end{proof}
+
+\begin{lem}\label{lem:largecase}
+If there is a large pair for \(\tau\), then \(X_0\) is contained in a constructible set of size less than \(\theta\).
+\end{lem}
+\begin{proof}
+Let \((\xi,k+1)\) be the least large pair, and let \(\tau\subseteq h^\xi_{k+1}(\delta\cup a)\) with \(\delta<\tau\) and \(a\subseteq\xi\) finite. By Lemma~\ref{lem:least}\,(b) we can apply Lemma~\ref{lem:lift} to \(\xi\) and \(k\). Let \(Y=h^{\xi'}_{k+1}(j(\delta)\cup J[a])\). As \(J[a]\) is finite, \(j(\delta)\cup J[a]\) is constructible, and so is \(Y\) by absoluteness. Moreover
+\(|Y|\le\max(|j(\delta)|,\aleph_0)<\theta\). By \ref{J1} and \ref{J2} the set \(\{x<\xi:J(x)\in Y\}\) is \((k+1)\)-closed at \(\xi\), and it contains \(\delta\cup a\). So it contains \(\tau\), and \(X_0\subseteq j[\tau]=J[\tau]\subseteq Y\).
+\end{proof}
+
+\subsection{No large pair}
+
+From now on suppose that there is no large pair for \(\tau\). By Lemma~\ref{lem:least}\,(a) we can apply Lemma~\ref{lem:lift} for \(k=m\) and any \(\xi\ge\tau\). If \(j\) is the identity, then \(X_0\subseteq\tau<\theta\), and \(\tau\) is a constructible set as required. So suppose that \(j\) is not the identity. We derive a
+contradiction from the hypothesis of Theorem~\ref{thm:cover}.
+
+\begin{lem}\label{lem:fix}
+Let \(\zeta=(2^\theta)^+\), let \(\xi>\zeta\) and \(k\) be as in Lemma~\ref{lem:lift}, and let \(J\) be the map constructed in its proof. Then \(J(\zeta)=\zeta\).
+\end{lem}
+\begin{proof}
+We use the notation of the proof of Lemma~\ref{lem:lift}. Let \(z<\zeta\). We claim that \(J(z)<\zeta\). Every \(w<J(z)\) is of the form \(u_i(t)\) with \(z\in H_i\) and \(t<j(\pi_i(z))\). We show that \(w\) is determined by \(t\) and \(H_i\cap z\). Let \(z\in H_i\cap H_{i_1}\), \(H_i\cap z=H_{i_1}\cap z\) and \(i,i_1\le i'\). Then
+\(\pi_i(z)=\pi_{i_1}(z)=\bar z\), and \(s_{ii'}\) and \(s_{i_1i'}\) agree on \(\bar z\). By elementarity \(\sigma(s_{ii'})\) and \(\sigma(s_{i_1i'})\) agree on \(j(\bar z)\), and so do \(u_i\) and \(u_{i_1}\). Since \(|H_i|<\theta\) and \(|z|\le2^\theta\), there are at most \((2^\theta)^\theta=2^\theta\) (cardinal powers) possibilities for \(H_i\cap z\), and
+\(t<\theta\). So \(|J(z)|\le2^\theta\).
+
+Now let \(w<J(\zeta)\), \(w=u_i(t)\) with \(i=(\delta,a)\), \(\zeta\in H_i\) and \(t<j(\pi_i(\zeta))\). As \(|H_i|<\theta<\zeta\) and \(\zeta\) is regular, there is \(z<\zeta\) with \(H_i\cap\zeta\subseteq z\). Let \(i'=(\delta,a\cup\{z\})\). Then \(s_{ii'}(t')<\pi_{i'}(z)\) for all \(t'<\pi_i(\zeta)\). By elementarity \(\sigma(s_{ii'})(t)<j(\pi_{i'}(z))\), and hence
+\(w<J(z)<\zeta\). So \(J(\zeta)\le\zeta\). The other inequality holds because \(J\) is strictly increasing.
+\end{proof}
+
+The next lemma encodes the failure of \(\Free(\zeta)\) in a form that can be read off from a single level of the hierarchy. In the proof \(\eta\) is a set of finite sequences, \(C(x,c)=\langle x\rangle\cat c\), and \(Q(d,c)\) says that \(d\) is an admissible extension of \(c\) by one element at the end.
+
+\begin{lem}\label{lem:tree}
+Suppose that \(\Free(\zeta)\) fails. There are an ordinal \(\eta\), an element \(e<\eta\), functions \(C:\zeta\times\eta\to\eta\) and \(R:\omega\times\eta\to\zeta\), and a relation \(Q\subseteq\eta\times\eta\) such that for all \(x<\zeta\) and \(c,d<\eta\), with \(R[c]=\{R(n,c):n<\omega\}\),
+\begin{enumerate}[label=(T\arabic*)]
+\item\label{T1} if \(x\notin R[e]\), then \(Q(C(x,e),e)\),
+\item\label{T2} if \(Q(d,c)\) and \(x\notin R[c]\cup R[d]\), then \(Q(C(x,d),C(x,c))\),
+\item\label{T3} if \(Q(d,c)\), then \(d<c\).
+\end{enumerate}
+\end{lem}
+\begin{proof}
+Let \(T\) witness the failure of \(\Free(\zeta)\). For \(c\in\seq\zeta\) let \(R(\cdot,c)\) enumerate the countable set \(\{0\}\cup\ran c\cup\bigcup\{T(s):s\in\seq{(\ran c)}\}\). Let \(e=\varnothing\) and \(C(x,c)=\langle x\rangle\cat c\). Call \(\langle x_0,\dots,x_{n-1}\rangle\) admissible if \(x_i\notin R[\langle x_{i+1},\dots,x_{n-1}\rangle]\) for all \(i<n\), and let \(Q(d,c)\) mean that \(d\) is
+admissible and \(d=c\cat y\) for some \(y<\zeta\). Then \ref{T1} and \ref{T2} hold. If there were a sequence \((c_n)\) with \(Q(c_{n+1},c_n)\) for all \(n\), its union would give an infinite sequence \((x_l)\) all of whose finite initial segments from some point on are admissible, and hence \(x_i\notin R[\langle x_{i+1},\dots,x_{n-1}\rangle]\) for all \(i<n\).
+The \(x_i\) are distinct. A strictly increasing subsequence would be free for \(T\), which is impossible. So \(Q\) is well founded. List \(\seq\zeta\) as an ordinal \(\eta\) in such a way that sequences of smaller rank with respect to \(Q\) come first. This gives \ref{T3}.
+\end{proof}
+
+We finish the proof of Theorem~\ref{thm:cover}. Let \(\zeta=(2^\theta)^+\). This is an uncountable cardinal of \(L\), so by hypothesis Lemma~\ref{lem:tree} can be applied in \(L\). For ordinals \(a,b\) let \((a,b)^E\) be the ordinal that codes the ordered pair of the sets coded by \(a\) and \(b\). If \(A\in L\) is a set of pairs of ordinals, then some ordinal codes the set whose
+elements are coded by the ordinals \((a,b)^E\) with \((a,b)\in A\). Using these codes we obtain a formula \(\chi(\omega,\zeta,\eta,e,C,R,Q)\) in the language \(\{<,E\}\) which says that \(C,R,Q\) are codes for objects as in Lemma~\ref{lem:tree}. It is satisfied at level \(y\) for some \(\eta,e,C,R,Q<y\) if \(y\) is sufficiently large, and if it is satisfied at some level \(y\) then
+\(C,R,Q\) really have the properties in the lemma, since \(x\mathrel Ey\) implies \(x<y\). Let \(y_0>\zeta\) be least such that
+\[
+   \mathcal L_{y_0}\models\exists\eta\,\exists e\,\exists C\,\exists R\,\exists Q\;\chi(\omega,\zeta,\eta,e,C,R,Q).
+\]
+The set \(\Phi\) contains the displayed formula, the formula \(\chi'\) below, and the formulas \(\exists p\,(p=((x,c)^E,d)^E\wedge p\mathrel EC)\), \(\exists p\,(p=((n,c)^E,x)^E\wedge p\mathrel ER)\) and \(\exists p\,(p=(d,c)^E\wedge p\mathrel EQ)\), where the pairs are written out by means of \(E\).
+
+Let \(\xi>y_0\) and let \(J\) be the map constructed in the proof of Lemma~\ref{lem:lift} for \(\xi\) and \(k=m\). By Lemma~\ref{lem:fix} \(J(\zeta)=\zeta\), and \(J(n)=n\) for \(n\le\omega\).
+
+We have \(J(y_0)=y_0\). Otherwise \(y_0<J(y_0)\). Let \(\chi'(\omega,\zeta)\) say that there is \(y>\zeta\) such that the displayed formula holds at level \(y\). This is again a formula in the language \(\{<,E\}\), in which some quantifiers are bounded by \(y\). It fails at level \(y_0\) by the choice of \(y_0\), and it holds at level \(J(y_0)\) with the witness
+\(y_0\). This contradicts \ref{J1}. Now let \(\eta\) be the least witness for the first quantifier in the displayed formula at level \(y_0\). By \ref{J1} \(J(\eta)\) is the least witness at level \(J(y_0)=y_0\), so \(J(\eta)=\eta\). In the same way we choose \(e,C,R,Q\) one after the other, and they are all fixed by \(J\). For the
+functions and the relation coded by them \ref{J1} gives
+\[
+   J(C(x,c))=C(J(x),J(c)),\qquad J(R(n,c))=R(n,J(c)),\qquad Q(d,c)\Leftrightarrow Q(J(d),J(c))
+\]
+for \(x<\zeta\), \(n<\omega\) and \(c,d<\eta\).
+
+Let \(\kappa\) be the least ordinal moved by \(J\). It exists since \(J\res\tau=j\) is not the identity, and \(\omega<\kappa<\tau<\zeta\). Then \(\kappa<J(\kappa)\), and \(\kappa\) does not belong to the range of \(J\). Hence \(\kappa\notin R[J(c)]\) for all \(c\), because \(R(n,J(c))=J(R(n,c))\). Let
+\[
+   G=\{c<\eta:Q(C(\kappa,J(c)),c)\}.
+\]
+Since \(J(e)=e\), \ref{T1} for \(x=\kappa\) gives \(e\in G\). Let \(c\in G\) and \(d=C(\kappa,J(c))\). Then \(Q(d,c)\), hence \(Q(J(d),J(c))\), and \ref{T2} for \(x=\kappa\) gives
+\[
+   Q\bigl(C(\kappa,J(d)),\,C(\kappa,J(c))\bigr),\qquad\text{that is,}\qquad Q\bigl(C(\kappa,J(d)),\,d\bigr).
+\]
+So \(d\in G\), and \(d<c\) by \ref{T3}. Thus \(G\) is a nonempty set of ordinals without a least
+element. This contradiction completes the proof of Theorem~\ref{thm:cover}.\qed
+
+\begin{remark}\label{rem:critical}
+Put \(c_0=e\) and \(c_{n+1}=C(\kappa,J(c_n))\). By the proof \(c_n\in G\) for all \(n\), and \(c_n=C(\kappa,C(J(\kappa),\dots,C(J^{n-1}(\kappa),e)\dots))\). If \(e\) and \(C\) are the objects constructed in the proof of Lemma~\ref{lem:tree}, then \(c_n\) is the finite sequence
+\(\langle\kappa,J(\kappa),\dots,J^{n-1}(\kappa)\rangle\). In this case the last step says that the critical sequence of \(J\) would be a free sequence.
+\end{remark}

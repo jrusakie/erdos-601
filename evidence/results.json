@@ -1,0 +1,301 @@
+{
+ "status": "PASS",
+ "phases": 2,
+ "one_uninterrupted_clean_run": false,
+ "inventory_sha256": "c43a9b8d276037de2686b0714fe414568fa3ed0d2718da8c9443b05938844de1",
+ "table_sha256": "2bd17f7620981081aa4432deecb2c93d7333649e6654c84711600fe48386264a",
+ "build": {
+  "command": "lake build --no-ansi RaylessOrdinals OAI Puente Positiva Erdos1176 Interna Erdos601",
+  "cpu_seconds": 2583.91,
+  "exit": 0,
+  "jobs": 6,
+  "largest_process_rss_bytes": 5938315264,
+  "log": "build.log",
+  "log_sha256": "eb0b68871fc80d922fe4c6043b3886535bb92cc5be6c1b59fb63fbbe33430861",
+  "modules_built": 166,
+  "modules_replayed": 0,
+  "seconds": 2114.32,
+  "total_lake_jobs": 18588,
+  "warnings": {
+   "module-system": 14,
+   "unused-section-variable": 52,
+   "unused-simp-argument": 7,
+   "unused-variable": 30
+  },
+  "started_local": "2026-12-26 23:23:42 CET",
+  "finished_local": "2026-12-26 23:58:58 CET"
+ },
+ "whole_runs": [
+  {
+   "command": "verify.sh --quick --jobs 6",
+   "exit": 0,
+   "seconds": 2126.63,
+   "peak_rss_bytes": 6100271104
+  },
+  {
+   "command": "verify.sh --full --reuse-build --build-log LOG --jobs 3",
+   "exit": 0,
+   "seconds": 1847.34,
+   "peak_rss_bytes": 6098059264
+  }
+ ],
+ "counts": {
+  "modules": 166,
+  "lines": 33534,
+  "declarations": 5010,
+  "distinct_names": 5007,
+  "theorems": 3376,
+  "distinct_theorems": 3373,
+  "compiler": 36,
+  "con_ron": 15160,
+  "headline_theorems": 270,
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "axiom_sets": {
+   "Classical.choice": 6,
+   "Classical.choice, Quot.sound, propext": 3311,
+   "Quot.sound": 12,
+   "Quot.sound, propext": 539,
+   "none": 885,
+   "propext": 257
+  }
+ },
+ "headline_export": {
+  "sha256": "dd8e81fb51393fa528cc50064ed78f3274449ae9735496a27eac3fd61fefb155",
+  "bytes": 132501417,
+  "declarations": 16245
+ },
+ "complete_export": {
+  "sha256": "4997968c9937bf2e031f2114cc4925abb5798b56322d310544fba5e80241cefc",
+  "bytes": 154180187,
+  "declarations": 17935,
+  "project_declarations": 4971
+ },
+ "negative_controls": {
+  "statements_proofs_axioms_pins_exports": 31,
+  "altered_logs_and_files": 16,
+  "validator_tests": 33,
+  "altered_exports_refused_by_the_kernels": 3,
+  "not_rejected": 0
+ },
+ "report_sha256": "62188e9a6c381e23e884cb7a8f0f2cebe03b7977d85215d31619100cd4029b4e",
+ "steps": [
+  {
+   "step": "clean build (lake build, 6 jobs)",
+   "exit": 0,
+   "seconds": 2114.32,
+   "peak_rss_bytes": 5938315264
+  },
+  {
+   "step": "axioms of every declaration",
+   "exit": 0,
+   "seconds": 57.21,
+   "peak_rss_bytes": 4776296448,
+   "started": "2026-12-26T23:03:03.418608+00:00",
+   "finished": "2026-12-26T23:04:00.631738+00:00"
+  },
+  {
+   "step": "statement bridge",
+   "exit": 0,
+   "seconds": 19.64,
+   "peak_rss_bytes": 5742166016,
+   "started": "2026-12-26T23:04:00.642804+00:00",
+   "finished": "2026-12-26T23:04:20.283773+00:00"
+  },
+  {
+   "step": "headline export (leanexport)",
+   "exit": 0,
+   "seconds": 20.175627,
+   "peak_rss_bytes": 5470945280,
+   "started": "2026-12-26T23:04:22.405823+00:00",
+   "finished": "2026-12-26T23:04:42.581285+00:00"
+  },
+  {
+   "step": "inventory of the compiled environment",
+   "exit": 0,
+   "seconds": 21.810321,
+   "peak_rss_bytes": 6094307328,
+   "started": "2026-12-26T23:04:46.035781+00:00",
+   "finished": "2026-12-26T23:05:07.845922+00:00"
+  },
+  {
+   "step": "headline export, leanchecker",
+   "exit": 0,
+   "seconds": 22.549093,
+   "peak_rss_bytes": 1104822272,
+   "started": "2026-12-26T23:05:07.952307+00:00",
+   "finished": "2026-12-26T23:05:30.501224+00:00"
+  },
+  {
+   "step": "headline export, Nanoda",
+   "exit": 0,
+   "seconds": 9.151483,
+   "peak_rss_bytes": 1343062016,
+   "started": "2026-12-26T23:05:30.502521+00:00",
+   "finished": "2026-12-26T23:05:39.653862+00:00"
+  },
+  {
+   "step": "propext not permitted, Nanoda (must fail)",
+   "exit": 1,
+   "seconds": 0.007506,
+   "peak_rss_bytes": 4079616,
+   "started": "2026-12-26T23:05:39.707900+00:00",
+   "finished": "2026-12-26T23:05:39.715387+00:00"
+  },
+  {
+   "step": "altered conclusion, leanchecker (must fail)",
+   "exit": 1,
+   "seconds": 20.830106,
+   "peak_rss_bytes": 1121222656,
+   "started": "2026-12-26T23:05:39.890116+00:00",
+   "finished": "2026-12-26T23:06:00.720089+00:00"
+  },
+  {
+   "step": "altered conclusion, Nanoda (must fail)",
+   "exit": 101,
+   "seconds": 5.430382,
+   "peak_rss_bytes": 1382154240,
+   "started": "2026-12-26T23:06:00.720809+00:00",
+   "finished": "2026-12-26T23:06:06.151134+00:00"
+  },
+  {
+   "step": "complete export (leanexport)",
+   "exit": 0,
+   "seconds": 7.956546,
+   "peak_rss_bytes": 5949587456,
+   "started": "2026-12-26T23:07:47.984088+00:00",
+   "finished": "2026-12-26T23:07:55.940818+00:00"
+  },
+  {
+   "step": "complete export, leanchecker",
+   "exit": 0,
+   "seconds": 22.247317,
+   "peak_rss_bytes": 1122926592,
+   "started": "2026-12-26T23:07:59.368783+00:00",
+   "finished": "2026-12-26T23:08:21.615911+00:00"
+  },
+  {
+   "step": "complete export, Nanoda",
+   "exit": 0,
+   "seconds": 9.924777,
+   "peak_rss_bytes": 1342750720,
+   "started": "2026-12-26T23:08:21.617072+00:00",
+   "finished": "2026-12-26T23:08:31.541741+00:00"
+  },
+  {
+   "step": "leanchecker --fresh Erdos601",
+   "exit": 0,
+   "seconds": 1337.869366,
+   "peak_rss_bytes": 4607229952,
+   "started": "2026-12-26T23:08:31.605400+00:00",
+   "finished": "2026-12-26T23:30:49.467854+00:00"
+  },
+  {
+   "step": "leanchecker RaylessOrdinals.Main",
+   "exit": 0,
+   "seconds": 42.780432,
+   "peak_rss_bytes": 4048830464,
+   "started": "2026-12-26T23:30:49.469947+00:00",
+   "finished": "2026-12-26T23:31:32.250141+00:00"
+  },
+  {
+   "step": "leanchecker RaylessOrdinals.Successor",
+   "exit": 0,
+   "seconds": 42.779797,
+   "peak_rss_bytes": 4048502784,
+   "started": "2026-12-26T23:30:49.470061+00:00",
+   "finished": "2026-12-26T23:31:32.249552+00:00"
+  },
+  {
+   "step": "leanchecker RaylessOrdinals.Threshold",
+   "exit": 0,
+   "seconds": 42.791572,
+   "peak_rss_bytes": 4048797696,
+   "started": "2026-12-26T23:30:49.470142+00:00",
+   "finished": "2026-12-26T23:31:32.261466+00:00"
+  },
+  {
+   "step": "leanchecker RaylessOrdinals.Singular",
+   "exit": 0,
+   "seconds": 42.763075,
+   "peak_rss_bytes": 4140843008,
+   "started": "2026-12-26T23:31:32.250895+00:00",
+   "finished": "2026-12-26T23:32:15.013709+00:00"
+  },
+  {
+   "step": "leanchecker RaylessOrdinals.Complete",
+   "exit": 0,
+   "seconds": 42.74427,
+   "peak_rss_bytes": 4140957696,
+   "started": "2026-12-26T23:31:32.251095+00:00",
+   "finished": "2026-12-26T23:32:14.995040+00:00"
+  },
+  {
+   "step": "leanchecker RaylessOrdinals.OfficialStatement",
+   "exit": 0,
+   "seconds": 42.734751,
+   "peak_rss_bytes": 4140679168,
+   "started": "2026-12-26T23:31:32.261935+00:00",
+   "finished": "2026-12-26T23:32:14.996445+00:00"
+  },
+  {
+   "step": "leanchecker Interna.Sentencias",
+   "exit": 0,
+   "seconds": 56.022035,
+   "peak_rss_bytes": 3204530176,
+   "started": "2026-12-26T23:32:14.996409+00:00",
+   "finished": "2026-12-26T23:33:11.018139+00:00"
+  },
+  {
+   "step": "leanchecker Interna.Fuerza",
+   "exit": 0,
+   "seconds": 56.031366,
+   "peak_rss_bytes": 3215982592,
+   "started": "2026-12-26T23:32:14.998638+00:00",
+   "finished": "2026-12-26T23:33:11.029686+00:00"
+  },
+  {
+   "step": "leanchecker Interna.Fidelidad",
+   "exit": 0,
+   "seconds": 56.003653,
+   "peak_rss_bytes": 3204775936,
+   "started": "2026-12-26T23:32:15.014257+00:00",
+   "finished": "2026-12-26T23:33:11.017542+00:00"
+  },
+  {
+   "step": "leanchecker Interna.Final",
+   "exit": 0,
+   "seconds": 21.196826,
+   "peak_rss_bytes": 5157568512,
+   "started": "2026-12-26T23:33:11.018751+00:00",
+   "finished": "2026-12-26T23:33:32.215461+00:00"
+  },
+  {
+   "step": "leanchecker Interna.Equiconsistencia",
+   "exit": 0,
+   "seconds": 21.196524,
+   "peak_rss_bytes": 5163794432,
+   "started": "2026-12-26T23:33:11.018921+00:00",
+   "finished": "2026-12-26T23:33:32.215241+00:00"
+  },
+  {
+   "step": "leanchecker Interna.Independencia",
+   "exit": 0,
+   "seconds": 21.189605,
+   "peak_rss_bytes": 5168939008,
+   "started": "2026-12-26T23:33:11.030204+00:00",
+   "finished": "2026-12-26T23:33:32.219690+00:00"
+  },
+  {
+   "step": "headline export, con-ron",
+   "exit": 0,
+   "seconds": 17.13,
+   "peak_rss_bytes": 2272985088,
+   "started": "2026-12-26T23:33:32.920403+00:00",
+   "finished": "2026-12-26T23:33:50.054475+00:00"
+  }
+ ]
+}

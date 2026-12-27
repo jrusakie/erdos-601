@@ -1,0 +1,56 @@
+import @ROOT@
+import Lean
+
+/- Lists every declaration of the project modules with its kind and all axioms
+   it depends on. Fails on an axiom declared in the project, on a dependency
+   outside the three standard axioms, and on unsafe or partial declarations
+   other than the compiler's own companions `_unsafe_rec` and `ctorIdx._impl`.
+   The last line gives the number of rows, so that a truncated table is noticed.
+   Generated from checks/Declarations.lean.in. Never imported by a proof. -/
+open Lean
+
+namespace DeclarationAudit
+
+def permitted : List Name := [``propext, ``Classical.choice, ``Quot.sound]
+
+def kind : ConstantInfo → String
+  | .thmInfo _ => "theorem"
+  | .defnInfo _ => "def"
+  | .opaqueInfo _ => "opaque"
+  | .axiomInfo _ => "axiom"
+  | .inductInfo _ => "inductive"
+  | .ctorInfo _ => "constructor"
+  | .recInfo _ => "recursor"
+  | .quotInfo _ => "quot"
+
+run_cmd Elab.Command.liftCoreM do
+  let some file ← IO.getEnv "AUDIT601_MODULES" | throwError "missing module list"
+  let some out ← IO.getEnv "AUDIT601_DECLARATIONS" | throwError "missing output path"
+  let wanted := ((← IO.FS.readFile file).splitOn "\n").filter (!·.isEmpty)
+  let env ← getEnv
+  let handle ← IO.FS.Handle.mk out .write
+  let mut seen := 0
+  let mut count := 0
+  for mod in env.header.moduleNames, data in env.header.moduleData do
+    let m := mod.toString false
+    unless wanted.contains m do continue
+    seen := seen + 1
+    for c in data.constants do
+      let n := c.name
+      if c.isAxiom then throwError "axiom declared in the project: {n} in {m}"
+      let compiler := c.isUnsafe || c.isPartial
+      if compiler && !(n.toString.endsWith "._unsafe_rec" || n.toString.endsWith ".ctorIdx._impl") then
+        throwError "unsafe or partial declaration: {n} in {m}"
+      let axs ← collectAxioms n
+      for ax in axs do
+        unless permitted.contains ax do throwError "axiom {ax} is not permitted, used by {n} in {m}"
+      let used := (axs.map (·.toString false)).qsort (· < ·)
+      let what := if compiler then "compiler" else kind c
+      handle.putStrLn s!"{m}\t{n.toString false}\t{what}\t{", ".intercalate used.toList}"
+      count := count + 1
+  handle.putStrLn s!"END\t{count}"
+  handle.flush
+  unless seen == wanted.length do
+    throwError "only {seen} of {wanted.length} project modules are imported by the root"
+
+end DeclarationAudit

@@ -1,0 +1,168 @@
+import @ROOT@
+import Lean
+import LeanExport.Parse
+
+/- Auxiliary audit compiled after the project. Nothing here is imported by a
+   proof. Compare selected declarations against the original kernel and walk
+   the logical closure independently of the exporter. -/
+open Lean
+
+namespace Audit601
+
+def kind : ConstantInfo → String
+  | .thmInfo _ => "thm"
+  | .defnInfo _ => "def"
+  | .opaqueInfo _ => "opaque"
+  | .axiomInfo _ => "axiom"
+  | .inductInfo _ => "ind"
+  | .ctorInfo _ => "ctor"
+  | .recInfo _ => "rec"
+  | .quotInfo _ => "quot"
+
+-- Keep numeric components distinct from string components, even if a
+-- display name would make them look identical.
+def fragments : Name → List Json
+  | .anonymous => []
+  | .str p s => fragments p ++ [toJson s]
+  | .num p i => fragments p ++ [toJson i]
+
+def key (n : Name) : String := (Json.arr (fragments n).toArray).compress
+
+def permitted : List Name := [``propext, ``Classical.choice, ``Quot.sound]
+
+-- Lean 4.36 leanexport erases metadata and the optimization hint nonDep
+-- on let expressions. Its expression table uses Expr.eqv, so bound names
+-- and implicitness may already be shared with another alpha-equivalent node.
+partial def normalize (e : Expr) : StateM (Std.HashMap Expr Expr) Expr := do
+  if let some v := (← get)[e]? then return v
+  let v ← match e with
+    | .mdata _ b => normalize b
+    | .letE n a v b _ => pure (.letE n (← normalize a) (← normalize v) (← normalize b) false)
+    | .lam n a b k => pure (.lam n (← normalize a) (← normalize b) k)
+    | .forallE n a b k => pure (.forallE n (← normalize a) (← normalize b) k)
+    | .app f a => pure (.app (← normalize f) (← normalize a))
+    | .proj n i a => pure (.proj n i (← normalize a))
+    | _ => pure e
+  modify (·.insert e v)
+  return v
+
+def matchesExport (a b : Expr) : Bool :=
+  Expr.eqv ((normalize a).run' {}) b
+
+def sameTheorem (a b : ConstantInfo) : Bool :=
+  match a, b with
+  | .thmInfo x, .thmInfo y =>
+    x.name == y.name && x.levelParams == y.levelParams && x.all == y.all &&
+    Expr.equal x.type y.type && Expr.equal x.value y.value
+  | _, _ => false
+
+def exprDeps (e : Expr) : Array Name := Id.run do
+  let mut out := e.getUsedConstants
+  if (e.find? fun | .lit (.natVal _) => true | _ => false).isSome then
+    out := out.push ``Nat
+  if (e.find? fun | .lit (.strVal _) => true | _ => false).isSome then
+    out := (out.push ``Char.ofNat).push ``String.ofList
+  return out
+
+abbrev Recs := Std.HashMap Name (Array Name)
+
+def deps (c : ConstantInfo) (recs : Recs) : Array Name := Id.run do
+  let mut out := exprDeps c.type
+  if let some v := c.value? (allowOpaque := true) then out := out ++ exprDeps v
+  match c with
+  | .inductInfo v =>
+    out := out ++ v.all.toArray ++ v.ctors.toArray ++ recs.getD c.name #[]
+  | .ctorInfo v => out := out.push v.induct
+  | .recInfo v =>
+    out := out ++ v.all.toArray
+    for r in v.rules do out := (out.push r.ctor) ++ exprDeps r.rhs
+  | .quotInfo _ => out := out ++ #[``Eq, `Quot, ``Quot.mk, ``Quot.lift, ``Quot.ind]
+  | _ => pure ()
+  return out
+
+def readList (path : System.FilePath) : IO (List String) := do
+  return ((← IO.FS.readFile path).splitOn "\n").filter (!·.isEmpty)
+
+def verify (dir : System.FilePath) : CoreM Unit := do
+  let env ← getEnv
+  let envK := env.toKernelEnv
+  let modules ← readList (dir / "modules.txt")
+  let targets ← readList (dir / "targets.txt")
+  let mut seenMods := 0
+  let mut occurrences := 0
+  let mut seenLocal : Std.HashMap Name (Name × ConstantInfo) := {}
+  let mut recs : Recs := {}
+  let localFile ← IO.FS.Handle.mk (dir / "local.tsv") .write
+  let closureFile ← IO.FS.Handle.mk (dir / "closure.tsv") .write
+  for mod in env.header.moduleNames, md in env.header.moduleData do
+    let m := mod.toString false
+    let isLocal := modules.contains m
+    if isLocal then seenMods := seenMods + 1
+    for c in md.constants do
+      if let .recInfo v := c then
+        for n in v.all do recs := recs.insert n ((recs.getD n #[]).push c.name)
+      unless isLocal do continue
+      let n := c.name
+      if c.isAxiom then throwError "unexpected local axiom {n}"
+      let aux := c.isUnsafe || c.isPartial
+      if aux && !(n.toString.endsWith "._unsafe_rec" || n.toString.endsWith ".ctorIdx._impl") then
+        throwError "unexpected untrusted local constant {n}"
+      if let some (owner, prior) := seenLocal[n]? then
+        unless owner != mod && sameTheorem prior c do
+          throwError "nonidentical local copies of {n} in {owner} and {mod}"
+      else
+        seenLocal := seenLocal.insert n (mod,c)
+      let axs ← collectAxioms n
+      for ax in axs do
+        unless permitted.contains ax do throwError "unexpected axiom {ax} in {n}"
+      let encoded := (Json.arr (axs.map fun v => Json.str (v.toString false))).compress
+      let safety := if aux then "compiler" else "checked"
+      localFile.putStrLn s!"{key n}\t{m}\t{kind c}\t{safety}\t{encoded}"
+      occurrences := occurrences + 1
+  localFile.flush
+  unless seenMods == modules.length && occurrences > 0 do
+    throwError "incomplete local module inventory, saw {seenMods} out of {modules.length}"
+  let selected ← IO.FS.withFile (dir / "selected.ndjson") .read fun handle =>
+    LeanExport.parseStream (.ofHandle handle)
+  unless selected.constMap.size == targets.length && !targets.isEmpty do
+    throwError "incomplete target view"
+  let mut todo : List Name := []
+  for text in targets do
+    let n := text.toName
+    let some (.thmInfo a) := envK.find? n | throwError "unknown target theorem {n}"
+    let some (.thmInfo b) := selected.constMap[n]? | throwError "missing selected theorem {n}"
+    let some idx := env.getModuleIdxFor? n | throwError "target has no origin {n}"
+    let origin := env.header.moduleNames[idx]!.toString false
+    unless modules.contains origin && seenLocal.contains n do
+      throwError "target is not a local declaration {n}"
+    unless a.name == b.name && a.all == b.all && a.levelParams == b.levelParams do
+      throwError "target header differs for {n}"
+    unless matchesExport a.type b.type do throwError "target type differs for {n}"
+    unless matchesExport a.value b.value do throwError "target proof differs for {n}"
+    IO.println s!"TARGET\t{text}\t{origin}\ttype+proof"
+    todo := n :: todo
+  let mut seen : NameHashSet := {}
+  while !todo.isEmpty do
+    let n := todo.head!
+    todo := todo.tail!
+    if seen.contains n then continue
+    let some c := envK.find? n | throwError "unknown dependency {n}"
+    if c.isUnsafe || c.isPartial then throwError "untrusted dependency {n}"
+    if c.isAxiom && !permitted.contains n then throwError "unexpected axiom {n}"
+    let some idx := env.getModuleIdxFor? n | throwError "missing module for {n}"
+    let mod := env.header.moduleNames[idx]!.toString false
+    closureFile.putStrLn s!"{key n}\t{mod}\t{kind c}\t{c.levelParams.length}"
+    seen := seen.insert n
+    for d in deps c recs do
+      if !seen.contains d then todo := d :: todo
+  closureFile.flush
+  IO.println s!"INVENTORY modules={seenMods} local={seenLocal.size} occurrences={occurrences} closure={seen.size} targets={targets.length}"
+
+run_cmd Elab.Command.liftCoreM do
+  let some dir ← IO.getEnv "AUDIT601_OUTPUT" | throwError "missing audit output directory"
+  verify dir
+
+end Audit601
+
+@AXIOMS@
+

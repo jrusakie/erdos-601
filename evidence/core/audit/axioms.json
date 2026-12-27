@@ -1,0 +1,1284 @@
+{
+  "Interna.Equiconsistencia.consistent_of_L": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Equiconsistencia.derives_itp_over": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Equiconsistencia.erd_L": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Equiconsistencia.erd_derives_forceable_both": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Equiconsistencia.erd_of": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Equiconsistencia.exists_free": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Equiconsistencia.exists_free_reg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Equiconsistencia.exists_succ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Equiconsistencia.ext_models": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Equiconsistencia.gch_L'": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Equiconsistencia.pc_of": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.coe_mem_fs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.erdosOn_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.erdosOn_of_equiv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.exists_fs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.exists_isomorphism": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.exists_path": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.exists_same_graph": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.exists_same_set": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.finite_fs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.fs_equiv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.fs_equiv_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.fs_injective": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.ix_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.mem_fs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.nu_succ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.read_ERD": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.read_UNI": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.realize_ERD_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.realize_UNI_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.same_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.type_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.zpair_cases": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Fidelidad.zpair_comm": [
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Final.coh_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Final.exists_reg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Final.forced_uni": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Final.uni_ext": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.Proves.realize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.consistent_ERD": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.consistent_ERD_of_UNI": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.consistent_UNI_PC": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.consistent_UNI_of_erdosRelation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.consistent_not_UNI": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.equiconsistency": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.equiconsistency_UNI_ERD": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.erd_L_of_uni": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.erd_derives_forceable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.free_L_of_uni": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.not_proves_UNI": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.not_proves_of_consistent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.not_refutes_UNI": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.not_refutes_UNI_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.not_refutes_of_consistent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.realize_ERD": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.realize_PC": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.realize_UNI": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Interna.relative_consistency": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Ascent.exists_large_bounded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Ascent.exists_map_of_const": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Ascent.rank_const_of_large_bounded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Ascent.setMapping_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Ascent.setMapping_smallCof": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Ascent.setMapping_succ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Cohen.Agrees.compatible": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Cohen.Agrees.weaken": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Cohen.child_exists": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Cohen.chosen_antichain": [],
+  "RaylessOrdinals.Cohen.exists_antichain_power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Cohen.exists_meeting": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Cohen.exists_meeting_sequence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Cohen.extends_refl": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Cohen.extends_trans": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Cohen.mk_part_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Cohen.positive_power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Descent.lexp_le_of_lt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Descent.lexp_lt_of_lt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Descent.one_lt_ord": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Descent.rankGE_lexp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Descent.rank_of_setMapping_regular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Descent.rank_of_setMapping_succ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Descent.typeLT_lt_lexp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Descent.typeLT_univ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Erdos.codeColouring_toFinset": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Erdos.countable_lists": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Erdos.exists_strictMono_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Forest.NormalOn.iUnion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Forest.NormalOn.insert": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Forest.comp_eq": [
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Forest.comp_eq_insert": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Forest.comp_mem": [],
+  "RaylessOrdinals.Forest.comp_mono": [],
+  "RaylessOrdinals.Forest.comp_symm": [],
+  "RaylessOrdinals.Forest.exists_normalOn_biUnion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Forest.exists_normalOn_comp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Forest.mem_comp_self": [],
+  "RaylessOrdinals.Forest.wellFounded_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Free.aleph0_lt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.GoodList.of_append": [],
+  "RaylessOrdinals.GoodList.of_append_right": [],
+  "RaylessOrdinals.NoRank.Reach.exists_stage": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.NoRank.Reach.finitary": [
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.NoRank.Reach.mono": [],
+  "RaylessOrdinals.NoRank.countable_reach": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.NoRank.descend_lt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.NoRank.exists_bounded_below": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.NoRank.exists_list_reach": [
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.NoRank.finite_descend": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.NoRank.monotone_reachStage": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.NoRank.rankGE_descend": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.NoRank.reachStage_subset_succ": [],
+  "RaylessOrdinals.NoRank.stepBelow_lt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.NormalOrder.comp": [],
+  "RaylessOrdinals.NormalOrder.exists_antichain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.NormalOrder.exists_antichain_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.NormalOrder.exists_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.NormalOrder.exists_pair_of_below": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.NormalOrder.exists_pair_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.NormalOrder.exists_tame": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.NormalOrder.isIndepSet": [],
+  "RaylessOrdinals.NormalOrder.ncard_lt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.NormalOrder.rayless": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.NormalOrder.thin_family": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Official.at_omega": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Official.erdos_hajnal_milner_1970": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Official.hasPathOrIndepSetOfType_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Official.not_omega_1_omega_plus_2_of_ch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Official.not_universal_of_ch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Official.omega_1_omega_plus_2_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Official.universal_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.RankGE.absorb": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.RankGE.comp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.RankGE.const_of_card_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.RankGE.const_of_countable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.RankGE.const_self": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.RankGE.const_succ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.RankGE.exists_comp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.RankGE.finite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.RankGE.mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.RankGE.of_finite_fibers": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Rayless.comap": [
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Rayless.map": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.SetMapping.mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.SetMapping.negative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.SetMapping.of_type": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.Apart.symm": [],
+  "RaylessOrdinals.Singular.Good.congr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.apart_of_early": [
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.chosen_congr": [
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.early_congr": [
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.exists_answer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.exists_antichain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.exists_batch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.exists_children": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.exists_cofinal_cardinals": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.exists_recursion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.exists_stage": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.exists_subset_type_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.le_mk_of_opow_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.mem_chosen_of_early": [
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.mem_rest_or": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.mk_iUnion_le_of_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.mk_iUnion_lt_of_lt_cof": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.mk_requests_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.mk_shadow_lt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.not_rel_of_early": [
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.opow_le_type_diff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.requests_congr": [
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.Singular.type_univ_set": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.WordCode.below.lastRank_lt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.WordCode.below.length_lt": [
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.WordCode.below.trichotomy": [
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.WordCode.normalOrder_below": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.WordCode.thin_image": [
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.add_opow_add_lt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.aleph_add_two_le_power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.aleph_one_power_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.card_ord_opow_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.card_rank_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.classification": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.closureSet_mono": [],
+  "RaylessOrdinals.cohenMA_aleph0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.countable_closureSet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.exists_absorb": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.exists_bounded_on_large": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.exists_eq_add_of_mem_CNF": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.exists_expansion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.exists_graph": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.exists_injective_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.exists_labels": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.exists_labels_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.exists_normalOrder": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.exists_not_rankGE": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.exists_sum_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.exists_unbounded_below": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.expansionCost_lt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.finite_labels_of_bounded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.free_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.free_iff_rankOf": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.free_of_erdos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.free_of_free_succ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.free_of_universal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.isSuccLimit_ord_opow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.jump_of_not_free": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.labelByHeight_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.le_rankOf_const": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.mk_Iio_ix_lt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.mk_le_mk_ix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.mul_lt_opow_ord": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.negative_of_ch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.negative_of_not_free": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.no_descending_seq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.no_rank_of_free": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.notMem_closureSet_of_good": [
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.not_ch_of_universal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.not_free_aleph": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.not_obstruction_aleph_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.not_rankGE_nat": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.not_setMapping_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.obstruction_aleph_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.obstruction_of_setMapping": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.obstruction_succ_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.obstruction_succ_limit_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.omega0_opow_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.omega0_opow_lt_ord": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.omega0_opow_ord": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.one_lt_ord_aleph_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.ord_aleph_one_ne_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.ord_opow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.parallel_antichains": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.pos_of_mem_CNF": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_below": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_below_of_ch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_iff_lt_threshold": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_iff_of_ch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_iff_of_gch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_iff_of_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_iff_of_succ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_iff_of_type": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_iff_rankOf_of_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_iff_rankOf_of_succ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_iff_terms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_of_cohenMA": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_of_cohenMA_aleph_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_of_countable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_of_finite_exponent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_of_free": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_of_lt_threshold": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_of_no_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_of_not_obstruction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_of_powers": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_of_singular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_opow_iff_of_gch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.positive_term": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.power_le_succ_of_gch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.power_ne_of_universal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.rankGE_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.rankGE_iff_le_rankOf": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.rankGE_treeValue": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.rank_of_setMapping": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.regular_power_le_of_gch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.setMapping_of_negative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.setMapping_of_obstruction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.singular_power_lt_of_gch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.succ_power_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.uncountable_ix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.universal_iff_of_free": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.universal_of_free_of_cohenMA": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RaylessOrdinals.wellFounded_goodExt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

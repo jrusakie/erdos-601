@@ -1,0 +1,161 @@
+{
+  "controls": [
+    {
+      "control": "altered conclusion",
+      "detail": "Type mismatch negative_of_ch has type 2 ^ ℵ₀ = ℵ_ 1 → ¬HasPathOrIndepSetOfType ((ℵ_ 1).ord ^ (ω + 2)) but is expected to have type 2 ^ ℵ₀ = ℵ_ 1 → ¬HasPathOrIndepSetOfType ((ℵ_ 1).ord ^ (ω + 1))",
+      "rejected_because": "(?i)type mismatch"
+    },
+    {
+      "control": "dropped hypothesis",
+      "detail": "Type mismatch negative_of_ch has type 2 ^ ℵ₀ = ℵ_ 1 → ¬HasPathOrIndepSetOfType ((ℵ_ 1).ord ^ (ω + 2)) but is expected to have type ¬HasPathOrIndepSetOfType ((ℵ_ 1).ord ^ (ω + 2))",
+      "rejected_because": "(?i)type mismatch"
+    },
+    {
+      "control": "swapped quantifier",
+      "detail": "Type mismatch h has type Free x✝ but is expected to have type ∃ z, ∀ (T : List (Ix x✝) → Set (Ix x✝)), (∀ (s : List (Ix x✝)), (T s).Countable) → StrictMono z ∧ ∀ (n : ℕ) (s : List (Ix x✝)), (∀ x ∈ s, ∃ m, n < m ∧ x = z m) → z n ∉ T s",
+      "rejected_because": "(?i)type mismatch"
+    },
+    {
+      "control": "uncountable hypothesis removed",
+      "detail": "Application type mismatch: The argument k has type ¬Free θ✝ but is expected to have type 2 ^ ?m.15 = Order.succ ?m.15 in the application free_of_universal all ?m.16 k",
+      "rejected_because": "(?i)mismatch|function expected"
+    },
+    {
+      "control": "negation removed",
+      "detail": "Type mismatch classification a b c d e f g has type ¬HasPathOrIndepSetOfType (κ✝.ord ^ x✝¹ * x✝) ↔ Obstruction κ✝ x✝¹ but is expected to have type HasPathOrIndepSetOfType (κ✝.ord ^ x✝¹ * x✝) ↔ Obstruction κ✝ x✝¹",
+      "rejected_because": "(?i)type mismatch"
+    },
+    {
+      "control": "wrong argument",
+      "detail": "Application type mismatch: The last h argument has type ℵ₀ < θ✝ but is expected to have type 2 ^ θ✝ = Order.succ θ✝ in the application free_of_universal all h h",
+      "rejected_because": "Application type mismatch: The (last|argument)"
+    },
+    {
+      "control": "internal track: sentence negated",
+      "detail": "Type mismatch equiconsistency_UNI_ERD has type Consistent (ZFC ∪ {ERD}) ↔ Consistent (ZFC ∪ {UNI}) but is expected to have type Consistent (ZFC ∪ {ERD}) ↔ Consistent (ZFC ∪ {neg UNI})",
+      "rejected_because": "(?i)type mismatch"
+    },
+    {
+      "control": "internal track: hypothesis removed",
+      "detail": "Type mismatch Interna.relative_consistency has type Consistent (ZFC ∪ {ERD}) → Consistent (ZFC ∪ {UNI}) but is expected to have type Consistent (ZFC ∪ {UNI})",
+      "rejected_because": "(?i)type mismatch"
+    },
+    {
+      "control": "internal track: consistency of ZFC removed",
+      "detail": "Type mismatch consistent_not_UNI has type Consistent ZFC → Consistent (ZFC ∪ {neg UNI}) but is expected to have type Consistent (ZFC ∪ {neg UNI})",
+      "rejected_because": "(?i)type mismatch"
+    },
+    {
+      "control": "internal track: sentences exchanged",
+      "detail": "Type mismatch Fidelidad.realize_UNI_iff has type Realize (fun x y => x ∈ y) Fin.elim0 UNI ↔ RaylessOrdinals.Universal but is expected to have type Realize (fun x y => x ∈ y) Fin.elim0 ERD ↔ RaylessOrdinals.Universal",
+      "rejected_because": "(?i)type mismatch"
+    },
+    {
+      "control": "internal track: wrong argument",
+      "detail": "Application type mismatch: The argument k has type Consistent ZFC but is expected to have type Consistent (ZFC ∪ {ERD}) in the application Interna.relative_consistency k",
+      "rejected_because": "Application type mismatch: The (last|argument)"
+    },
+    {
+      "control": "independence: sentence negated",
+      "detail": "Type mismatch not_proves_UNI has type ¬Proves ZFC UNI but is expected to have type ¬Proves ZFC (neg UNI)",
+      "rejected_because": "(?i)type mismatch"
+    },
+    {
+      "control": "independence: hypothesis removed",
+      "detail": "Type mismatch not_refutes_UNI has type Consistent (ZFC ∪ {ERD}) → ¬Proves ZFC (neg UNI) but is expected to have type ¬Proves ZFC (neg UNI)",
+      "rejected_because": "(?i)type mismatch"
+    },
+    {
+      "control": "independence: negation removed",
+      "detail": "Type mismatch not_refutes_UNI_iff has type ¬Proves ZFC (neg UNI) ↔ Consistent (ZFC ∪ {ERD}) but is expected to have type Proves ZFC (neg UNI) ↔ Consistent (ZFC ∪ {ERD})",
+      "rejected_because": "(?i)type mismatch"
+    },
+    {
+      "control": "independence: hypothesis weakened",
+      "detail": "Type mismatch consistent_UNI_of_erdosRelation has type RaylessOrdinals.ErdosRelation ?m.6 → Consistent (ZFC ∪ {UNI}) but is expected to have type RaylessOrdinals.Free θ✝ → Consistent (ZFC ∪ {UNI}) the following variables have been introduced by the implicit lambda feature θ✝ : Cardinal.{u} you can d",
+      "rejected_because": "(?i)type mismatch"
+    },
+    {
+      "control": "altered bound in the source",
+      "detail": "RaylessOrdinals/Main.lean:292:2: error: Type mismatch: The rewritten hypothesis h has type ¬HasPathOrIndepSetOfType ((ℵ_ 1).ord ^ (ω + 2)) but is expected to have type ¬HasPathOrIndepSetOfType ((ℵ_ 1).ord ^ (ω + 1))",
+      "rejected_because": "(?i)type mismatch"
+    },
+    {
+      "control": "hypothesis dropped in the source",
+      "detail": "RaylessOrdinals/Main.lean:307:22: error(lean.unknownIdentifier): Unknown identifier `hU`",
+      "rejected_because": "Unknown identifier `hU`"
+    },
+    {
+      "control": "exchanged quantifiers in a definition",
+      "detail": "RaylessOrdinals/NoRank.lean:234:27: error: Function expected at h but this term has type Free θ Note: Expected a function because this term is being applied to the argument T RaylessOrdinals/NoRank.lean:234:9: error: Tactic `rcases` failed: `x✝ : ?m.304` is not an inductive datatype",
+      "rejected_because": "(?i)mismatch|function expected"
+    },
+    {
+      "control": "sentence altered",
+      "detail": "Interna/Sentencias.lean:203:13: error: Type mismatch h (↑(Classical.indefiniteDescription (fun w => ∀ (x : N), x ε w ↔ ∀ (w' : N), IsInd w' → x ε w') omega_ex)) rfl has type ∀ (x : N), Realize SetModel.E (Fin.snoc (Fin.snoc Fin.elim0 ↑(Classical.indefiniteDescription (fun w => ∀ (x : N), x ε w ↔ ∀ (",
+      "rejected_because": "error"
+    },
+    {
+      "control": "sorry, source screen",
+      "detail": "forbidden source token Erdos601:14 sorry",
+      "rejected_because": "forbidden source token .* sorry"
+    },
+    {
+      "control": "sorry, axiom audit",
+      "detail": "<COPY>/Audited.lean:26:0: error: axiom sorryAx is not permitted, used by auditControl in Erdos601",
+      "rejected_because": "axiom sorryAx is not permitted, used by auditControl"
+    },
+    {
+      "control": "extra axiom, source screen",
+      "detail": "forbidden source token Erdos601:14 axiom",
+      "rejected_because": "forbidden source token .* axiom"
+    },
+    {
+      "control": "extra axiom, axiom audit",
+      "detail": "<COPY>/Audited.lean:26:0: error: axiom declared in the project: auditControl in Erdos601",
+      "rejected_because": "axiom declared in the project: auditControl"
+    },
+    {
+      "control": "native_decide, source screen",
+      "detail": "forbidden source token Erdos601:14 native_decide",
+      "rejected_because": "forbidden source token .* native_decide"
+    },
+    {
+      "control": "native_decide, axiom audit",
+      "detail": "<COPY>/Audited.lean:26:0: error: axiom auditControl._native.native_decide.ax_1_1 is not permitted, used by auditControl in Erdos601",
+      "rejected_because": "(axiom .* is not permitted, used by|axiom declared in the project).*auditControl"
+    },
+    {
+      "control": "missing declaration not_universal_of_ch",
+      "detail": "missing headline theorem ['RaylessOrdinals.Official.not_universal_of_ch']",
+      "rejected_because": "missing headline theorem"
+    },
+    {
+      "control": "missing declaration equiconsistency_UNI_ERD",
+      "detail": "missing headline theorem ['Interna.equiconsistency_UNI_ERD']",
+      "rejected_because": "missing headline theorem"
+    },
+    {
+      "control": "altered dependency hash",
+      "detail": "dependency revision differs from the pin: batteries",
+      "rejected_because": "dependency revision differs from the pin: batteries"
+    },
+    {
+      "control": "truncated export",
+      "detail": "truncated export line",
+      "rejected_because": "truncated export line"
+    },
+    {
+      "control": "truncated export, leanchecker",
+      "detail": "uncaught exception: Invalid JSON: offset 81: unexpected end of input",
+      "rejected_because": "exit 1"
+    },
+    {
+      "control": "export without its last declaration",
+      "detail": "missing theorem RaylessOrdinals.universal_of_free_of_cohenMA",
+      "rejected_because": "missing theorem"
+    }
+  ],
+  "export_tested": true,
+  "rejections": 31
+}

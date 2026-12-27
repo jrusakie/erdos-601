@@ -1,0 +1,80 @@
+\subsection{Exponents of singular cardinality}
+
+Theorem~\ref{thm:classification} does not concern the principal ordinals \(\omega^\delta\) for which \(|\delta|\) is singular, and Theorem~\ref{thm:small} covers them only under additional hypotheses, which fail under \(\GCH\). Atharva \cite{AtharvaOrdinal2026}, \cite[subsection ``All principal terms of singular size'']{AtharvaRayless2026} proves in \(\ZFC\)
+that \(P(\omega^\delta)\) holds for all of them. We give a simplified version of the argument under a cardinal arithmetic assumption, which is satisfied by all singular cardinals under \(\GCH\). Lemmas~\ref{lem:thin} and \ref{lem:expand} and the plan of the recursion are also taken from \cite{AtharvaRayless2026}. The assumption allows us to let \(S_j\) be the set of
+all functions in the proof below. Without it one needs small families of functions that are fixed in advance, and an additional lemma which shows that they suffice.
+
+\begin{thm}[Atharva]\label{thm:singular}
+Let \(\kappa\) be a singular cardinal such that \(\mu^{\cf\kappa}<\kappa\) (cardinal power) for all cardinals \(\mu<\kappa\), and let \(|\delta|=\kappa\). Then \(P(\omega^\delta)\) holds.
+\end{thm}
+
+\begin{lem}\label{lem:thin}
+Let \(\prec\) be a normal order on \(V\), let \(\lambda\) be regular uncountable, and let \(X_t\), \(t\in T\), be fewer than \(\lambda\) subsets of \(V\) of size at least \(\lambda\). There are pairwise disjoint sets \(Z_t\subseteq X_t\) of size \(\lambda\) such that
+\(\bigcup_tZ_t\) is an antichain.
+\end{lem}
+\begin{proof}
+Let \(D(x)=\{y:x\prec y\}\). For each \(t\) there are \(X'_t\subseteq X_t\) of size \(\lambda\) and a finite set \(C_t\) such that \(|D(x)\cap X'_t|<\lambda\) for all \(x\notin C_t\). If \(|D(x)\cap X_t|\ge\lambda\) for no \(x\), this is clear.
+Otherwise choose \(x_0\prec x_1\prec\cdots\) with \(|D(x_n)\cap X_t|\ge\lambda\) as long as possible. This stops with some \(x_n\). Let \(X'_t\subseteq D(x_n)\cap X_t\) have size \(\lambda\) and let \(C_t\) consist of \(x_n\) and all points below it. If
+\(|D(x)\cap X'_t|=\lambda\), then \(x\) and \(x_n\) are both below some \(y\in X_t'\), so they are comparable, and \(x_n\prec x\) is excluded by the choice of \(x_n\). So \(x\in C_t\).
+
+The set \(C=\bigcup_tC_t\) has size less than \(\lambda\). By recursion of length \(\lambda\) we choose \(\lambda\) points from every \(X'_t\), all of them different, outside \(C\) and pairwise incomparable. This is possible: if \(Z\) is the set of the fewer than \(\lambda\) points chosen before,
+then the points of \(X'_t\) that belong to \(C\cup Z\), or are below a point of \(Z\), or are above a point of \(Z\), are fewer than \(\lambda\), since \(\lambda\) is regular and uncountable and \(Z\cap C=\varnothing\).
+\end{proof}
+
+In the rest of this subsection \(\kappa\), \(\delta\) are as in Theorem~\ref{thm:singular}, \(\tau=\cf\kappa\) and \(V=\omega^\delta\). A \emph{request} is a set \(R\subseteq V\) of type \(\omega^\eta\) with \(\eta\ge\kappa\). Then \(|R|=\kappa\), because
+\(\omega^\kappa=\kappa\) and \(|V|=\kappa\).
+
+\begin{lem}\label{lem:expand}
+Let \(R\) be a request of type \(\omega^\eta\) with \(\eta>\kappa\), and \(c(\eta)=\max(\aleph_0,\cf\eta)\). Then \(c(\eta)<\kappa\), and there is a set \(\mathcal C\) of at most \(c(\eta)\) requests \(C\subseteq R\) of types \(\omega^\xi\) with \(\xi<\eta\), such that every
+\(W\subseteq V\) for which \(W\cap C\) is full in \(C\) for all \(C\in\mathcal C\) is full in \(R\), that is, \(\otp(W\cap R)=\omega^\eta\).
+\end{lem}
+\begin{proof}
+As \(|\eta|\le\kappa\) and \(\cf\eta\) is \(1\) or a regular cardinal, \(\cf\eta<\kappa\). If \(\eta=\xi+1\), then \(\xi\ge\kappa\), and \(\mathcal C\) consists of the consecutive blocks of \(R\) of type \(\omega^\xi\). If \(\eta\) is a limit, \(\mathcal C\) consists of the initial segments of \(R\) of types
+\(\omega^\xi\), for \(\xi\) in a cofinal subset of \(\eta\setminus\kappa\) of size \(\cf\eta\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:singular}]
+Let \(\Gamma\) be a rayless graph on \(V\) with a normal order \(\prec\). Let \((m_j)_{j<\tau}\) be a nondecreasing cofinal sequence of cardinals in \(\kappa\) with \(m_0\ge\tau\). Put \(\lambda_j=m_j^+\), let \(S_j\) be the set of all functions from \(\tau\) to \(\lambda_j\), and let
+\(\chi_j=|S_j|^+\). Then \(\lambda_j\) and \(\chi_j\) are regular uncountable and less than \(\kappa\).
+
+By recursion on \(j<\tau\) we define ordinals \(q_i(j)<\lambda_i\) for \(i<j\), sets \(N_j\) of requests, and sets \(A_{j,s}\subseteq V\) for \(s\in S_j\). For \(i\le j\) let \(A_i^{\le j}\) be the union of all \(A_{i,s}\) such that \(s(k)=q_i(k)\) for all \(k\) with
+\(i<k\le j\). In particular \(A_j^{\le j}=\bigcup_sA_{j,s}\). Let \(Y_j=\{V\}\cup\bigcup_{i<j}N_i\) and \(U_j^+=\bigcup_{i<j}A_i^{\le j}\). We call two sets \emph{separated} if they are disjoint and no element of one is comparable with an element of the other. We require:
+\begin{enumerate}[label=(\alph*)]
+\item the sets \(A_{j,s}\), \(s\in S_j\), are pairwise disjoint, \(A_j^{\le j}\) is an antichain of size less than \(\kappa\), and it is separated from \(U_j^+\),
+\item \(|A_{j,s}\cap R|\ge\chi_j\) for all \(s\in S_j\) and \(R\in Y_j\),
+\item \(|N_j|\le m_j\), and every element of \(N_j\) is separated from \(U_j^+\),
+\item if \(R\in Y_j\) has type \(\omega^\eta\), \(\eta>\kappa\) and \(c(\eta)\le m_j\), then \(N_j\) contains a set \(\mathcal C\) as in Lemma~\ref{lem:expand} for some full subset of \(R\).
+\end{enumerate}
+By (c) and \(\tau\le m_0\) we have \(|Y_j|\le m_j\) and \(|Y_i\cup N_i|\le m_i\).
+
+\emph{Stage \(j\).} For \(i<j\) let \(A_i^{<j}\) be the union of all \(A_{i,s}\) such that \(s(k)=q_i(k)\) for all \(k\) with \(i<k<j\), and \(U_j=\bigcup_{i<j}A_i^{<j}\). By (a) for the earlier stages \(U_j\) is an antichain, and every element of \(U_j\) belongs to \(A_{i,s}\) for exactly one
+pair \((i,s)\) with \(A_{i,s}\subseteq A_i^{<j}\). As \(j<\cf\kappa\), \(|U_j|<\kappa\). For \(v\in\prod_{i<j}\lambda_i\) let \(U_j(v)\) be the union of those \(A_{i,s}\subseteq A_i^{<j}\) with \(i<j\) and \(s(j)=v_i\), and for \(R\in Y_j\) let \(R(v)\) be the set of all \(x\in R\) with
+\(x\notin U_j(v)\) that are comparable with no element of \(U_j(v)\).
+
+Let \(B\) be the set of all points that belong to \(U_j\) or are below an element of \(U_j\). Then \(|B|<\kappa\), so \(R\setminus B\) is full in \(R\) by \ref{F1}. Let \(x\in R\setminus B\) and \(x\notin R(v)\). There is \(u\in U_j(v)\) with \(u\prec x\), and \(u\) is the only element of \(U_j\) below \(x\).
+Let \(u\in A_{i,s}\subseteq A_i^{<j}\). If \(R\in N_h\) with \(h<j\), then \(i\ge h\), since otherwise \(u\in A_i^{<j}\subseteq A_i^{\le h}\subseteq U_h^+\), against (c). Put \(h=0\) if \(R=V\). So if \(v'_i\ne v_i\) for all \(i\) with \(h\le i<j\), then \(u\notin U_j(v')\) and \(x\in R(v')\). This shows
+\begin{equation}\label{eq:twovectors}
+   R\setminus B\subseteq R(v)\cup R(v')\qquad\text{whenever }v'_i\ne v_i\text{ for all }i\in[h,j).
+\end{equation}
+For every \(R\in Y_j\) such that \(R(v)\) is not full in \(R\) for some \(v\), choose such a vector \(v^R\). For \(i<j\) let \(q_i(j)<\lambda_i\) be larger than \(v^R_i\) for all these \(R\) in \(Y_i\cup N_i\). This is possible because \(|Y_i\cup N_i|\le m_i<\lambda_i\) and \(\lambda_i\) is regular.
+Let \(v=(q_i(j))_{i<j}\). By \eqref{eq:twovectors} and \ref{F1} the set \(R(v)\) is full in \(R\) for every \(R\in Y_j\). Note that \(U_j(v)=U_j^+\).
+
+For every \(R\in Y_j\) of type \(\omega^\eta\) with \(\eta>\kappa\) and \(c(\eta)\le m_j\) apply Lemma~\ref{lem:expand} to \(R(v)\), and let \(N_j\) be the union of the resulting sets \(\mathcal C\). Finally apply Lemma~\ref{lem:thin} with \(\lambda=\chi_j\), \(T=Y_j\times S_j\) and \(X_{(R,s)}=R(v)\), and let
+\(A_{j,s}=\bigcup_{R\in Y_j}Z_{(R,s)}\). All requirements are satisfied.
+
+\emph{Conclusion.} Put \(q_i(k)=0\) for \(k\le i\). Then \(q_i\in S_i\) and \(A_{i,q_i}\subseteq A_i^{\le j}\) for all \(j\ge i\). By (a) the set \(W=\bigcup_{i<\tau}A_{i,q_i}\) is an antichain. We show by induction on \(\eta\) that \(W\cap R\) is full in \(R\) for every \(R\in\bigcup_jY_j\) of type
+\(\omega^\eta\). If \(\eta=\kappa\), then \(R\) has type \(\kappa\), and (b) gives \(|W\cap R|\ge\chi_j\) for all sufficiently large \(j\), so \(|W\cap R|=\kappa\) and \(\otp(W\cap R)=\kappa\). If \(\eta>\kappa\), choose \(j\) with \(R\in Y_j\) and \(c(\eta)\le m_j\), and use (d) and the induction hypothesis.
+For \(R=V\) we obtain an independent set of type \(\omega^\delta\).
+\end{proof}
+
+\subsection{The classification under \texorpdfstring{\(\GCH\)}{GCH}}
+
+\begin{thm}\label{thm:gch}
+Assume \(\GCH\) and let \(\alpha\) be a nonzero limit ordinal. Then \(P(\alpha)\) holds if and only if for every exponent \(\delta\) in the Cantor normal form of \(\alpha\) such that \(\kappa=|\delta|\) is regular and uncountable, the ordinal \(e\) with \(\delta=\kappa e+r\), \(r<\kappa\), is finite or not obstructed at
+\(\kappa\).
+\end{thm}
+\begin{proof}
+By Lemma~\ref{lem:sums} it suffices to consider \(\alpha=\omega^\delta\) with \(\delta>0\). If \(\delta\) is countable, \(P(\omega^\delta)\) holds by Theorem~\ref{thm:small}\,(b). If \(|\delta|\) is singular, it holds by Theorem~\ref{thm:singular}. If \(\kappa=|\delta|\) is regular uncountable and \(\delta=\kappa e+r\), then
+\(0<|e|\le\kappa\) and \(\omega^\delta=\kappa^e\cdot\omega^r\) with \(\omega^r<\kappa\) by \ref{F2}. As \(\GCH\) gives \(\kappa^{<\kappa}=\kappa\), Theorem~\ref{thm:classification} applies.
+\end{proof}
+By Corollary~\ref{cor:successor} the condition can be stated in terms of the ranks \(F_\theta\) if \(\kappa=\theta^+\) with \(\theta\) uncountable and \(e\) is infinite. By Corollary~\ref{cor:ch} it says \(e\le\omega+1\) if \(\kappa=\omega_1\).

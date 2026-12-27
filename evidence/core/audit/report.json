@@ -1,0 +1,1794 @@
+{
+  "artifacts": {
+    "Inventory.lean": {
+      "bytes": 20760,
+      "sha256": "f207c5dcff3ce63a5d29657d8d0017f753ed366d45a926e93d704c75f261b8bb"
+    },
+    "REPORT.md": {
+      "bytes": 33355,
+      "sha256": "12e8ad9d4afc3aa1034a5ca2abeeec26cefc43b17bb40433d0a5013252f95782"
+    },
+    "axioms.json": {
+      "bytes": 26921,
+      "sha256": "f9335ceda7dea0cdaa68fae21c7f6273bbe050e9c414658dac482ecaa50feb95"
+    },
+    "changed-kernel.log": {
+      "bytes": 767,
+      "sha256": "929ecd4a0de6b873dcafcb30699fee141885a850fc82bc4043e43b747efe26ad"
+    },
+    "changed-nanoda.log": {
+      "bytes": 170,
+      "sha256": "f4aeec161882e77fc9541030e4d17fcc9a5b467ce8205cc77bf9ea1709a77dac"
+    },
+    "changed.json": {
+      "bytes": 561,
+      "sha256": "3297f11029ccd0a333db0c62b4b434b8bc43ebbe8304240a46de47225101dc71"
+    },
+    "closure.tsv": {
+      "bytes": 1081230,
+      "sha256": "96c41fe415b6dbbfcae94012e389480b91c110f4d1e1cf118165303e28dc1bce"
+    },
+    "complete-export.log": {
+      "bytes": 111,
+      "sha256": "1308ab57a66c90635cb9fbe4aa4657735e5a8b4e6430d563356fc85c3de67d8e"
+    },
+    "complete-kernel.log": {
+      "bytes": 41,
+      "sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    },
+    "complete-nanoda.log": {
+      "bytes": 42,
+      "sha256": "c30becfc10fb9f545d2cca54adcbe4fdef7f5e9fa7db44c2bb9707247d508740"
+    },
+    "complete.json": {
+      "bytes": 237,
+      "sha256": "7c26382337ccffd7f74fc1dd70a5ed79f9e3536f4c4a3beb7ec18f20f108943e"
+    },
+    "complete.ndjson": {
+      "bytes": 154180187,
+      "sha256": "4997968c9937bf2e031f2114cc4925abb5798b56322d310544fba5e80241cefc"
+    },
+    "controls.json": {
+      "bytes": 2104,
+      "sha256": "6d81363166a2b06b8d63ad28348a9994df21599c4277dbf85787cd5921974844"
+    },
+    "denied.json": {
+      "bytes": 546,
+      "sha256": "22578715d3ea553d2cd1a494e033fc469009b51c8d72e4b9028529b041a56788"
+    },
+    "deny-axiom.log": {
+      "bytes": 92,
+      "sha256": "8f25f6a232f565058a027aacf3498551b28694d4219364e3ed8529a4ac66af3e"
+    },
+    "environment.json": {
+      "bytes": 1342,
+      "sha256": "d40f9cdfad581e59bc81a0cf7266b73cb4f3e2ba93a673ef4d436293d7ced96b"
+    },
+    "export.json": {
+      "bytes": 27230,
+      "sha256": "3c259cdf25567839458b24e31d9b601558b91da49d95c10b79df751dd3f1e9c1"
+    },
+    "export.log": {
+      "bytes": 108,
+      "sha256": "8d5514392ebfd9bd320c41cd7943ece443a9a63b56469a939ea2af1308c72c0c"
+    },
+    "fresh.log": {
+      "bytes": 32,
+      "sha256": "86177cfcf3f282bd8b3348b4b8d0ba918b6b60320f55477233e88333e172328d"
+    },
+    "inputs.json": {
+      "bytes": 31696,
+      "sha256": "d787e3bbf927be60e0c16f543147908e12f242231a0a015633b0a7fe47f7c112"
+    },
+    "inventory.json": {
+      "bytes": 50374,
+      "sha256": "18ff4db8880335542628fd546ea04b34a0f6ea12301e9b1ea0554e11e17e1482"
+    },
+    "inventory.log": {
+      "bytes": 46353,
+      "sha256": "2c3ec081de76facae2686116a555f52c990235261ea3849876b0bb5e2dc44e80"
+    },
+    "kernel.log": {
+      "bytes": 41,
+      "sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    },
+    "local.tsv": {
+      "bytes": 520006,
+      "sha256": "f351f34d441b35e8c7bd11a20f95c50028e0e9928091c88cdafaf65b0e89b12f"
+    },
+    "modules.txt": {
+      "bytes": 3224,
+      "sha256": "c6935e7a7c2dcf8270bbc4624d25b76b4818c9adbe45e5ae04fc29d51efa4771"
+    },
+    "nanoda.json": {
+      "bytes": 12259,
+      "sha256": "3e883b91a9b882a6a95b8005e141e63a5f1d8db7a99ed47ce4cb11bf40a845f6"
+    },
+    "nanoda.log": {
+      "bytes": 42,
+      "sha256": "b67194ce3b0782ab22c1c9b6903495c14f811a8d5622e603acf66392e5e1f212"
+    },
+    "nanoda.pp": {
+      "bytes": 133985,
+      "sha256": "5e4f67e095124c4c26bcaf82b94c4b56e7d103ab7db66ecccc57cd0c058cfaed"
+    },
+    "ordinary-0001.log": {
+      "bytes": 31,
+      "sha256": "5c0df49bd89584b8d5279cfdf5660828d2eb1694730266ca6c3ea601c71cf7ab"
+    },
+    "ordinary-0002.log": {
+      "bytes": 36,
+      "sha256": "bbced0afd5b3d0d570ce398c89cf6a2d5e6ef053f3e3a22c73be5771ae92625b"
+    },
+    "ordinary-0003.log": {
+      "bytes": 36,
+      "sha256": "63ec0ed420e12018f7225768810ca536323735a179a1edf0f06c2428945e311a"
+    },
+    "ordinary-0004.log": {
+      "bytes": 35,
+      "sha256": "eb497a916d1ab39296596505b77a78c6d72e95592932777090240c634b3bda59"
+    },
+    "ordinary-0005.log": {
+      "bytes": 35,
+      "sha256": "9b95c4c4f6f18c4e27b662a8602a1a539b1b8e77502bda7abb3f060c61811169"
+    },
+    "ordinary-0006.log": {
+      "bytes": 44,
+      "sha256": "7f9430b6f5aee0edacbdc52e18ef5fbfdf0c423d2a6250e075f7df7ceb6e89e3"
+    },
+    "ordinary-0007.log": {
+      "bytes": 29,
+      "sha256": "969e41ed143b1da6413eb69d9f6e44834ebb2c360fa52d689d43819dd8f3017a"
+    },
+    "ordinary-0008.log": {
+      "bytes": 25,
+      "sha256": "fc1596fc8b9a9a5b022d134f3bdf669508b6bd997fad10207e0c39e0e3a2824f"
+    },
+    "ordinary-0009.log": {
+      "bytes": 28,
+      "sha256": "392e8ed4d90e0b72fca27809b95fab1c033baeee326956d81a58a0afb91af411"
+    },
+    "ordinary-0010.log": {
+      "bytes": 24,
+      "sha256": "56cac9acee0baba64aaa20b11fdf971d9cdcc4a041065796d2349c4335b345a7"
+    },
+    "ordinary-0011.log": {
+      "bytes": 35,
+      "sha256": "b1da8e145b569a5d7cb66dc679179c332468c75cccfaf0e32e18a5051420044e"
+    },
+    "ordinary-0012.log": {
+      "bytes": 32,
+      "sha256": "d5f6e231b94bb5b1c967399f6fba3766d7ee3d2f1e2ce73cc8d96b8dd651c4f5"
+    },
+    "plan.json": {
+      "bytes": 15746,
+      "sha256": "6bf99875c8b96f32010b299e6ec2a73ba8fab3d8cd7756b4d44faa0ba5dce608"
+    },
+    "platform.json": {
+      "bytes": 94,
+      "sha256": "bba0fffd6c44b72a4ba682d211d9942581232592a2501213a30a7ec89fde5510"
+    },
+    "proof.ndjson": {
+      "bytes": 132501417,
+      "sha256": "dd8e81fb51393fa528cc50064ed78f3274449ae9735496a27eac3fd61fefb155"
+    },
+    "selected.ndjson": {
+      "bytes": 16690402,
+      "sha256": "ade55dcd2bfec2e4cffc74681ca19c6005c99683f62375cddf3ab20c4138521f"
+    },
+    "sessions.jsonl": {
+      "bytes": 53,
+      "sha256": "abe635b08f5474ea2c67f1f447afa63f0418eaa725baa21f608afdfb5a139775"
+    },
+    "steps.jsonl": {
+      "bytes": 180230,
+      "sha256": "435fe736d750cd4fc450a3007c45f0aca35aca17b051647f991adcdcca3dd94a"
+    },
+    "targets.txt": {
+      "bytes": 9703,
+      "sha256": "422db48f06b87d18876159802511a451a105a6c23fe6f1922ba86221a9d227c7"
+    },
+    "tools.json": {
+      "bytes": 334,
+      "sha256": "691513770088108142e357fcb3e4f9af36c122bfd0cbb02c3f3e5cb07e75ba3f"
+    },
+    "version.log": {
+      "bytes": 106,
+      "sha256": "ec3c7d48b6d993aa1b65e568d2f92a8c3a7309831f7cc90ae93938afb45cfb75"
+    }
+  },
+  "closure": 16245,
+  "finished": "2026-12-26T23:33:32.219690+00:00",
+  "format": 1,
+  "modules": 166,
+  "root": "Erdos601",
+  "started": "2026-12-26T23:04:22.337614+00:00",
+  "status": "PASS",
+  "steps": [
+    "version",
+    "export",
+    "inventory",
+    "kernel",
+    "nanoda",
+    "deny-axiom",
+    "changed-kernel",
+    "changed-nanoda",
+    "complete-export",
+    "complete-kernel",
+    "complete-nanoda",
+    "fresh",
+    "ordinary-0001",
+    "ordinary-0002",
+    "ordinary-0003",
+    "ordinary-0004",
+    "ordinary-0005",
+    "ordinary-0006",
+    "ordinary-0007",
+    "ordinary-0008",
+    "ordinary-0009",
+    "ordinary-0010",
+    "ordinary-0011",
+    "ordinary-0012"
+  ],
+  "target_axioms": {
+    "Interna.Equiconsistencia.consistent_of_L": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Equiconsistencia.derives_itp_over": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Equiconsistencia.erd_L": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Equiconsistencia.erd_derives_forceable_both": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Equiconsistencia.erd_of": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Equiconsistencia.exists_free": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Equiconsistencia.exists_free_reg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Equiconsistencia.exists_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Equiconsistencia.ext_models": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Equiconsistencia.gch_L'": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Equiconsistencia.pc_of": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.coe_mem_fs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.erdosOn_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.erdosOn_of_equiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.exists_fs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.exists_isomorphism": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.exists_path": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.exists_same_graph": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.exists_same_set": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.finite_fs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.fs_equiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.fs_equiv_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.fs_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.ix_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.mem_fs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.nu_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.read_ERD": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.read_UNI": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.realize_ERD_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.realize_UNI_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.same_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.type_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.zpair_cases": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Fidelidad.zpair_comm": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Final.coh_ne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Final.exists_reg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Final.forced_uni": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Final.uni_ext": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.Proves.realize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.consistent_ERD": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.consistent_ERD_of_UNI": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.consistent_UNI_PC": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.consistent_UNI_of_erdosRelation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.consistent_not_UNI": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.equiconsistency": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.equiconsistency_UNI_ERD": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.erd_L_of_uni": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.erd_derives_forceable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.free_L_of_uni": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.not_proves_UNI": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.not_proves_of_consistent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.not_refutes_UNI": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.not_refutes_UNI_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.not_refutes_of_consistent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.realize_ERD": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.realize_PC": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.realize_UNI": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Interna.relative_consistency": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Ascent.exists_large_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Ascent.exists_map_of_const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Ascent.rank_const_of_large_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Ascent.setMapping_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Ascent.setMapping_smallCof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Ascent.setMapping_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Cohen.Agrees.compatible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Cohen.Agrees.weaken": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Cohen.child_exists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Cohen.chosen_antichain": [],
+    "RaylessOrdinals.Cohen.exists_antichain_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Cohen.exists_meeting": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Cohen.exists_meeting_sequence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Cohen.extends_refl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Cohen.extends_trans": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Cohen.mk_part_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Cohen.positive_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Descent.lexp_le_of_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Descent.lexp_lt_of_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Descent.one_lt_ord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Descent.rankGE_lexp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Descent.rank_of_setMapping_regular": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Descent.rank_of_setMapping_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Descent.typeLT_lt_lexp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Descent.typeLT_univ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Erdos.codeColouring_toFinset": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Erdos.countable_lists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Erdos.exists_strictMono_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Forest.NormalOn.iUnion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Forest.NormalOn.insert": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Forest.comp_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Forest.comp_eq_insert": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Forest.comp_mem": [],
+    "RaylessOrdinals.Forest.comp_mono": [],
+    "RaylessOrdinals.Forest.comp_symm": [],
+    "RaylessOrdinals.Forest.exists_normalOn_biUnion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Forest.exists_normalOn_comp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Forest.mem_comp_self": [],
+    "RaylessOrdinals.Forest.wellFounded_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Free.aleph0_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.GoodList.of_append": [],
+    "RaylessOrdinals.GoodList.of_append_right": [],
+    "RaylessOrdinals.NoRank.Reach.exists_stage": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.NoRank.Reach.finitary": [
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.NoRank.Reach.mono": [],
+    "RaylessOrdinals.NoRank.countable_reach": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.NoRank.descend_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.NoRank.exists_bounded_below": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.NoRank.exists_list_reach": [
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.NoRank.finite_descend": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.NoRank.monotone_reachStage": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.NoRank.rankGE_descend": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.NoRank.reachStage_subset_succ": [],
+    "RaylessOrdinals.NoRank.stepBelow_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.NormalOrder.comp": [],
+    "RaylessOrdinals.NormalOrder.exists_antichain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.NormalOrder.exists_antichain_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.NormalOrder.exists_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.NormalOrder.exists_pair_of_below": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.NormalOrder.exists_pair_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.NormalOrder.exists_tame": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.NormalOrder.isIndepSet": [],
+    "RaylessOrdinals.NormalOrder.ncard_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.NormalOrder.rayless": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.NormalOrder.thin_family": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Official.at_omega": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Official.erdos_hajnal_milner_1970": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Official.hasPathOrIndepSetOfType_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Official.not_omega_1_omega_plus_2_of_ch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Official.not_universal_of_ch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Official.omega_1_omega_plus_2_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Official.universal_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.RankGE.absorb": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.RankGE.comp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.RankGE.const_of_card_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.RankGE.const_of_countable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.RankGE.const_self": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.RankGE.const_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.RankGE.exists_comp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.RankGE.finite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.RankGE.mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.RankGE.of_finite_fibers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Rayless.comap": [
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Rayless.map": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.SetMapping.mul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.SetMapping.negative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.SetMapping.of_type": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.Apart.symm": [],
+    "RaylessOrdinals.Singular.Good.congr": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.apart_of_early": [
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.chosen_congr": [
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.early_congr": [
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.exists_answer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.exists_antichain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.exists_batch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.exists_children": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.exists_cofinal_cardinals": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.exists_recursion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.exists_stage": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.exists_subset_type_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.le_mk_of_opow_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.mem_chosen_of_early": [
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.mem_rest_or": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.mk_iUnion_le_of_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.mk_iUnion_lt_of_lt_cof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.mk_requests_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.mk_shadow_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.not_rel_of_early": [
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.opow_le_type_diff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.requests_congr": [
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.Singular.type_univ_set": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.WordCode.below.lastRank_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.WordCode.below.length_lt": [
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.WordCode.below.trichotomy": [
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.WordCode.normalOrder_below": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.WordCode.thin_image": [
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.add_opow_add_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.aleph_add_two_le_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.aleph_one_power_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.card_ord_opow_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.card_rank_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.closureSet_mono": [],
+    "RaylessOrdinals.cohenMA_aleph0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.countable_closureSet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.exists_absorb": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.exists_bounded_on_large": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.exists_eq_add_of_mem_CNF": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.exists_expansion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.exists_graph": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.exists_injective_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.exists_labels": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.exists_labels_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.exists_normalOrder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.exists_not_rankGE": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.exists_sum_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.exists_unbounded_below": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.expansionCost_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.finite_labels_of_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.free_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.free_iff_rankOf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.free_of_erdos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.free_of_free_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.free_of_universal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.isSuccLimit_ord_opow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.jump_of_not_free": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.labelByHeight_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.le_rankOf_const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.mk_Iio_ix_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.mk_le_mk_ix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.mul_lt_opow_ord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.negative_of_ch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.negative_of_not_free": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.no_descending_seq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.no_rank_of_free": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.notMem_closureSet_of_good": [
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.not_ch_of_universal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.not_free_aleph": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.not_obstruction_aleph_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.not_rankGE_nat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.not_setMapping_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.obstruction_aleph_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.obstruction_of_setMapping": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.obstruction_succ_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.obstruction_succ_limit_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.omega0_opow_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.omega0_opow_lt_ord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.omega0_opow_ord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.one_lt_ord_aleph_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.ord_aleph_one_ne_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.ord_opow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.parallel_antichains": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.pos_of_mem_CNF": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_below": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_below_of_ch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_iff_lt_threshold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_iff_of_ch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_iff_of_gch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_iff_of_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_iff_of_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_iff_of_type": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_iff_rankOf_of_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_iff_rankOf_of_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_iff_terms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_of_cohenMA": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_of_cohenMA_aleph_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_of_countable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_of_finite_exponent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_of_free": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_of_lt_threshold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_of_no_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_of_not_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_of_powers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_of_singular": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_opow_iff_of_gch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.positive_term": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.power_le_succ_of_gch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.power_ne_of_universal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.rankGE_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.rankGE_iff_le_rankOf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.rankGE_treeValue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.rank_of_setMapping": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.regular_power_le_of_gch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.setMapping_of_negative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.setMapping_of_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.singular_power_lt_of_gch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.succ_power_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.uncountable_ix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.universal_iff_of_free": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.universal_of_free_of_cohenMA": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RaylessOrdinals.wellFounded_goodExt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "targets": [
+    "Interna.Equiconsistencia.consistent_of_L",
+    "Interna.Equiconsistencia.derives_itp_over",
+    "Interna.Equiconsistencia.erd_L",
+    "Interna.Equiconsistencia.erd_derives_forceable_both",
+    "Interna.Equiconsistencia.erd_of",
+    "Interna.Equiconsistencia.exists_free",
+    "Interna.Equiconsistencia.exists_free_reg",
+    "Interna.Equiconsistencia.exists_succ",
+    "Interna.Equiconsistencia.ext_models",
+    "Interna.Equiconsistencia.gch_L'",
+    "Interna.Equiconsistencia.pc_of",
+    "Interna.Fidelidad.coe_mem_fs",
+    "Interna.Fidelidad.erdosOn_iff",
+    "Interna.Fidelidad.erdosOn_of_equiv",
+    "Interna.Fidelidad.exists_fs",
+    "Interna.Fidelidad.exists_isomorphism",
+    "Interna.Fidelidad.exists_path",
+    "Interna.Fidelidad.exists_same_graph",
+    "Interna.Fidelidad.exists_same_set",
+    "Interna.Fidelidad.finite_fs",
+    "Interna.Fidelidad.fs_equiv",
+    "Interna.Fidelidad.fs_equiv_iff",
+    "Interna.Fidelidad.fs_injective",
+    "Interna.Fidelidad.ix_mem",
+    "Interna.Fidelidad.mem_fs",
+    "Interna.Fidelidad.nu_succ",
+    "Interna.Fidelidad.read_ERD",
+    "Interna.Fidelidad.read_UNI",
+    "Interna.Fidelidad.realize_ERD_iff",
+    "Interna.Fidelidad.realize_UNI_iff",
+    "Interna.Fidelidad.same_iff",
+    "Interna.Fidelidad.type_iff",
+    "Interna.Fidelidad.zpair_cases",
+    "Interna.Fidelidad.zpair_comm",
+    "Interna.Final.coh_ne",
+    "Interna.Final.exists_reg",
+    "Interna.Final.forced_uni",
+    "Interna.Final.uni_ext",
+    "Interna.Proves.realize",
+    "Interna.consistent_ERD",
+    "Interna.consistent_ERD_of_UNI",
+    "Interna.consistent_UNI_PC",
+    "Interna.consistent_UNI_of_erdosRelation",
+    "Interna.consistent_not_UNI",
+    "Interna.equiconsistency",
+    "Interna.equiconsistency_UNI_ERD",
+    "Interna.erd_L_of_uni",
+    "Interna.erd_derives_forceable",
+    "Interna.free_L_of_uni",
+    "Interna.not_proves_UNI",
+    "Interna.not_proves_of_consistent",
+    "Interna.not_refutes_UNI",
+    "Interna.not_refutes_UNI_iff",
+    "Interna.not_refutes_of_consistent",
+    "Interna.realize_ERD",
+    "Interna.realize_PC",
+    "Interna.realize_UNI",
+    "Interna.relative_consistency",
+    "RaylessOrdinals.Ascent.exists_large_bounded",
+    "RaylessOrdinals.Ascent.exists_map_of_const",
+    "RaylessOrdinals.Ascent.rank_const_of_large_bounded",
+    "RaylessOrdinals.Ascent.setMapping_limit",
+    "RaylessOrdinals.Ascent.setMapping_smallCof",
+    "RaylessOrdinals.Ascent.setMapping_succ",
+    "RaylessOrdinals.Cohen.Agrees.compatible",
+    "RaylessOrdinals.Cohen.Agrees.weaken",
+    "RaylessOrdinals.Cohen.child_exists",
+    "RaylessOrdinals.Cohen.chosen_antichain",
+    "RaylessOrdinals.Cohen.exists_antichain_power",
+    "RaylessOrdinals.Cohen.exists_meeting",
+    "RaylessOrdinals.Cohen.exists_meeting_sequence",
+    "RaylessOrdinals.Cohen.extends_refl",
+    "RaylessOrdinals.Cohen.extends_trans",
+    "RaylessOrdinals.Cohen.mk_part_le",
+    "RaylessOrdinals.Cohen.positive_power",
+    "RaylessOrdinals.Descent.lexp_le_of_lt",
+    "RaylessOrdinals.Descent.lexp_lt_of_lt",
+    "RaylessOrdinals.Descent.one_lt_ord",
+    "RaylessOrdinals.Descent.rankGE_lexp",
+    "RaylessOrdinals.Descent.rank_of_setMapping_regular",
+    "RaylessOrdinals.Descent.rank_of_setMapping_succ",
+    "RaylessOrdinals.Descent.typeLT_lt_lexp",
+    "RaylessOrdinals.Descent.typeLT_univ",
+    "RaylessOrdinals.Erdos.codeColouring_toFinset",
+    "RaylessOrdinals.Erdos.countable_lists",
+    "RaylessOrdinals.Erdos.exists_strictMono_mem",
+    "RaylessOrdinals.Forest.NormalOn.iUnion",
+    "RaylessOrdinals.Forest.NormalOn.insert",
+    "RaylessOrdinals.Forest.comp_eq",
+    "RaylessOrdinals.Forest.comp_eq_insert",
+    "RaylessOrdinals.Forest.comp_mem",
+    "RaylessOrdinals.Forest.comp_mono",
+    "RaylessOrdinals.Forest.comp_symm",
+    "RaylessOrdinals.Forest.exists_normalOn_biUnion",
+    "RaylessOrdinals.Forest.exists_normalOn_comp",
+    "RaylessOrdinals.Forest.mem_comp_self",
+    "RaylessOrdinals.Forest.wellFounded_step",
+    "RaylessOrdinals.Free.aleph0_lt",
+    "RaylessOrdinals.GoodList.of_append",
+    "RaylessOrdinals.GoodList.of_append_right",
+    "RaylessOrdinals.NoRank.Reach.exists_stage",
+    "RaylessOrdinals.NoRank.Reach.finitary",
+    "RaylessOrdinals.NoRank.Reach.mono",
+    "RaylessOrdinals.NoRank.countable_reach",
+    "RaylessOrdinals.NoRank.descend_lt",
+    "RaylessOrdinals.NoRank.exists_bounded_below",
+    "RaylessOrdinals.NoRank.exists_list_reach",
+    "RaylessOrdinals.NoRank.finite_descend",
+    "RaylessOrdinals.NoRank.monotone_reachStage",
+    "RaylessOrdinals.NoRank.rankGE_descend",
+    "RaylessOrdinals.NoRank.reachStage_subset_succ",
+    "RaylessOrdinals.NoRank.stepBelow_lt",
+    "RaylessOrdinals.NormalOrder.comp",
+    "RaylessOrdinals.NormalOrder.exists_antichain",
+    "RaylessOrdinals.NormalOrder.exists_antichain_sum",
+    "RaylessOrdinals.NormalOrder.exists_pair",
+    "RaylessOrdinals.NormalOrder.exists_pair_of_below",
+    "RaylessOrdinals.NormalOrder.exists_pair_sum",
+    "RaylessOrdinals.NormalOrder.exists_tame",
+    "RaylessOrdinals.NormalOrder.isIndepSet",
+    "RaylessOrdinals.NormalOrder.ncard_lt",
+    "RaylessOrdinals.NormalOrder.rayless",
+    "RaylessOrdinals.NormalOrder.thin_family",
+    "RaylessOrdinals.Official.at_omega",
+    "RaylessOrdinals.Official.erdos_hajnal_milner_1970",
+    "RaylessOrdinals.Official.hasPathOrIndepSetOfType_iff",
+    "RaylessOrdinals.Official.not_omega_1_omega_plus_2_of_ch",
+    "RaylessOrdinals.Official.not_universal_of_ch",
+    "RaylessOrdinals.Official.omega_1_omega_plus_2_iff",
+    "RaylessOrdinals.Official.universal_iff",
+    "RaylessOrdinals.RankGE.absorb",
+    "RaylessOrdinals.RankGE.comp",
+    "RaylessOrdinals.RankGE.const_of_card_le",
+    "RaylessOrdinals.RankGE.const_of_countable",
+    "RaylessOrdinals.RankGE.const_self",
+    "RaylessOrdinals.RankGE.const_succ",
+    "RaylessOrdinals.RankGE.exists_comp",
+    "RaylessOrdinals.RankGE.finite",
+    "RaylessOrdinals.RankGE.mono",
+    "RaylessOrdinals.RankGE.of_finite_fibers",
+    "RaylessOrdinals.Rayless.comap",
+    "RaylessOrdinals.Rayless.map",
+    "RaylessOrdinals.SetMapping.mul",
+    "RaylessOrdinals.SetMapping.negative",
+    "RaylessOrdinals.SetMapping.of_type",
+    "RaylessOrdinals.Singular.Apart.symm",
+    "RaylessOrdinals.Singular.Good.congr",
+    "RaylessOrdinals.Singular.apart_of_early",
+    "RaylessOrdinals.Singular.chosen_congr",
+    "RaylessOrdinals.Singular.early_congr",
+    "RaylessOrdinals.Singular.exists_answer",
+    "RaylessOrdinals.Singular.exists_antichain",
+    "RaylessOrdinals.Singular.exists_batch",
+    "RaylessOrdinals.Singular.exists_children",
+    "RaylessOrdinals.Singular.exists_cofinal_cardinals",
+    "RaylessOrdinals.Singular.exists_recursion",
+    "RaylessOrdinals.Singular.exists_stage",
+    "RaylessOrdinals.Singular.exists_subset_type_eq",
+    "RaylessOrdinals.Singular.le_mk_of_opow_le",
+    "RaylessOrdinals.Singular.mem_chosen_of_early",
+    "RaylessOrdinals.Singular.mem_rest_or",
+    "RaylessOrdinals.Singular.mk_iUnion_le_of_le",
+    "RaylessOrdinals.Singular.mk_iUnion_lt_of_lt_cof",
+    "RaylessOrdinals.Singular.mk_requests_le",
+    "RaylessOrdinals.Singular.mk_shadow_lt",
+    "RaylessOrdinals.Singular.not_rel_of_early",
+    "RaylessOrdinals.Singular.opow_le_type_diff",
+    "RaylessOrdinals.Singular.requests_congr",
+    "RaylessOrdinals.Singular.type_univ_set",
+    "RaylessOrdinals.WordCode.below.lastRank_lt",
+    "RaylessOrdinals.WordCode.below.length_lt",
+    "RaylessOrdinals.WordCode.below.trichotomy",
+    "RaylessOrdinals.WordCode.normalOrder_below",
+    "RaylessOrdinals.WordCode.thin_image",
+    "RaylessOrdinals.add_opow_add_lt",
+    "RaylessOrdinals.aleph_add_two_le_power",
+    "RaylessOrdinals.aleph_one_power_le",
+    "RaylessOrdinals.card_ord_opow_le",
+    "RaylessOrdinals.card_rank_le",
+    "RaylessOrdinals.classification",
+    "RaylessOrdinals.closureSet_mono",
+    "RaylessOrdinals.cohenMA_aleph0",
+    "RaylessOrdinals.countable_closureSet",
+    "RaylessOrdinals.exists_absorb",
+    "RaylessOrdinals.exists_bounded_on_large",
+    "RaylessOrdinals.exists_eq_add_of_mem_CNF",
+    "RaylessOrdinals.exists_expansion",
+    "RaylessOrdinals.exists_graph",
+    "RaylessOrdinals.exists_injective_mem",
+    "RaylessOrdinals.exists_labels",
+    "RaylessOrdinals.exists_labels_one",
+    "RaylessOrdinals.exists_normalOrder",
+    "RaylessOrdinals.exists_not_rankGE",
+    "RaylessOrdinals.exists_sum_eq",
+    "RaylessOrdinals.exists_unbounded_below",
+    "RaylessOrdinals.expansionCost_lt",
+    "RaylessOrdinals.finite_labels_of_bounded",
+    "RaylessOrdinals.free_iff",
+    "RaylessOrdinals.free_iff_rankOf",
+    "RaylessOrdinals.free_of_erdos",
+    "RaylessOrdinals.free_of_free_succ",
+    "RaylessOrdinals.free_of_universal",
+    "RaylessOrdinals.isSuccLimit_ord_opow",
+    "RaylessOrdinals.jump_of_not_free",
+    "RaylessOrdinals.labelByHeight_eq",
+    "RaylessOrdinals.le_rankOf_const",
+    "RaylessOrdinals.mk_Iio_ix_lt",
+    "RaylessOrdinals.mk_le_mk_ix",
+    "RaylessOrdinals.mul_lt_opow_ord",
+    "RaylessOrdinals.negative_of_ch",
+    "RaylessOrdinals.negative_of_not_free",
+    "RaylessOrdinals.no_descending_seq",
+    "RaylessOrdinals.no_rank_of_free",
+    "RaylessOrdinals.notMem_closureSet_of_good",
+    "RaylessOrdinals.not_ch_of_universal",
+    "RaylessOrdinals.not_free_aleph",
+    "RaylessOrdinals.not_obstruction_aleph_one",
+    "RaylessOrdinals.not_rankGE_nat",
+    "RaylessOrdinals.not_setMapping_one",
+    "RaylessOrdinals.obstruction_aleph_one",
+    "RaylessOrdinals.obstruction_of_setMapping",
+    "RaylessOrdinals.obstruction_succ_iff",
+    "RaylessOrdinals.obstruction_succ_limit_iff",
+    "RaylessOrdinals.omega0_opow_eq",
+    "RaylessOrdinals.omega0_opow_lt_ord",
+    "RaylessOrdinals.omega0_opow_ord",
+    "RaylessOrdinals.one_lt_ord_aleph_one",
+    "RaylessOrdinals.ord_aleph_one_ne_zero",
+    "RaylessOrdinals.ord_opow",
+    "RaylessOrdinals.parallel_antichains",
+    "RaylessOrdinals.pos_of_mem_CNF",
+    "RaylessOrdinals.positive_below",
+    "RaylessOrdinals.positive_below_of_ch",
+    "RaylessOrdinals.positive_iff_lt_threshold",
+    "RaylessOrdinals.positive_iff_of_ch",
+    "RaylessOrdinals.positive_iff_of_gch",
+    "RaylessOrdinals.positive_iff_of_limit",
+    "RaylessOrdinals.positive_iff_of_succ",
+    "RaylessOrdinals.positive_iff_of_type",
+    "RaylessOrdinals.positive_iff_rankOf_of_limit",
+    "RaylessOrdinals.positive_iff_rankOf_of_succ",
+    "RaylessOrdinals.positive_iff_terms",
+    "RaylessOrdinals.positive_of_cohenMA",
+    "RaylessOrdinals.positive_of_cohenMA_aleph_one",
+    "RaylessOrdinals.positive_of_countable",
+    "RaylessOrdinals.positive_of_finite_exponent",
+    "RaylessOrdinals.positive_of_free",
+    "RaylessOrdinals.positive_of_lt_threshold",
+    "RaylessOrdinals.positive_of_no_rank",
+    "RaylessOrdinals.positive_of_not_obstruction",
+    "RaylessOrdinals.positive_of_powers",
+    "RaylessOrdinals.positive_of_singular",
+    "RaylessOrdinals.positive_opow_iff_of_gch",
+    "RaylessOrdinals.positive_sum",
+    "RaylessOrdinals.positive_term",
+    "RaylessOrdinals.power_le_succ_of_gch",
+    "RaylessOrdinals.power_ne_of_universal",
+    "RaylessOrdinals.rankGE_iff",
+    "RaylessOrdinals.rankGE_iff_le_rankOf",
+    "RaylessOrdinals.rankGE_treeValue",
+    "RaylessOrdinals.rank_of_setMapping",
+    "RaylessOrdinals.regular_power_le_of_gch",
+    "RaylessOrdinals.setMapping_of_negative",
+    "RaylessOrdinals.setMapping_of_obstruction",
+    "RaylessOrdinals.singular_power_lt_of_gch",
+    "RaylessOrdinals.succ_power_le",
+    "RaylessOrdinals.uncountable_ix",
+    "RaylessOrdinals.universal_iff_of_free",
+    "RaylessOrdinals.universal_of_free_of_cohenMA",
+    "RaylessOrdinals.wellFounded_goodExt"
+  ],
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "verification_code": {
+    "Inventory.lean.in": "98c2eefcbf1079df5ce325e5352ccb556845a4d2f04aa36201957ebefa2a2837",
+    "audit.py": "dc130e395ff195486dc290460aa1fa201ef9d001903065c157f3e3d5377b931d"
+  }
+}

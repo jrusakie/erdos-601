@@ -1,0 +1,141 @@
+\section{Formal verification}\label{sec:lean}
+
+The formalization consists of two Lean~4 libraries \cite{Lean4}, checked with Lean 4.36.0 and Mathlib \cite{Mathlib2020}. The first one, \code{RaylessOrdinals}, contains the theorems of \(\ZFC\) in Sections~\ref{sec:orders}--\ref{sec:class} and the combinatorial part of Section~\ref{sec:strength}, as listed in Table~\ref{tab:zfc}. The statements on Cohen extensions and on \(L\) are treated in the second library,
+\code{Interna}, which proves the statements about consistency.
+
+\subsection{Theorems of ZFC}
+
+The predicate \(P(\alpha)\) is formalized as follows.
+\begin{quote}\small
+\begin{verbatim}
+def HasPathOrIndepSetOfType (α : Ordinal.{u}) : Prop :=
+  ∀ G : SimpleGraph α.ToType,
+    (∃ f : ℕ → α.ToType, Function.Injective f ∧
+        ∀ n, G.Adj (f n) (f (n + 1))) ∨
+    (∃ s : Set α.ToType, G.IsIndepSet s ∧ typeLT s = α)
+\end{verbatim}
+\end{quote}
+This is the text of the predicate in the file for Problem~601 in Google DeepMind's Formal Conjectures \cite{FormalConjectures601}. The module \code{OfficialStatement} repeats four variants from that file:
+\code{universal}, which is \(\U\), \code{omega\_1\_omega\_plus\_2}, which is \(P(\omega_1^{\omega+2})\), \code{erdos\_hajnal\_milner\_1970}, which is \(P(\alpha)\) for all limit ordinals \(\alpha<\omega_1^{\omega+2}\), and \code{at\_omega}, which is \(P(\omega)\). The last two are proved, and the first two are refuted from \(\CH\). The main statement \code{erdos\_601} of that file has a slot for the answer, a predicate on ordinals. We do not fill it, and in this sense the general question remains open in the formalization.
+If \(\ZFC\) with an \(\omega\)-Erd\H os cardinal is consistent, the answer ``all'' can be neither proved nor refuted in \(\ZFC\). The formal version is stated below.
+
+Table~\ref{tab:zfc} lists the main theorems. In Lean, \code{Free} is stated for lists in place of finite sequences. \code{RankGE f a} is the relation \(\|f\|\ge a\) of Section~\ref{sec:large}, and \code{rankOf f} is the supremum of the ordinals \(a\) with this property. For an uncountable index set it is the largest such \(a\), so \(F_\theta(b)\) is \code{rankOf} of the constant function \(b\) on \(\theta\). \code{Obstruction} is Definition~\ref{def:obstruction}. \code{CohenMA l} is Martin's axiom for at most \(l\) dense subsets of
+\(\operatorname{Fn}(l,2)\).
+
+Three rows need a comment. In Proposition~\ref{prop:local} the theorem \code{negative\_of\_not\_free} covers uncountable \(\theta\), and \code{negative\_of\_ch} is the case \(\theta=\aleph_0\) with \(b=\omega\). In Corollary~\ref{cor:continuum} the theorem \code{free\_of\_universal} covers uncountable \(\theta\).
+For \(\theta=\aleph_0\) the hypothesis \(2^\theta=\theta^+\) contradicts \code{aleph\_add\_two\_le\_power} for \(n=0\). Lemma~\ref{lem:expand} is stated in Lean for sets of type at least \(\omega^\eta\) and \(\omega^\xi\), and the form in the paper follows by passing to initial segments.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.40\textwidth}>{\raggedright\arraybackslash}p{0.56\textwidth}@{}}
+\toprule
+Statement & Lean theorem in \code{RaylessOrdinals}\\
+\midrule
+Lemma~\ref{lem:normal} & \code{exists\_normalOrder}, \code{NormalOrder.rayless}\\
+Lemma~\ref{lem:sums} & \code{positive\_iff\_terms}, \code{positive\_of\_powers}\\
+Theorem~\ref{thm:small}\,(b) & \code{positive\_of\_cohenMA}, \code{positive\_of\_countable}\\
+Lemma~\ref{lem:erdosfree} & \code{free\_of\_erdos}\\
+Lemmas~\ref{lem:norank}, \ref{lem:flat} & \code{no\_rank\_of\_free}, \code{jump\_of\_not\_free}, \code{free\_iff\_rankOf}\\
+Lemma~\ref{lem:parallel}, Corollary~\ref{cor:setmap} & \code{parallel\_antichains}, \code{setMapping\_of\_negative}\\
+Theorem~\ref{thm:large} & \code{positive\_of\_free}\\
+Theorem~\ref{thm:suff}\,(a) & \code{universal\_iff\_of\_free}\\
+Combinatorial part of Theorem~\ref{thm:suff}\,(b) & \code{universal\_of\_free\_of\_cohenMA}\\
+Theorem~\ref{thm:criterion} & \code{obstruction\_of\_setMapping}, \code{setMapping\_of\_obstruction}\\
+Theorem~\ref{thm:graph} & \code{exists\_graph}\\
+Theorem~\ref{thm:classification} & \code{classification}, \code{positive\_of\_not\_obstruction}, \code{positive\_of\_finite\_exponent}\\
+Corollary~\ref{cor:successor} & \code{positive\_iff\_rankOf\_of\_limit}, \code{positive\_iff\_rankOf\_of\_succ}\\
+Corollary~\ref{cor:ch} and the text after it & \code{positive\_below}, \code{positive\_iff\_of\_ch}, \code{positive\_of\_lt\_threshold}, \code{positive\_iff\_lt\_threshold}\\
+Lemmas~\ref{lem:thin}, \ref{lem:expand} & \code{NormalOrder.thin\_family}, \code{exists\_expansion}, \code{expansionCost\_lt}\\
+Theorem~\ref{thm:singular} & \code{positive\_of\_singular}\\
+Theorem~\ref{thm:gch} & \code{positive\_iff\_of\_gch}\\
+Proposition~\ref{prop:local} & \code{negative\_of\_not\_free}, \code{negative\_of\_ch}\\
+Lemma~\ref{lem:down} & \code{free\_of\_free\_succ}, \code{not\_free\_aleph}\\
+Corollary~\ref{cor:continuum} & \code{free\_of\_universal}, \code{aleph\_add\_two\_le\_power}\\
+\bottomrule
+\end{tabular}
+\caption{Theorems of \(\ZFC\) and their formal counterparts.}\label{tab:zfc}
+\end{table}
+
+\subsection{The equiconsistency}
+
+A theorem about forcing extensions cannot be stated in the first library, since a Lean theorem about \code{Ordinal} does not speak about models of set theory. The second library therefore works with the first-order language of membership. \code{ZFC} is the set of axioms of \(\ZFC\) as first-order sentences, and
+\code{Consistent T} says that there is no formal derivation of a contradiction from \(T\). \code{UNI} and \code{ERD} are explicit sentences of this language. \code{UNI} says that for every nonzero limit ordinal \(\alpha\) and every set of unordered pairs from \(\alpha\) there is an injective \(\omega\)-sequence as in \(P(\alpha)\) or an independent
+set that is order isomorphic to \(\alpha\). \code{ERD} says that some set \(X\) satisfies \(X\to(\omega)^{<\omega}_2\). For a set that carries a well-order this does not depend on the well-order, since the colourings are defined on finite subsets. The main theorems are
+\nopagebreak
+\begin{quote}\small
+\begin{minipage}{\linewidth}
+\begin{verbatim}
+theorem relative_consistency :
+    Consistent (ZFC ∪ {ERD}) → Consistent (ZFC ∪ {UNI})
+theorem equiconsistency_UNI_ERD :
+    Consistent (ZFC ∪ {ERD}) ↔ Consistent (ZFC ∪ {UNI})
+theorem not_proves_UNI : ¬ Proves ZFC UNI
+theorem not_refutes_UNI_iff :
+    ¬ Proves ZFC UNI.neg ↔ Consistent (ZFC ∪ {ERD})
+\end{verbatim}
+\end{minipage}
+\end{quote}
+Here \code{Proves T s} says that there is a formal derivation of the sentence \code{s} from \code{T}.
+
+\subsubsection*{Models and derivations}
+
+The first two theorems say that a derivation of a contradiction from one theory gives one from the other. The proof goes through models. For the first theorem, \code{erd\_derives\_forceable} says that \(\ZFC\) and \code{ERD} prove that some preordered set forces \code{UNI}. For the converse, \code{erd\_L\_of\_uni} says that \code{ERD} holds in the constructible universe of every model of \(\ZFC\) in which \code{UNI} holds, so \(\ZFC\) and \code{UNI} prove the relativization of \code{ERD}
+to \(L\). It follows that a derivation of a contradiction from \(\ZFC\) and \code{UNI} gives one from \(\ZFC\) and \code{ERD}, and conversely.
+
+Such statements about provability cannot be obtained from an argument about transitive models, or about the universe of Lean's types. By the completeness theorem, which is proved in the library, a sentence is derivable from \(\ZFC\) and a further axiom as soon as it holds in all countable models of this theory. These models may be ill founded, and their natural numbers may be nonstandard.
+The formal proof therefore works in an arbitrary structure that satisfies the axioms of \(\ZFC\), on a type of the lowest universe of Lean. This includes all countable structures up to isomorphism. Well-orders, cardinals and finite sets are those of the model, and all inductions are over classes that are definable in the model. The forcing relation is a formula, and the forcing theorem is proved for all first-order formulas. Countability is used only for the existence of generic filters.
+
+Both translations are obtained in this way and not by recursion on derivations: soundness is applied in the generic extensions, or in the constructible universes, of all countable models, and then the completeness theorem is applied. So the formal proof establishes the equiconsistency in the metatheory of Lean. That it can be proved in a weak theory of arithmetic is not formalized.
+
+The constructible universe is presented as a relation \(E\) on the ordinals of the model, defined by a recursion of the form \eqref{eq:rule}. Lean proves that the resulting structure satisfies \(\ZFC\), \(\GCH\) and the statement that all its sets are obtained in this way. It does not identify the structure with the usual \(L\), and the equiconsistency does not depend on this identification.
+
+The identification can be proved as follows. The formal rule differs from the example given in Section~\ref{sec:direct}. It runs through the quadruples \((m,a,b,k)\) with \(a,b<m<y\) and \(k<9\) in lexicographic order, where \(k\) stands for one of nine operations, whose value at \((a,b)\) is computed below \(m\). The set coded by \(y\) is the first value that has no code less than \(y\), and it is the set of all smaller elements if there is no such value.
+The structure is well founded, since \(x\mathrel Ey\) implies \(x<y\), and it satisfies \(\ZFC\). So its transitive collapse is a transitive proper class that satisfies the axioms of \(\mathsf{ZF}\), and it contains \(L\). Since the recursion can be carried out in \(L\), the collapse is contained in \(L\). This argument is not formalized.
+
+Mathlib's universe of sets is not used for the equiconsistency. It is used for the following statements. The theorem \code{not\_proves\_UNI} has no hypothesis, because Lean proves that the type \code{ZFSet} is a model of \(\ZFC\) and hence that \(\ZFC\) is consistent. The relative statement is \code{consistent\_not\_UNI}, which derives the consistency of \(\ZFC\) and the negation of \code{UNI} from that of \(\ZFC\). Its proof uses G\"odel's theorem on \(\GCH\) and the failure of \(\U\) under \(\GCH\), and it does not use \code{ZFSet}.
+Moreover, the module \code{Fidelidad} proves that \code{UNI}, read in \code{ZFSet}, is equivalent to the statement \(\U\) of the first library, and that \code{ERD}, read there, is equivalent to the existence of a cardinal \(\theta\) with \(\erd\theta\). In an arbitrary model the meaning of the sentences is given by \code{realize\_UNI} and \code{realize\_ERD}. Finally, \code{consistent\_UNI\_of\_erdosRelation} says that \(\ZFC\) and \code{UNI} are consistent if some cardinal \(\theta\) of Mathlib satisfies \(\erd\theta\).
+
+\subsubsection*{Differences between the formal proof and the paper}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.36\textwidth}>{\raggedright\arraybackslash}p{0.60\textwidth}@{}}
+\toprule
+Statement & Formal coverage\\
+\midrule
+Theorem~\ref{thm:main}\,(a), \(\theta\) Cohen reals & partial: \(\theta^+\) Cohen reals, \code{Final.uni\_ext}\\
+Theorem~\ref{thm:main}\,(b), the usual \(L\) & partial: the constructible structure on the ordinals described above, \code{erd\_L\_of\_uni}. Its identification with \(L\) is not formalized\\
+Proposition~\ref{prop:generic}, a statement on forcing & partial: as a consequence of Martin's axiom, \code{Cohen.exists\_antichain\_power}\\
+Theorem~\ref{thm:small}\,(a), \(\chi\) Cohen reals & partial: \(\chi=\theta^+\) and \(|\alpha|\le\theta\), by \code{mac\_ext} and the lemmas \code{good\_small}, \code{exists\_NO} and \code{good\_of\_ind} used in \code{uni\_of}. There is no separate theorem\\
+Theorem~\ref{thm:suff}\,(b), \(\chi\ge\theta\) Cohen reals & partial: \(\chi=\theta^+\), with \(\Free(\theta^+)\) as hypothesis, \code{free\_ext}. The combinatorial part is complete, \code{universal\_of\_free\_of\_cohenMA}\\
+Lemma~\ref{lem:descent}, \(L\models\erd\theta\) & partial: some set of \(L\) in place of \(\theta\), \code{free\_L} and \code{erd\_of\_free\_cst}. This suffices for Theorem~\ref{thm:lower}\\
+Theorem~\ref{thm:lower}, first proof & none. It uses Jensen's covering theorem and the theory of \(0^\sharp\), which are cited\\
+Lemma~\ref{lem:sch} & none. It uses the covering theorem\\
+Remark~\ref{rem:strength}, \(\ZFC+\U\) proves \(\Con(\ZFC)\) & none\\
+Proposition~\ref{prop:measurable}, measurable cardinals & none. It uses theorems of Koepke, which are cited\\
+Remark~\ref{rem:critical}, the critical sequence & none. It is a comment and is not used in a proof\\
+\bottomrule
+\end{tabular}
+\caption{Statements without a complete formal counterpart.}\label{tab:cover}
+\end{table}
+
+The arguments of Sections~\ref{sec:orders}--\ref{sec:strength} that are needed for the equiconsistency are carried out for sets of the model that are well-ordered in the model. The general criterion of Theorem~\ref{thm:criterion}, the classification theorems and Theorem~\ref{thm:singular} are not needed there, and they are formalized only in the first library.
+
+The formal proof adds \(\theta^+\) Cohen reals and not \(\theta\). The theorem \code{Final.uni\_ext} says that, if \(\erd\theta\) holds in a model of \(\ZFC\), then \(\U\) holds in its extension by any filter on \(\operatorname{Fn}(\theta^+,2)\) that is generic over the model. Since \(\erd\theta\) passes to larger cardinals, this is Theorem~\ref{thm:main}\,(a) for the cardinal \(\theta^+\), and it is an instance of Theorem~\ref{thm:suff}\,(b) with \(\chi=\theta^+\). In the formal proof \(\Free(\theta^+)\) is derived from \(\erd\theta\). This suffices for the equiconsistency, which needs only that \emph{some} forcing extension
+satisfies \(\U\). The choice of \(\theta^+\) is one of convenience: the ordinals that are not covered by \(\Free(\theta^+)\) have size at most \(\theta\), so it is enough to have Martin's axiom for \(\theta\) dense subsets of \(\operatorname{Fn}(\theta,2)\) in the extension. The statement with exactly \(\theta\) Cohen reals is proved in Sections~\ref{sec:small} and~\ref{sec:large} and has no formal counterpart.
+
+The formal proof of \code{erd\_L\_of\_uni} is that of Section~\ref{sec:direct}. Table~\ref{tab:cover} lists the numbered statements for which there is no formal counterpart, or only a partial one. The formal proof of the equiconsistency does not need the missing parts. The file \code{CLAIMS.md} gives the hypotheses, the formal theorem and the coverage for every numbered statement.
+
+
+\subsection{Reproducibility}
+
+The distribution contains the Lean sources with all dependencies fixed by commit, the scripts that check them, and the records of a verification made on the author's computer on 26 and 27 December 2026. This verification had two phases. In the first one all 166 modules, with 33\,534 lines, were compiled from source. The compiled files of Mathlib came from its official cache. In the second one the remaining checks were run on the files compiled in the first phase.
+The sources and the choice of the theorems to be checked were the same in both phases. The results are as follows.
+\begin{enumerate}[label=(\arabic*)]
+\item Each of the 5\,007 declarations of the project, among them 3\,373 theorems, depends on no axioms other than \code{propext}, \code{Classical.choice} and \code{Quot.sound}.
+\item The proofs of 270 selected theorems, among them the four theorems displayed above and all theorems in Table~\ref{tab:zfc}, were exported with everything on which they depend, 16\,245 declarations in total. Lean's kernel, run on the exported file by the program \code{leanchecker}, and the independent kernel Nanoda accepted this file from an empty environment. A third checker, \code{con-ron}, accepted it as well.
+\item A second file, with the 4\,971 declarations of the project that a kernel can check and everything on which these depend, 17\,935 declarations in total, was accepted by the first two kernels. The other 36 names are auxiliary functions generated by the compiler, and no checked declaration depends on them.
+\item The root module was replayed by \code{leanchecker} with all its imports, Mathlib included, from an empty environment.
+\item Altered statements, proofs, axioms, dependencies, exports and logs were rejected in all cases.
+\end{enumerate}
+The three checkers read a file written by one program, \code{leanexport}, and they are distributed with Lean. So they are not independent in every respect. The complete procedure has a single command, \code{bash verify.sh -{}-full}. At the time of writing it has not been run without interruption from a clean copy, and it has not been run on another machine. The Lean files, the scripts and the records are available at \url{https://github.com/jrusakie/erdos-601}. The file \code{REPRODUCIBILITY.md} there contains the versions, the times, the hashes of the exported files, and the status of later runs.

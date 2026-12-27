@@ -1,0 +1,155 @@
+START 2026-12-26T23:03:02Z
+== core: sources
+SOURCES OK files=187 modules=166 lines=33534 inventory=c43a9b8d276037de2686b0714fe414568fa3ed0d2718da8c9443b05938844de1
+STATEMENT OK RaylessOrdinals/Basic.lean def HasPathOrIndepSetOfType
+STATEMENT OK RaylessOrdinals/OfficialStatement.lean def HasPathOrIndepSetOfType
+STATEMENT OK RaylessOrdinals/OfficialStatement.lean theorem erdos_hajnal_milner_1970 :
+STATEMENT OK RaylessOrdinals/OfficialStatement.lean theorem at_omega :
+BUILD OK modules=166 replayed=0 seconds=None warnings=103 {"module-system": 14, "unused-section-variable": 52, "unused-simp-argument": 7, "unused-variable": 30}
+== core: axioms and statement bridge
+DECLARATIONS OK 5010 (5007 distinct names) in 166 modules, 3376 theorems, 270 headline, axioms within ['Classical.choice', 'Quot.sound', 'propext']
+BRIDGE OK 2 predicates, 4 official statements
+== core: altered logs and altered copies of the distribution
+REJECTED AS EXPECTED empty build log | incomplete build log
+REJECTED AS EXPECTED truncated build log | incomplete build log
+REJECTED AS EXPECTED build log without one module | modules built from source
+REJECTED AS EXPECTED build log with a module not built | a project module was not built from source
+REJECTED AS EXPECTED build log with an error | error in the build log
+REJECTED AS EXPECTED build log with an unknown warning | unexpected warning
+REJECTED AS EXPECTED empty declaration table | empty or incomplete declaration table
+REJECTED AS EXPECTED truncated declaration table | empty or incomplete declaration table
+REJECTED AS EXPECTED declaration table cut within a line | empty or incomplete declaration table
+REJECTED AS EXPECTED declaration table without a headline theorem | missing headline theorem
+REJECTED AS EXPECTED declaration table with another axiom | axiom not permitted
+REJECTED AS EXPECTED declaration audit with a message | unexpected output
+ACCEPTED unaltered distribution
+REJECTED AS EXPECTED altered byte in a distributed file | SHA-256 mismatch: lean/RaylessOrdinals/Main\.lean
+REJECTED AS EXPECTED altered line of SHA256SUMS | SHA-256 mismatch: 
+REJECTED AS EXPECTED missing file | SHA256SUMS: missing \['lean/RaylessOrdinals/Main\.lean
+REJECTED AS EXPECTED extra file | extra \['control.txt'\]
+TAMPER OK 16 rejections
+== core: headline export, two kernels
+BEGIN version
+EXIT version 0 0.067183 s 51937280 RSS bytes
+BEGIN export
+EXIT export 0 20.175627 s 5470945280 RSS bytes
+BEGIN inventory
+EXIT inventory 0 21.810321 s 6094307328 RSS bytes
+BEGIN kernel
+EXIT kernel 0 22.549093 s 1104822272 RSS bytes
+BEGIN nanoda
+EXIT nanoda 0 9.151483 s 1343062016 RSS bytes
+BEGIN deny-axiom
+EXIT deny-axiom 1 0.007506 s 4079616 RSS bytes
+BEGIN changed-kernel
+EXIT changed-kernel 1 20.830106 s 1121222656 RSS bytes
+BEGIN changed-nanoda
+EXIT changed-nanoda 101 5.430382 s 1382154240 RSS bytes
+AUDIT PAUSED after changed-nanoda
+== core: negative controls
+ACCEPTED 15 statements as written in the tier file
+REJECTED AS EXPECTED altered conclusion | (?i)type mismatch
+REJECTED AS EXPECTED dropped hypothesis | (?i)type mismatch
+REJECTED AS EXPECTED swapped quantifier | (?i)type mismatch
+REJECTED AS EXPECTED uncountable hypothesis removed | (?i)mismatch|function expected
+REJECTED AS EXPECTED negation removed | (?i)type mismatch
+REJECTED AS EXPECTED wrong argument | Application type mismatch: The (last|argument)
+REJECTED AS EXPECTED internal track: sentence negated | (?i)type mismatch
+REJECTED AS EXPECTED internal track: hypothesis removed | (?i)type mismatch
+REJECTED AS EXPECTED internal track: consistency of ZFC removed | (?i)type mismatch
+REJECTED AS EXPECTED internal track: sentences exchanged | (?i)type mismatch
+REJECTED AS EXPECTED internal track: wrong argument | Application type mismatch: The (last|argument)
+REJECTED AS EXPECTED independence: sentence negated | (?i)type mismatch
+REJECTED AS EXPECTED independence: hypothesis removed | (?i)type mismatch
+REJECTED AS EXPECTED independence: negation removed | (?i)type mismatch
+REJECTED AS EXPECTED independence: hypothesis weakened | (?i)type mismatch
+ACCEPTED unaltered copy
+REJECTED AS EXPECTED altered bound in the source | (?i)type mismatch
+REJECTED AS EXPECTED hypothesis dropped in the source | Unknown identifier `hU`
+REJECTED AS EXPECTED exchanged quantifiers in a definition | (?i)mismatch|function expected
+REJECTED AS EXPECTED sentence altered | error
+REJECTED AS EXPECTED sorry, source screen | forbidden source token .* sorry
+REJECTED AS EXPECTED sorry, axiom audit | axiom sorryAx is not permitted, used by auditControl
+REJECTED AS EXPECTED extra axiom, source screen | forbidden source token .* axiom
+REJECTED AS EXPECTED extra axiom, axiom audit | axiom declared in the project: auditControl
+REJECTED AS EXPECTED native_decide, source screen | forbidden source token .* native_decide
+REJECTED AS EXPECTED native_decide, axiom audit | (axiom .* is not permitted, used by|axiom declared in the project).*auditControl
+REJECTED AS EXPECTED missing declaration not_universal_of_ch | missing headline theorem
+REJECTED AS EXPECTED missing declaration equiconsistency_UNI_ERD | missing headline theorem
+REJECTED AS EXPECTED altered dependency hash | dependency revision differs from the pin: batteries
+REJECTED AS EXPECTED truncated export | truncated export line
+REJECTED AS EXPECTED truncated export, leanchecker | exit 1
+REJECTED AS EXPECTED export without its last declaration | missing theorem
+CONTROLS OK 31 rejections
+== core: complete export, replays
+RESUME 8 recorded steps kept, last changed-nanoda
+BEGIN complete-export
+EXIT complete-export 0 7.956546 s 5949587456 RSS bytes
+BEGIN complete-kernel
+EXIT complete-kernel 0 22.247317 s 1122926592 RSS bytes
+BEGIN complete-nanoda
+EXIT complete-nanoda 0 9.924777 s 1342750720 RSS bytes
+BEGIN fresh
+EXIT fresh 0 1337.869366 s 4607229952 RSS bytes
+BEGIN ordinary-0001
+BEGIN ordinary-0002
+BEGIN ordinary-0003
+EXIT ordinary-0002 0 42.779797 s 4048502784 RSS bytes
+EXIT ordinary-0001 0 42.780432 s 4048830464 RSS bytes
+BEGIN ordinary-0004
+BEGIN ordinary-0005
+EXIT ordinary-0003 0 42.791572 s 4048797696 RSS bytes
+BEGIN ordinary-0006
+EXIT ordinary-0005 0 42.74427 s 4140957696 RSS bytes
+BEGIN ordinary-0007
+EXIT ordinary-0006 0 42.734751 s 4140679168 RSS bytes
+BEGIN ordinary-0008
+EXIT ordinary-0004 0 42.763075 s 4140843008 RSS bytes
+BEGIN ordinary-0009
+EXIT ordinary-0009 0 56.003653 s 3204775936 RSS bytes
+EXIT ordinary-0007 0 56.022035 s 3204530176 RSS bytes
+BEGIN ordinary-0010
+BEGIN ordinary-0011
+EXIT ordinary-0008 0 56.031366 s 3215982592 RSS bytes
+BEGIN ordinary-0012
+EXIT ordinary-0011 0 21.196524 s 5163794432 RSS bytes
+EXIT ordinary-0010 0 21.196826 s 5157568512 RSS bytes
+EXIT ordinary-0012 0 21.189605 s 5168939008 RSS bytes
+AUDIT PASS 62188e9a6c381e23e884cb7a8f0f2cebe03b7977d85215d31619100cd4029b4e
+== core: further checkers
+KERNEL OK con-ron exit 0 in 17.13 s: clarations and not counted as records of the file) con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul con-ron: accepted 15160 declarations (--verified)
+| Check | Result |
+|---|---|
+| sources | 166 modules, 33534 lines, inventory `c43a9b8d276037de2686b0714fe414568fa3ed0d2718da8c9443b05938844de1` |
+| statement text | 4 official declarations |
+| build | 166 modules from source, 0 replayed, from the recorded log of the build |
+| declarations | 5010 declarations, 3376 of them theorems, axioms within propext, Classical.choice, Quot.sound |
+| statement bridge | 4 official statements elaborated |
+| export and kernels | PASS: leanchecker and Nanoda accepted the same 16245 declarations; export `dd8e81fb51393fa528cc50064ed78f3274449ae9735496a27eac3fd61fefb155` |
+| further checkers | con-ron exit 0, 17.13 s, 2272985088 bytes |
+| module replays | 12 modules, 488.2 s in total |
+| fresh replay | exit 0, 1337.9 s, 4607229952 bytes |
+| complete export | 17935 declarations, 4971 of them from the project, accepted by both kernels; export `4997968c9937bf2e031f2114cc4925abb5798b56322d310544fba5e80241cefc` |
+| altered logs and files | 16 rejections |
+| negative controls | 31 rejections and 33 tests of the validator |
+VERIFICATION OK tier=core mode=full fresh=1 logs=<OUT>
+     1847.34 real      1267.19 user       250.30 sys
+          6098059264  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            16726176  page reclaims
+             5015284  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                  12  signals received
+              357602  voluntary context switches
+            11516007  involuntary context switches
+            65892820  instructions retired
+            50524364  cycles elapsed
+             1868160  peak memory footprint
+END 2026-12-26T23:33:50Z
+exit 0

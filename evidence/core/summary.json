@@ -1,0 +1,489 @@
+{
+  "audit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "closure": 16245,
+    "complete": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "bytes": 154180187,
+      "declarations": 17935,
+      "project_declarations": 4971,
+      "sha256": "4997968c9937bf2e031f2114cc4925abb5798b56322d310544fba5e80241cefc"
+    },
+    "export_bytes": 132501417,
+    "export_sha256": "dd8e81fb51393fa528cc50064ed78f3274449ae9735496a27eac3fd61fefb155",
+    "modules_replayed_alone": 12,
+    "negative_checks": [
+      "accepted then failed",
+      "companion without a checked declaration",
+      "dependence on a compiler companion",
+      "duplicate replay",
+      "empty declaration log",
+      "empty fresh replay",
+      "empty kernel",
+      "empty replay",
+      "forbidden postulate",
+      "incomplete project export",
+      "incomplete replay",
+      "incomplete steps",
+      "incorrect output fingerprint",
+      "invalid export receipt",
+      "mismatched hash",
+      "missing Nanoda print",
+      "missing axiom report",
+      "missing declaration record",
+      "missing target",
+      "no inventory footer",
+      "ordinary for fresh",
+      "permissive plan",
+      "replay missing line terminator",
+      "source Lean.ofReduceBool",
+      "source admit",
+      "source axiom",
+      "source native_decide",
+      "source sorry",
+      "source unsafe",
+      "truncated declaration log",
+      "unexpected process exit",
+      "unexpected replay diagnostic",
+      "wrong Nanoda count"
+    ],
+    "ordinary": {
+      "largest_rss_bytes": 5168939008,
+      "seconds": 488.2
+    },
+    "report_sha256": "62188e9a6c381e23e884cb7a8f0f2cebe03b7977d85215d31619100cd4029b4e",
+    "status": "PASS",
+    "steps": {
+      "changed-kernel": {
+        "exit": 1,
+        "largest_rss_bytes": 1121222656,
+        "seconds": 20.8
+      },
+      "changed-nanoda": {
+        "exit": 101,
+        "largest_rss_bytes": 1382154240,
+        "seconds": 5.4
+      },
+      "complete-export": {
+        "exit": 0,
+        "largest_rss_bytes": 5949587456,
+        "seconds": 8.0
+      },
+      "complete-kernel": {
+        "exit": 0,
+        "largest_rss_bytes": 1122926592,
+        "seconds": 22.2
+      },
+      "complete-nanoda": {
+        "exit": 0,
+        "largest_rss_bytes": 1342750720,
+        "seconds": 9.9
+      },
+      "deny-axiom": {
+        "exit": 1,
+        "largest_rss_bytes": 4079616,
+        "seconds": 0.0
+      },
+      "export": {
+        "exit": 0,
+        "largest_rss_bytes": 5470945280,
+        "seconds": 20.2
+      },
+      "fresh": {
+        "exit": 0,
+        "largest_rss_bytes": 4607229952,
+        "seconds": 1337.9
+      },
+      "inventory": {
+        "exit": 0,
+        "largest_rss_bytes": 6094307328,
+        "seconds": 21.8
+      },
+      "kernel": {
+        "exit": 0,
+        "largest_rss_bytes": 1104822272,
+        "seconds": 22.5
+      },
+      "nanoda": {
+        "exit": 0,
+        "largest_rss_bytes": 1343062016,
+        "seconds": 9.2
+      },
+      "version": {
+        "exit": 0,
+        "largest_rss_bytes": 51937280,
+        "seconds": 0.1
+      }
+    },
+    "targets": 270
+  },
+  "bridge": {
+    "command": "lean -j1 -DwarningAsError=true Bridge.lean",
+    "cpu_seconds": 6.84,
+    "exit": 0,
+    "largest_process_rss_bytes": 5742166016,
+    "log": "bridge.log",
+    "log_sha256": "2f35737963d90380b38da03e0111e58d45e271f0603a9a20d064d16b454632ac",
+    "predicates": [
+      "RaylessOrdinals.HasPathOrIndepSetOfType",
+      "RaylessOrdinals.Official.HasPathOrIndepSetOfType"
+    ],
+    "seconds": 19.64,
+    "source_sha256": "e947761b3f4899098be037a611daabf6443fb00543c0c63a1709414c8c25e253",
+    "statements": [
+      "at_omega",
+      "erdos_hajnal_milner_1970",
+      "erdos_601.variants.universal.refuted_under_ch",
+      "omega_1_omega_plus_2.refuted_under_ch"
+    ]
+  },
+  "build": {
+    "from_recorded_log": true,
+    "log_sha256": "eb0b68871fc80d922fe4c6043b3886535bb92cc5be6c1b59fb63fbbe33430861",
+    "modules_built": 166,
+    "modules_replayed": 0,
+    "total_lake_jobs": 18588,
+    "warnings": {
+      "module-system": 14,
+      "unused-section-variable": 52,
+      "unused-simp-argument": 7,
+      "unused-variable": 30
+    }
+  },
+  "controls": {
+    "controls": [
+      {
+        "control": "altered conclusion",
+        "detail": "Type mismatch negative_of_ch has type 2 ^ ℵ₀ = ℵ_ 1 → ¬HasPathOrIndepSetOfType ((ℵ_ 1).ord ^ (ω + 2)) but is expected to have type 2 ^ ℵ₀ = ℵ_ 1 → ¬HasPathOrIndepSetOfType ((ℵ_ 1).ord ^ (ω + 1))",
+        "rejected_because": "(?i)type mismatch"
+      },
+      {
+        "control": "dropped hypothesis",
+        "detail": "Type mismatch negative_of_ch has type 2 ^ ℵ₀ = ℵ_ 1 → ¬HasPathOrIndepSetOfType ((ℵ_ 1).ord ^ (ω + 2)) but is expected to have type ¬HasPathOrIndepSetOfType ((ℵ_ 1).ord ^ (ω + 2))",
+        "rejected_because": "(?i)type mismatch"
+      },
+      {
+        "control": "swapped quantifier",
+        "detail": "Type mismatch h has type Free x✝ but is expected to have type ∃ z, ∀ (T : List (Ix x✝) → Set (Ix x✝)), (∀ (s : List (Ix x✝)), (T s).Countable) → StrictMono z ∧ ∀ (n : ℕ) (s : List (Ix x✝)), (∀ x ∈ s, ∃ m, n < m ∧ x = z m) → z n ∉ T s",
+        "rejected_because": "(?i)type mismatch"
+      },
+      {
+        "control": "uncountable hypothesis removed",
+        "detail": "Application type mismatch: The argument k has type ¬Free θ✝ but is expected to have type 2 ^ ?m.15 = Order.succ ?m.15 in the application free_of_universal all ?m.16 k",
+        "rejected_because": "(?i)mismatch|function expected"
+      },
+      {
+        "control": "negation removed",
+        "detail": "Type mismatch classification a b c d e f g has type ¬HasPathOrIndepSetOfType (κ✝.ord ^ x✝¹ * x✝) ↔ Obstruction κ✝ x✝¹ but is expected to have type HasPathOrIndepSetOfType (κ✝.ord ^ x✝¹ * x✝) ↔ Obstruction κ✝ x✝¹",
+        "rejected_because": "(?i)type mismatch"
+      },
+      {
+        "control": "wrong argument",
+        "detail": "Application type mismatch: The last h argument has type ℵ₀ < θ✝ but is expected to have type 2 ^ θ✝ = Order.succ θ✝ in the application free_of_universal all h h",
+        "rejected_because": "Application type mismatch: The (last|argument)"
+      },
+      {
+        "control": "internal track: sentence negated",
+        "detail": "Type mismatch equiconsistency_UNI_ERD has type Consistent (ZFC ∪ {ERD}) ↔ Consistent (ZFC ∪ {UNI}) but is expected to have type Consistent (ZFC ∪ {ERD}) ↔ Consistent (ZFC ∪ {neg UNI})",
+        "rejected_because": "(?i)type mismatch"
+      },
+      {
+        "control": "internal track: hypothesis removed",
+        "detail": "Type mismatch Interna.relative_consistency has type Consistent (ZFC ∪ {ERD}) → Consistent (ZFC ∪ {UNI}) but is expected to have type Consistent (ZFC ∪ {UNI})",
+        "rejected_because": "(?i)type mismatch"
+      },
+      {
+        "control": "internal track: consistency of ZFC removed",
+        "detail": "Type mismatch consistent_not_UNI has type Consistent ZFC → Consistent (ZFC ∪ {neg UNI}) but is expected to have type Consistent (ZFC ∪ {neg UNI})",
+        "rejected_because": "(?i)type mismatch"
+      },
+      {
+        "control": "internal track: sentences exchanged",
+        "detail": "Type mismatch Fidelidad.realize_UNI_iff has type Realize (fun x y => x ∈ y) Fin.elim0 UNI ↔ RaylessOrdinals.Universal but is expected to have type Realize (fun x y => x ∈ y) Fin.elim0 ERD ↔ RaylessOrdinals.Universal",
+        "rejected_because": "(?i)type mismatch"
+      },
+      {
+        "control": "internal track: wrong argument",
+        "detail": "Application type mismatch: The argument k has type Consistent ZFC but is expected to have type Consistent (ZFC ∪ {ERD}) in the application Interna.relative_consistency k",
+        "rejected_because": "Application type mismatch: The (last|argument)"
+      },
+      {
+        "control": "independence: sentence negated",
+        "detail": "Type mismatch not_proves_UNI has type ¬Proves ZFC UNI but is expected to have type ¬Proves ZFC (neg UNI)",
+        "rejected_because": "(?i)type mismatch"
+      },
+      {
+        "control": "independence: hypothesis removed",
+        "detail": "Type mismatch not_refutes_UNI has type Consistent (ZFC ∪ {ERD}) → ¬Proves ZFC (neg UNI) but is expected to have type ¬Proves ZFC (neg UNI)",
+        "rejected_because": "(?i)type mismatch"
+      },
+      {
+        "control": "independence: negation removed",
+        "detail": "Type mismatch not_refutes_UNI_iff has type ¬Proves ZFC (neg UNI) ↔ Consistent (ZFC ∪ {ERD}) but is expected to have type Proves ZFC (neg UNI) ↔ Consistent (ZFC ∪ {ERD})",
+        "rejected_because": "(?i)type mismatch"
+      },
+      {
+        "control": "independence: hypothesis weakened",
+        "detail": "Type mismatch consistent_UNI_of_erdosRelation has type RaylessOrdinals.ErdosRelation ?m.6 → Consistent (ZFC ∪ {UNI}) but is expected to have type RaylessOrdinals.Free θ✝ → Consistent (ZFC ∪ {UNI}) the following variables have been introduced by the implicit lambda feature θ✝ : Cardinal.{u} you can d",
+        "rejected_because": "(?i)type mismatch"
+      },
+      {
+        "control": "altered bound in the source",
+        "detail": "RaylessOrdinals/Main.lean:292:2: error: Type mismatch: The rewritten hypothesis h has type ¬HasPathOrIndepSetOfType ((ℵ_ 1).ord ^ (ω + 2)) but is expected to have type ¬HasPathOrIndepSetOfType ((ℵ_ 1).ord ^ (ω + 1))",
+        "rejected_because": "(?i)type mismatch"
+      },
+      {
+        "control": "hypothesis dropped in the source",
+        "detail": "RaylessOrdinals/Main.lean:307:22: error(lean.unknownIdentifier): Unknown identifier `hU`",
+        "rejected_because": "Unknown identifier `hU`"
+      },
+      {
+        "control": "exchanged quantifiers in a definition",
+        "detail": "RaylessOrdinals/NoRank.lean:234:27: error: Function expected at h but this term has type Free θ Note: Expected a function because this term is being applied to the argument T RaylessOrdinals/NoRank.lean:234:9: error: Tactic `rcases` failed: `x✝ : ?m.304` is not an inductive datatype",
+        "rejected_because": "(?i)mismatch|function expected"
+      },
+      {
+        "control": "sentence altered",
+        "detail": "Interna/Sentencias.lean:203:13: error: Type mismatch h (↑(Classical.indefiniteDescription (fun w => ∀ (x : N), x ε w ↔ ∀ (w' : N), IsInd w' → x ε w') omega_ex)) rfl has type ∀ (x : N), Realize SetModel.E (Fin.snoc (Fin.snoc Fin.elim0 ↑(Classical.indefiniteDescription (fun w => ∀ (x : N), x ε w ↔ ∀ (",
+        "rejected_because": "error"
+      },
+      {
+        "control": "sorry, source screen",
+        "detail": "forbidden source token Erdos601:14 sorry",
+        "rejected_because": "forbidden source token .* sorry"
+      },
+      {
+        "control": "sorry, axiom audit",
+        "detail": "<COPY>/Audited.lean:26:0: error: axiom sorryAx is not permitted, used by auditControl in Erdos601",
+        "rejected_because": "axiom sorryAx is not permitted, used by auditControl"
+      },
+      {
+        "control": "extra axiom, source screen",
+        "detail": "forbidden source token Erdos601:14 axiom",
+        "rejected_because": "forbidden source token .* axiom"
+      },
+      {
+        "control": "extra axiom, axiom audit",
+        "detail": "<COPY>/Audited.lean:26:0: error: axiom declared in the project: auditControl in Erdos601",
+        "rejected_because": "axiom declared in the project: auditControl"
+      },
+      {
+        "control": "native_decide, source screen",
+        "detail": "forbidden source token Erdos601:14 native_decide",
+        "rejected_because": "forbidden source token .* native_decide"
+      },
+      {
+        "control": "native_decide, axiom audit",
+        "detail": "<COPY>/Audited.lean:26:0: error: axiom auditControl._native.native_decide.ax_1_1 is not permitted, used by auditControl in Erdos601",
+        "rejected_because": "(axiom .* is not permitted, used by|axiom declared in the project).*auditControl"
+      },
+      {
+        "control": "missing declaration not_universal_of_ch",
+        "detail": "missing headline theorem ['RaylessOrdinals.Official.not_universal_of_ch']",
+        "rejected_because": "missing headline theorem"
+      },
+      {
+        "control": "missing declaration equiconsistency_UNI_ERD",
+        "detail": "missing headline theorem ['Interna.equiconsistency_UNI_ERD']",
+        "rejected_because": "missing headline theorem"
+      },
+      {
+        "control": "altered dependency hash",
+        "detail": "dependency revision differs from the pin: batteries",
+        "rejected_because": "dependency revision differs from the pin: batteries"
+      },
+      {
+        "control": "truncated export",
+        "detail": "truncated export line",
+        "rejected_because": "truncated export line"
+      },
+      {
+        "control": "truncated export, leanchecker",
+        "detail": "uncaught exception: Invalid JSON: offset 81: unexpected end of input",
+        "rejected_because": "exit 1"
+      },
+      {
+        "control": "export without its last declaration",
+        "detail": "missing theorem RaylessOrdinals.universal_of_free_of_cohenMA",
+        "rejected_because": "missing theorem"
+      }
+    ],
+    "export_tested": true,
+    "rejections": 31
+  },
+  "declarations": {
+    "axiom_sets": {
+      "Classical.choice": 6,
+      "Classical.choice, Quot.sound, propext": 3311,
+      "Quot.sound": 12,
+      "Quot.sound, propext": 539,
+      "none": 885,
+      "propext": 257
+    },
+    "command": "lean -j1 -DwarningAsError=true Declarations.lean",
+    "cpu_seconds": 14.07,
+    "declarations": 5010,
+    "distinct_names": 5007,
+    "exit": 0,
+    "kinds": {
+      "compiler": 36,
+      "constructor": 145,
+      "def": 1311,
+      "inductive": 71,
+      "recursor": 71,
+      "theorem": 3376
+    },
+    "largest_process_rss_bytes": 4776296448,
+    "log": "declarations.log",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "seconds": 57.21,
+    "table_sha256": "2bd17f7620981081aa4432deecb2c93d7333649e6654c84711600fe48386264a"
+  },
+  "kernels": [
+    {
+      "command": "con-ron --jobs=1 proof.ndjson",
+      "cpu_seconds": 17.02,
+      "exit": 0,
+      "export_sha256": "dd8e81fb51393fa528cc50064ed78f3274449ae9735496a27eac3fd61fefb155",
+      "largest_process_rss_bytes": 2272985088,
+      "log": "con-ron.log",
+      "log_sha256": "1706ecb7ad85bea3ac4ed7dbae433bf2261ad519f804cb554e92adf9f5f22431",
+      "seconds": 17.13,
+      "tool_sha256": "7465bff67f9fdb1313bae4ad3cd32a876b8271bd09143e28c78ed452649fa6b3"
+    }
+  ],
+  "sources": {
+    "distributed_files": 187,
+    "inventory_sha256": "c43a9b8d276037de2686b0714fe414568fa3ed0d2718da8c9443b05938844de1",
+    "lines": 33534,
+    "modules": 166,
+    "packages": {
+      "Cli": "50810f72af7618bee62fe9800dc26e806c188703",
+      "LeanSearchClient": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+      "Qq": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+      "aesop": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+      "batteries": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "importGraph": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+      "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "plausible": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+      "proofwidgets": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+    }
+  },
+  "statement": [
+    {
+      "declaration": "def HasPathOrIndepSetOfType",
+      "file": "RaylessOrdinals/Basic.lean",
+      "normalized_sha256": "19563ccdd2d6acd4c6130c49663ebe7b884698a9e968425b1743b174c90453f7"
+    },
+    {
+      "declaration": "def HasPathOrIndepSetOfType",
+      "file": "RaylessOrdinals/OfficialStatement.lean",
+      "normalized_sha256": "19563ccdd2d6acd4c6130c49663ebe7b884698a9e968425b1743b174c90453f7"
+    },
+    {
+      "declaration": "theorem erdos_hajnal_milner_1970 :",
+      "file": "RaylessOrdinals/OfficialStatement.lean",
+      "normalized_sha256": "18d08fd10775039f11ba8e955c008e66f59972b03abf1fabe43c201cb449d7ea"
+    },
+    {
+      "declaration": "theorem at_omega :",
+      "file": "RaylessOrdinals/OfficialStatement.lean",
+      "normalized_sha256": "b1343fc136b5873fc7a058e441cc7e11d41315cb35643cdc51486afb42aacd0c"
+    }
+  ],
+  "tamper": {
+    "build_log": true,
+    "controls": [
+      {
+        "control": "empty build log",
+        "detail": "incomplete build log",
+        "rejected_because": "incomplete build log"
+      },
+      {
+        "control": "truncated build log",
+        "detail": "incomplete build log",
+        "rejected_because": "incomplete build log"
+      },
+      {
+        "control": "build log without one module",
+        "detail": "modules built from source: missing 1 ['Erdos601'] extra 0 []",
+        "rejected_because": "modules built from source"
+      },
+      {
+        "control": "build log with a module not built",
+        "detail": "a project module was not built from source",
+        "rejected_because": "a project module was not built from source"
+      },
+      {
+        "control": "build log with an error",
+        "detail": "error in the build log",
+        "rejected_because": "error in the build log"
+      },
+      {
+        "control": "build log with an unknown warning",
+        "detail": "unexpected warning: ['control']",
+        "rejected_because": "unexpected warning"
+      },
+      {
+        "control": "empty declaration table",
+        "detail": "empty or incomplete declaration table",
+        "rejected_because": "empty or incomplete declaration table"
+      },
+      {
+        "control": "truncated declaration table",
+        "detail": "empty or incomplete declaration table",
+        "rejected_because": "empty or incomplete declaration table"
+      },
+      {
+        "control": "declaration table cut within a line",
+        "detail": "empty or incomplete declaration table",
+        "rejected_because": "empty or incomplete declaration table"
+      },
+      {
+        "control": "declaration table without a headline theorem",
+        "detail": "missing headline theorem ['Interna.Equiconsistencia.consistent_of_L']",
+        "rejected_because": "missing headline theorem"
+      },
+      {
+        "control": "declaration table with another axiom",
+        "detail": "axiom not permitted, used by Interna.Equiconsistencia.consistent_of_L",
+        "rejected_because": "axiom not permitted"
+      },
+      {
+        "control": "declaration audit with a message",
+        "detail": "unexpected output of the declaration audit",
+        "rejected_because": "unexpected output"
+      },
+      {
+        "control": "altered byte in a distributed file",
+        "detail": "== core: sources REJECTED SHA-256 mismatch: lean/RaylessOrdinals/Main.lean",
+        "rejected_because": "SHA-256 mismatch: lean/RaylessOrdinals/Main\\.lean"
+      },
+      {
+        "control": "altered line of SHA256SUMS",
+        "detail": "== core: sources REJECTED SHA-256 mismatch: .github/workflows/lean.yml",
+        "rejected_because": "SHA-256 mismatch: "
+      },
+      {
+        "control": "missing file",
+        "detail": "== core: sources REJECTED SHA256SUMS: missing ['lean/RaylessOrdinals/Main.lean'] extra []",
+        "rejected_because": "SHA256SUMS: missing \\['lean/RaylessOrdinals/Main\\.lean"
+      },
+      {
+        "control": "extra file",
+        "detail": "== core: sources REJECTED SHA256SUMS: missing [] extra ['control.txt']",
+        "rejected_because": "extra \\['control.txt'\\]"
+      }
+    ],
+    "declaration_table": true,
+    "rejections": 16
+  }
+}

@@ -1,0 +1,82 @@
+\section{Normal orders and finite sums}\label{sec:orders}
+
+\subsection{Conventions}
+
+Cardinals are identified with initial ordinals. Sums, products and powers of ordinals are ordinal operations. The only cardinal
+powers are \(2^\theta\), \(\theta^{\aleph_0}\), \(\lambda^{<\lambda}\) and those for which this is said explicitly. In particular
+\(\lambda^e\) with an ordinal variable \(e\) is an ordinal power. The order type of a set \(X\) of ordinals is \(\otp X\). If
+\(\otp J=\omega^\delta\), a subset of \(J\) is \emph{full} in \(J\) if it also has type \(\omega^\delta\).
+A \emph{ray}, or infinite path, is an infinite sequence \((v_n)_{n<\omega}\) of distinct vertices in which consecutive vertices are adjacent, and a graph is \emph{rayless}
+if it has no ray. We use the following elementary facts.
+\begin{enumerate}[label=(F\arabic*)]
+\item\label{F1} If a set of type \(\omega^\delta\) is a finite union of subsets, one of these is full.
+\item\label{F2} \(\omega^\kappa=\kappa\) for every uncountable cardinal \(\kappa\). Hence \(\kappa^\eta=\omega^{\kappa\eta}\).
+\item\label{F3} Let \(X\) be divided into consecutive pieces \(X_\xi\), \(\xi<\beta\), and let \(\otp X_\xi\ge\tau\) for all
+\(\xi\in Y\). Then \(\otp X\ge\tau\cdot\otp Y\).
+\item\label{F5} Let \(\lambda\) be regular uncountable. If \(X\) is divided into fewer than \(\lambda\) consecutive pieces of type
+\(<\lambda^{c+1}\), then \(\otp X<\lambda^{c+1}\). If it is divided into \(\lambda\) consecutive pieces of type
+\(<\lambda^{c+1}\), in order type \(\lambda\), then \(\otp X\le\lambda^{c+1}\).
+\end{enumerate}
+For \ref{F5}, an ordinal below \(\lambda^{c+1}\) is at most \(\lambda^c\gamma\) for some \(\gamma<\lambda\). A bound
+\(\lambda^c\gamma\) common to all the pieces gives \(\otp X\le\lambda^c\cdot\gamma\cdot\beta\), where \(\beta<\lambda\) is the
+type of the set of pieces. The second statement follows by looking at proper initial segments.
+
+\subsection{Normal orders}
+
+\begin{definition}\label{def:normal}
+Let \(\Gamma\) be a graph on \(V\). A \emph{normal order} of \(\Gamma\) is a strict partial order \(\prec\) on \(V\) such that
+\begin{enumerate}[label=(\roman*)]
+\item for every \(v\) the set \(v{\downarrow}=\{u:u\prec v\}\) is finite and linearly ordered by \(\prec\),
+\item adjacent vertices are \(\prec\)-comparable,
+\item there is no infinite sequence \(v_0\prec v_1\prec\cdots\).
+\end{enumerate}
+\end{definition}
+By (ii) every \(\prec\)-antichain is an independent set of \(\Gamma\). Normal orders of rayless graphs go back to the
+normal spanning trees of Jung \cite{Jung1969}. We include the short proof.
+
+\begin{lem}\label{lem:normal}
+Every rayless graph has a normal order. If \(\prec\) is a normal order of some graph, then the comparability
+graph of \(\prec\) is rayless.
+\end{lem}
+\begin{proof}
+Fix a well-order of \(V\). Given \(x\in V\), let \(C_0\) be the component of \(x\) in \(\Gamma\) and \(v_0=\min C_0\). If
+\(v_k\ne x\), let \(C_{k+1}\) be the component of \(x\) in the graph induced on \(C_k\setminus\{v_k\}\) and let \(v_{k+1}\) be the least element of
+\(C_{k+1}\) adjacent to \(v_k\). It exists since \(C_k\) is connected. If this never stopped, \(v_0,v_1,\dots\)
+would be a ray. So \(v_n=x\) for some \(n\), and we put \(x{\downarrow}=\{v_0,\dots,v_{n-1}\}\). The construction
+for \(v_k\) is the one for \(x\) stopped at step \(k\). This gives (i) and transitivity. If \(x,y\) are
+adjacent, then they lie in the same component as long as neither has been chosen, so the two constructions agree up to the point at which one
+of \(x,y\) is chosen. This gives (ii). Along an infinite \(\prec\)-increasing sequence the constructions extend one another, and their union is a ray.
+This gives (iii).
+
+For the last statement let \((x_n)\) be a ray in the comparability graph and write \(d(v)=|v{\downarrow}|\). Comparable distinct
+vertices have different values of \(d\). Choose \(k\) with \(d(x_k)\) minimal. Then \(x_k\prec x_n\) for every \(n>k\): this is clear for
+\(n=k+1\). If \(x_k\prec x_n\) and \(x_n\prec x_{n+1}\), use transitivity. If \(x_k\prec x_n\) and
+\(x_{n+1}\prec x_n\), then \(x_k\) and \(x_{n+1}\) are distinct elements of \(x_n{\downarrow}\), so they are comparable, and
+\(d(x_k)\le d(x_{n+1})\) gives \(x_k\prec x_{n+1}\). Repeating the choice of \(k\) in the tail after \(x_k\), and so on, we
+obtain an infinite \(\prec\)-increasing sequence, contradicting (iii).
+\end{proof}
+
+The following reduction is due to Larson \cite{Larson1990}, according to the review of that paper in zbMATH (Zbl 0703.03029). We include a proof.
+
+\begin{lem}\label{lem:sums}
+Let \(\alpha=\omega^{\delta_1}+\dots+\omega^{\delta_m}\) with \(\delta_1\ge\dots\ge\delta_m>0\) be a nonzero limit ordinal in Cantor normal
+form. Then \(P(\alpha)\) holds if and only if \(P(\omega^{\delta_k})\) holds for every \(k\).
+\end{lem}
+\begin{proof}
+Assume that every \(P(\omega^{\delta_k})\) holds. Let \(\Gamma\) be a rayless graph on \(\alpha\) with a normal order \(\prec\), and split
+\(\alpha\) into consecutive intervals \(V_k\) of type \(\omega^{\delta_k}\). By Lemma~\ref{lem:normal} and the
+hypothesis applied to the comparability graph, \(V_k\) contains an antichain \(A_k\) of type \(\omega^{\delta_k}\). We show that for \(k\ne l\) there are full subsets
+\(A'\) of \(A=A_k\) and \(B'\) of \(B=A_l\) such that \(A'\cup B'\) is an antichain. Treating the pairs \(\{k,l\}\) one after the other, and replacing \(A_k,A_l\) by \(A',B'\) each time, we
+obtain an antichain that meets each \(V_k\) in a set of type \(\omega^{\delta_k}\).
+
+Let \(B_1\) be the set of the elements of \(B\) that have an element of \(A\) below them, and define \(A_1\subseteq A\) in the same way with respect to \(B\). If \(A\setminus A_1\) and
+\(B\setminus B_1\) are both full, take these sets. Otherwise we may assume by \ref{F1} and symmetry that \(B_1\) is full in \(B\). For \(b\in B_1\) there is exactly one \(a_b\in A\) with
+\(a_b\prec b\), because \(b{\downarrow}\) is linearly ordered and \(A\) is an antichain. Divide \(A\) into two disjoint full subsets, which is possible since \(A\) is a sum of
+consecutive blocks of type \(\omega\). By \ref{F1} one of them, say \(A'\), is such that \(B'=\{b\in B_1:a_b\notin A'\}\) is full. No element of \(A'\) is below an element of \(B'\). If \(b\prec a\) with
+\(b\in B'\) and \(a\in A'\), then \(a_b\prec a\), which is impossible in the antichain \(A\).
+
+Conversely let \(P(\alpha)\) hold and fix \(k\). Write \(\alpha=\sigma+\omega^{\delta_k}+\tau\), where \(\sigma\) and \(\tau\) are the
+sums of the terms before and after. Then \(\tau<\omega^{\delta_k}\cdot\omega\), and hence \(\mu+\tau<\omega^{\delta_k}+\tau\) for every \(\mu<\omega^{\delta_k}\). Given a rayless graph on the interval that corresponds to
+\(\omega^{\delta_k}\), add no other edges. The resulting graph on \(\alpha\) is rayless, so it has an
+independent set \(B\) of type \(\alpha\). If the trace of \(B\) on the interval had type \(\mu<\omega^{\delta_k}\), the type of \(B\) would be at most \(\sigma+\mu+\tau<\alpha\). So the trace has type \(\omega^{\delta_k}\).
+\end{proof}

@@ -1,0 +1,52 @@
+ORIGIN AND LICENCES OF THE CONTENTS
+
+1. Licence of this distribution
+
+Copyright 2026 Juan Rusakiewicz Serna for the paper, the documents, the scripts and the Lean files that
+are not named in sections 2 and 3. No licence is granted for this material at present. The files named in
+sections 2 and 3 are works of third parties or repeat parts of them, under the licences given there.
+
+2. Formal Conjectures (Google LLC and contributors), Apache License 2.0
+
+Source: https://github.com/google-deepmind/formal-conjectures
+Commit: d3dbc6f0a6e87ee69238d653b045db30ca5a6c63
+
+  lean/spec/601.lean.txt   unmodified copy of FormalConjectures/ErdosProblems/601.lean
+  lean/spec/LICENSE        its licence
+  lean/spec/AUTHORS        its list of contributors
+
+These files repeat the predicate HasPathOrIndepSetOfType or statements from that file.
+checks/certify.py compares their text with the copy above.
+
+  lean/RaylessOrdinals/Basic.lean
+  lean/RaylessOrdinals/OfficialStatement.lean
+
+3. PartitionConsistency library (openai/math), Apache License 2.0
+
+Source: https://github.com/openai/math, directory lean/
+Commit: d8a83e95f2784780115951f4e26343f0de305676
+
+The six files under lean/OAI/ are unchanged copies. The licence is in licenses/openai-math/LICENSE.
+
+4. Framework of the formalization of Erdős Problem 1176
+
+The files under lean/Puente/, lean/Positiva/ and lean/Erdos1176/ are unchanged copies from the
+earlier formalization of Problem 1176 by the author of this distribution. They build on the
+library named in section 3.
+
+Source: https://github.com/jrusakie/erdos-1176, directory lean/
+Commit: aebbeadb3e40f85d37f23c5462c4382b608ce089
+Section 1 applies to these files.
+
+Three files of lean/Interna/ contain declarations copied from the same repository.
+
+  lean/Interna/FidelidadAux.lean   from "om" to "exists_fun", and "mk_toZFSet", from Erdos1176/Proof/Reading.lean
+  lean/Interna/Fidelidad.lean      "zpair_cases" and "zpair_comm", from Erdos1176/Proof/Bridge.lean
+  lean/Interna/SentenciasAux.lean  "upair_symm", "map_fn" and "fn_map", from Positiva/LecturaPos.lean
+                                   (there "upair_symm", "isMap_fn" and "exists_isMap")
+
+5. Dependencies obtained by Lake, not distributed here
+
+Mathlib, Batteries, Aesop, Qq, ProofWidgets, Plausible, LeanSearchClient, importGraph and Cli, at
+the commits in checks/pins.json. Each has its own licence in its repository. Lean 4.36.0 supplies
+lean, lake, leanchecker, leanexport, nanoda_bin and con-ron.

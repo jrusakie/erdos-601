@@ -1,0 +1,315 @@
+{
+ "project": "lean",
+ "library": [
+  "RaylessOrdinals",
+  "OAI",
+  "Puente",
+  "Positiva",
+  "Erdos1176",
+  "Interna",
+  "Erdos601"
+ ],
+ "root": "Erdos601",
+ "fresh": true,
+ "allowed_warnings": [
+  "module-system",
+  "unused-variable",
+  "unused-section-variable",
+  "unused-simp-argument"
+ ],
+ "headline_modules": [
+  "RaylessOrdinals.Main",
+  "RaylessOrdinals.Successor",
+  "RaylessOrdinals.Threshold",
+  "RaylessOrdinals.Thinning",
+  "RaylessOrdinals.Singular",
+  "RaylessOrdinals.Complete",
+  "RaylessOrdinals.FreeSequences",
+  "RaylessOrdinals.Erdos",
+  "RaylessOrdinals.NoRank",
+  "RaylessOrdinals.Jump",
+  "RaylessOrdinals.Criterion",
+  "RaylessOrdinals.Graph",
+  "RaylessOrdinals.Descent",
+  "RaylessOrdinals.Ascent",
+  "RaylessOrdinals.Cohen",
+  "RaylessOrdinals.Sums",
+  "RaylessOrdinals.Forest",
+  "RaylessOrdinals.Antichains",
+  "RaylessOrdinals.OfficialStatement",
+  "Interna.Fuerza",
+  "Interna.Fidelidad",
+  "Interna.Final",
+  "Interna.Equiconsistencia",
+  "Interna.Independencia"
+ ],
+ "extra_targets": [
+  "Interna.realize_ERD",
+  "Interna.realize_UNI",
+  "RaylessOrdinals.Free.aleph0_lt",
+  "RaylessOrdinals.RankGE.comp",
+  "RaylessOrdinals.RankGE.const_of_card_le",
+  "RaylessOrdinals.RankGE.const_of_countable",
+  "RaylessOrdinals.RankGE.const_succ",
+  "RaylessOrdinals.RankGE.exists_comp",
+  "RaylessOrdinals.RankGE.finite",
+  "RaylessOrdinals.RankGE.mono",
+  "RaylessOrdinals.RankGE.of_finite_fibers",
+  "RaylessOrdinals.card_ord_opow_le",
+  "RaylessOrdinals.exists_not_rankGE",
+  "RaylessOrdinals.exists_unbounded_below",
+  "RaylessOrdinals.isSuccLimit_ord_opow",
+  "RaylessOrdinals.le_rankOf_const",
+  "RaylessOrdinals.no_descending_seq",
+  "RaylessOrdinals.not_rankGE_nat",
+  "RaylessOrdinals.omega0_opow_lt_ord",
+  "RaylessOrdinals.omega0_opow_ord",
+  "RaylessOrdinals.ord_opow",
+  "RaylessOrdinals.rankGE_iff",
+  "RaylessOrdinals.rankGE_iff_le_rankOf",
+  "RaylessOrdinals.succ_power_le"
+ ],
+ "statement": {
+  "textual": [
+   {
+    "official": "def HasPathOrIndepSetOfType",
+    "file": "RaylessOrdinals/Basic.lean"
+   },
+   {
+    "official": "def HasPathOrIndepSetOfType",
+    "file": "RaylessOrdinals/OfficialStatement.lean"
+   },
+   {
+    "official": "theorem erdos_hajnal_milner_1970 :",
+    "file": "RaylessOrdinals/OfficialStatement.lean"
+   },
+   {
+    "official": "theorem at_omega :",
+    "file": "RaylessOrdinals/OfficialStatement.lean"
+   }
+  ],
+  "lean": {
+   "predicates": [
+    "RaylessOrdinals.HasPathOrIndepSetOfType",
+    "RaylessOrdinals.Official.HasPathOrIndepSetOfType"
+   ],
+   "universe_zero": [
+    "omega_1_omega_plus_2"
+   ],
+   "theorems": {
+    "at_omega": "RaylessOrdinals.Official.at_omega",
+    "erdos_hajnal_milner_1970": "RaylessOrdinals.Official.erdos_hajnal_milner_1970"
+   },
+   "refuted_under_ch": {
+    "erdos_601.variants.universal": "RaylessOrdinals.Official.not_universal_of_ch",
+    "omega_1_omega_plus_2": "RaylessOrdinals.Official.not_omega_1_omega_plus_2_of_ch"
+   }
+  }
+ },
+ "mutations": [
+  {
+   "name": "altered bound in the source",
+   "file": "RaylessOrdinals/Main.lean",
+   "old": "/-- Under the continuum hypothesis `P(ω₁ ^ (ω + 2))` fails. -/\ntheorem negative_of_ch (hCH : 2 ^ (ℵ₀ : Cardinal.{u}) = ℵ₁) :\n    ¬ HasPathOrIndepSetOfType ((ℵ₁ : Cardinal.{u}).ord ^ (ω + 2)) := by",
+   "new": "theorem negative_of_ch (hCH : 2 ^ (ℵ₀ : Cardinal.{u}) = ℵ₁) :\n    ¬ HasPathOrIndepSetOfType ((ℵ₁ : Cardinal.{u}).ord ^ (ω + 1)) := by",
+   "expect": "(?i)type mismatch"
+  },
+  {
+   "name": "hypothesis dropped in the source",
+   "file": "RaylessOrdinals/Main.lean",
+   "old": "theorem not_ch_of_universal (hU : Universal.{u}) : 2 ^ (ℵ₀ : Cardinal.{u}) ≠ ℵ₁ := fun hCH =>",
+   "new": "theorem not_ch_of_universal : 2 ^ (ℵ₀ : Cardinal.{u}) ≠ ℵ₁ := fun hCH =>",
+   "expect": "Unknown identifier `hU`"
+  },
+  {
+   "name": "exchanged quantifiers in a definition",
+   "file": "RaylessOrdinals/Basic.lean",
+   "old": "  ∀ T : List (Ix θ) → Set (Ix θ), (∀ s, (T s).Countable) →\n    ∃ z : ℕ → Ix θ, StrictMono z ∧",
+   "new": "  ∃ z : ℕ → Ix θ, ∀ T : List (Ix θ) → Set (Ix θ), (∀ s, (T s).Countable) → StrictMono z ∧",
+   "expect": "(?i)mismatch|function expected",
+   "consumer": "RaylessOrdinals/NoRank.lean"
+  },
+  {
+   "name": "sentence altered",
+   "file": "Interna/Sentencias.lean",
+   "old": "  .all ((isOmega 0).imp (.all ((limitOrdinal 1).imp (.all\n",
+   "new": "  .all ((isOmega 0).imp (.all ((ordinal 1).imp (.all\n",
+   "expect": "error",
+   "expect_in": [
+    "rd_UNI",
+    "realize_UNI"
+   ]
+  }
+ ],
+ "restated": [
+  {
+   "name": "altered conclusion",
+   "original": "2 ^ (ℵ₀ : Cardinal.{u}) = ℵ₁ → ¬ HasPathOrIndepSetOfType ((ℵ₁ : Cardinal.{u}).ord ^ (ω + 2))",
+   "altered": "2 ^ (ℵ₀ : Cardinal.{u}) = ℵ₁ → ¬ HasPathOrIndepSetOfType ((ℵ₁ : Cardinal.{u}).ord ^ (ω + 1))",
+   "term": "RaylessOrdinals.negative_of_ch",
+   "expect": "(?i)type mismatch",
+   "open": "Set Ordinal Cardinal RaylessOrdinals"
+  },
+  {
+   "name": "dropped hypothesis",
+   "original": "2 ^ (ℵ₀ : Cardinal.{u}) = ℵ₁ → ¬ HasPathOrIndepSetOfType ((ℵ₁ : Cardinal.{u}).ord ^ (ω + 2))",
+   "altered": "¬ HasPathOrIndepSetOfType ((ℵ₁ : Cardinal.{u}).ord ^ (ω + 2))",
+   "term": "RaylessOrdinals.negative_of_ch",
+   "expect": "(?i)type mismatch",
+   "open": "Set Ordinal Cardinal RaylessOrdinals"
+  },
+  {
+   "name": "swapped quantifier",
+   "original": "∀ θ : Cardinal.{u}, Free θ → ∀ T : List (Ix θ) → Set (Ix θ), (∀ s, (T s).Countable) → ∃ z : ℕ → Ix θ, StrictMono z ∧ ∀ (n : ℕ) (s : List (Ix θ)), (∀ x ∈ s, ∃ m, n < m ∧ x = z m) → z n ∉ T s",
+   "altered": "∀ θ : Cardinal.{u}, Free θ → ∃ z : ℕ → Ix θ, ∀ T : List (Ix θ) → Set (Ix θ), (∀ s, (T s).Countable) → StrictMono z ∧ ∀ (n : ℕ) (s : List (Ix θ)), (∀ x ∈ s, ∃ m, n < m ∧ x = z m) → z n ∉ T s",
+   "term": "fun _ h => h",
+   "expect": "(?i)type mismatch",
+   "open": "Set Ordinal Cardinal RaylessOrdinals"
+  },
+  {
+   "name": "uncountable hypothesis removed",
+   "original": "∀ {θ : Cardinal.{u}}, ℵ₀ < θ → 2 ^ θ = Order.succ θ → ¬ Free θ → ¬ Universal.{u}",
+   "altered": "∀ {θ : Cardinal.{u}}, 2 ^ θ = Order.succ θ → ¬ Free θ → ¬ Universal.{u}",
+   "term": "fun h k n all => n (RaylessOrdinals.free_of_universal all h k)",
+   "expect": "(?i)mismatch|function expected",
+   "open": "Set Ordinal Cardinal RaylessOrdinals"
+  },
+  {
+   "name": "negation removed",
+   "original": "∀ {κ : Cardinal.{u}}, κ.IsRegular → ℵ₀ < κ → (∀ x : Cardinal.{u}, x < κ → κ ^ x ≤ κ) → ∀ {e q : Ordinal.{u}}, ω ≤ e → e.card ≤ κ → 0 < q → q < κ.ord → (¬ HasPathOrIndepSetOfType (κ.ord ^ e * q) ↔ Obstruction κ e)",
+   "altered": "∀ {κ : Cardinal.{u}}, κ.IsRegular → ℵ₀ < κ → (∀ x : Cardinal.{u}, x < κ → κ ^ x ≤ κ) → ∀ {e q : Ordinal.{u}}, ω ≤ e → e.card ≤ κ → 0 < q → q < κ.ord → (HasPathOrIndepSetOfType (κ.ord ^ e * q) ↔ Obstruction κ e)",
+   "term": "fun a b c _ _ d e f g => RaylessOrdinals.classification a b c d e f g",
+   "expect": "(?i)type mismatch",
+   "open": "Set Ordinal Cardinal RaylessOrdinals"
+  },
+  {
+   "name": "wrong argument",
+   "original": "∀ {θ : Cardinal.{u}}, ℵ₀ < θ → 2 ^ θ = Order.succ θ → Universal.{u} → Free θ",
+   "altered": "∀ {θ : Cardinal.{u}}, ℵ₀ < θ → 2 ^ θ = Order.succ θ → Universal.{u} → Free θ",
+   "term": "fun h k all => RaylessOrdinals.free_of_universal all h k",
+   "altered_term": "fun h _ all => RaylessOrdinals.free_of_universal all h h",
+   "expect": "Application type mismatch: The (last|argument)",
+   "open": "Set Ordinal Cardinal RaylessOrdinals"
+  },
+  {
+   "name": "internal track: sentence negated",
+   "open": "Interna Puente OAI.PartitionConsistency OAI.PartitionConsistency.Formula OAI.PartitionConsistency.SetLanguage Erdos1176.Sent",
+   "original": "Consistent (ZFC ∪ {ERD}) ↔ Consistent (ZFC ∪ {UNI})",
+   "altered": "Consistent (ZFC ∪ {ERD}) ↔ Consistent (ZFC ∪ {UNI.neg})",
+   "term": "Interna.equiconsistency_UNI_ERD",
+   "expect": "(?i)type mismatch"
+  },
+  {
+   "name": "internal track: hypothesis removed",
+   "open": "Interna Puente OAI.PartitionConsistency OAI.PartitionConsistency.Formula OAI.PartitionConsistency.SetLanguage Erdos1176.Sent",
+   "original": "Consistent (ZFC ∪ {ERD}) → Consistent (ZFC ∪ {UNI})",
+   "altered": "Consistent (ZFC ∪ {UNI})",
+   "term": "Interna.relative_consistency",
+   "expect": "(?i)type mismatch"
+  },
+  {
+   "name": "internal track: consistency of ZFC removed",
+   "open": "Interna Puente OAI.PartitionConsistency OAI.PartitionConsistency.Formula OAI.PartitionConsistency.SetLanguage Erdos1176.Sent",
+   "original": "Consistent ZFC → Consistent (ZFC ∪ {UNI.neg})",
+   "altered": "Consistent (ZFC ∪ {UNI.neg})",
+   "term": "Interna.consistent_not_UNI",
+   "expect": "(?i)type mismatch"
+  },
+  {
+   "name": "internal track: sentences exchanged",
+   "open": "Interna Puente OAI.PartitionConsistency OAI.PartitionConsistency.Formula OAI.PartitionConsistency.SetLanguage Erdos1176.Sent",
+   "original": "Realize (fun x y : ZFSet.{u} => x ∈ y) Fin.elim0 UNI ↔ RaylessOrdinals.Universal.{u}",
+   "altered": "Realize (fun x y : ZFSet.{u} => x ∈ y) Fin.elim0 ERD ↔ RaylessOrdinals.Universal.{u}",
+   "term": "Interna.Fidelidad.realize_UNI_iff",
+   "expect": "(?i)type mismatch"
+  },
+  {
+   "name": "internal track: wrong argument",
+   "open": "Interna Puente OAI.PartitionConsistency OAI.PartitionConsistency.Formula OAI.PartitionConsistency.SetLanguage Erdos1176.Sent",
+   "original": "Consistent (ZFC ∪ {ERD}) → Consistent ZFC → Consistent (ZFC ∪ {UNI})",
+   "altered": "Consistent (ZFC ∪ {ERD}) → Consistent ZFC → Consistent (ZFC ∪ {UNI})",
+   "term": "fun h _ => Interna.relative_consistency h",
+   "altered_term": "fun _ k => Interna.relative_consistency k",
+   "expect": "Application type mismatch: The (last|argument)"
+  },
+  {
+   "name": "independence: sentence negated",
+   "open": "Interna Puente OAI.PartitionConsistency OAI.PartitionConsistency.Formula OAI.PartitionConsistency.SetLanguage Erdos1176.Sent",
+   "original": "¬ Proves ZFC UNI",
+   "altered": "¬ Proves ZFC UNI.neg",
+   "term": "Interna.not_proves_UNI",
+   "expect": "(?i)type mismatch"
+  },
+  {
+   "name": "independence: hypothesis removed",
+   "open": "Interna Puente OAI.PartitionConsistency OAI.PartitionConsistency.Formula OAI.PartitionConsistency.SetLanguage Erdos1176.Sent",
+   "original": "Consistent (ZFC ∪ {ERD}) → ¬ Proves ZFC UNI.neg",
+   "altered": "¬ Proves ZFC UNI.neg",
+   "term": "Interna.not_refutes_UNI",
+   "expect": "(?i)type mismatch"
+  },
+  {
+   "name": "independence: negation removed",
+   "open": "Interna Puente OAI.PartitionConsistency OAI.PartitionConsistency.Formula OAI.PartitionConsistency.SetLanguage Erdos1176.Sent",
+   "original": "¬ Proves ZFC UNI.neg ↔ Consistent (ZFC ∪ {ERD})",
+   "altered": "Proves ZFC UNI.neg ↔ Consistent (ZFC ∪ {ERD})",
+   "term": "Interna.not_refutes_UNI_iff",
+   "expect": "(?i)type mismatch"
+  },
+  {
+   "name": "independence: hypothesis weakened",
+   "open": "Interna Puente OAI.PartitionConsistency OAI.PartitionConsistency.Formula OAI.PartitionConsistency.SetLanguage Erdos1176.Sent",
+   "original": "∀ {θ : Cardinal.{u}}, RaylessOrdinals.ErdosRelation θ → Consistent (ZFC ∪ {UNI})",
+   "altered": "∀ {θ : Cardinal.{u}}, RaylessOrdinals.Free θ → Consistent (ZFC ∪ {UNI})",
+   "term": "Interna.consistent_UNI_of_erdosRelation",
+   "expect": "(?i)type mismatch"
+  }
+ ],
+ "extra_kernels": [
+  "con-ron"
+ ],
+ "allowed_tokens": {
+  "Puente.Clausula": [
+   "macro"
+  ],
+  "Puente.Crudo": [
+   "macro"
+  ],
+  "Puente.Tipos": [
+   "macro"
+  ],
+  "Interna.Enunciado": [
+   "macro"
+  ]
+ },
+ "replay_modules": [
+  "RaylessOrdinals.Main",
+  "RaylessOrdinals.Successor",
+  "RaylessOrdinals.Threshold",
+  "RaylessOrdinals.Singular",
+  "RaylessOrdinals.Complete",
+  "RaylessOrdinals.OfficialStatement",
+  "Interna.Sentencias",
+  "Interna.Fuerza",
+  "Interna.Fidelidad",
+  "Interna.Final",
+  "Interna.Equiconsistencia",
+  "Interna.Independencia"
+ ],
+ "restated_header": [
+  "open scoped Ordinal Cardinal",
+  "universe u"
+ ],
+ "missing_controls": [
+  {
+   "file": "RaylessOrdinals/OfficialStatement.lean",
+   "old": "theorem not_universal_of_ch ",
+   "new": "theorem not_universal_of_ch_renamed "
+  },
+  {
+   "file": "Interna/Fuerza.lean",
+   "old": "theorem equiconsistency_UNI_ERD ",
+   "new": "theorem equiconsistency_UNI_ERD_renamed "
+  }
+ ]
+}

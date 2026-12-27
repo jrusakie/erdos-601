@@ -1,0 +1,11 @@
+{
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "bytes": 154180187,
+  "declarations": 17935,
+  "project_declarations": 4971,
+  "sha256": "4997968c9937bf2e031f2114cc4925abb5798b56322d310544fba5e80241cefc"
+}

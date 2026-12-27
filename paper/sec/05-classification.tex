@@ -1,0 +1,207 @@
+\section{Finite set mappings and rayless graphs}\label{sec:class}
+
+Throughout this section \(\kappa\) is a regular uncountable cardinal. A \emph{set mapping} on an ordinal \(\beta\) is a function
+\(F:\beta\to[\kappa]^{<\omega}\) such that \(\otp\{x<\beta:i\notin F(x)\}<\beta\) for every \(i<\kappa\). We write \(\SM_\kappa(\beta)\) if there is one.
+Equivalently, the sets \(M_i=\{x<\beta:i\notin F(x)\}\), \(i<\kappa\), are subsets of \(\beta\) of smaller order type such that the union of any infinitely many of them is \(\beta\). Systems with this \(\omega\)-covering property go back to Erd\H os, Hajnal and Milner. For every \(\beta<\omega_2\) they found \(\omega_1\) subsets of \(\beta\) of types less than \(\omega_1^{\omega+2}\)
+such that the union of any infinitely many of them is \(\beta\) \cite[Theorem~3]{EHM1970}. So \(\SM_{\omega_1}(\beta)\) holds for \(\omega_1^{\omega+2}\le\beta<\omega_2\). In \cite{EHM1978} they studied \(\omega_1\) subsets of powers of \(\omega_2\). They
+bound the ranks of the associated functions modulo the nonstationary ideal \cite[Theorem~1.2]{EHM1978} and construct such systems from strongly increasing sequences of functions \cite[Theorem~1.5]{EHM1978}. Lemma~\ref{lem:descent-rank} and Theorem~\ref{thm:criterion} are the analogues for \(\kappa\) sets and the ideal of finite sets.
+In \cite{EHM1970} the term set mapping itself is used in a different sense, for functions \(f\) with \(x\notin f(x)\) and their free sets.
+
+By Corollary~\ref{cor:setmap}, the failure of \(P(\kappa\cdot\kappa^\eta\cdot q)\) for some \(0<q<\kappa\) implies \(\SM_\kappa(\kappa^\eta)\). For infinite \(e\) with \(|e|\le\kappa\) we now determine
+when \(\SM_\kappa(\kappa^e)\) holds, and we prove the converse implication for \(|\eta|\le\kappa\) under \(\kappa^{<\kappa}=\kappa\).
+
+\subsection{The rank criterion}
+
+\begin{definition}\label{def:obstruction}
+Let \(e\) be an infinite ordinal. We say that \(e\) is \emph{obstructed at \(\kappa\)} if one of the following holds.
+\begin{enumerate}[label=(O\arabic*)]
+\item\label{O1} There are a limit ordinal \(\delta\) and a function \(w:\kappa\to\delta\) with \(\|w\res A\|\ge\delta\) for every \(A\in[\kappa]^{<\kappa}\), and either \(e=\delta\), or \(e=\delta+1\) and \(\cf\delta<\kappa\).
+\item\label{O2} \(e=b+1\), where \(b\) is not a limit ordinal of cofinality less than \(\kappa\), and \(\|\const b\res A\|\ge b+1\) for every
+\(A\in[\kappa]^{<\kappa}\).
+\end{enumerate}
+\end{definition}
+
+\needspace{7\baselineskip}
+\begin{thm}\label{thm:criterion}
+Let \(\kappa\) be regular uncountable and \(e\) infinite.
+\begin{enumerate}[label=(\alph*)]
+\item If \(\SM_\kappa(\kappa^e)\) holds, then \(e\) is obstructed at \(\kappa\).
+\item If \(e\) is obstructed at \(\kappa\) and \(|e|\le\kappa\), then \(\SM_\kappa(\kappa^e)\) holds.
+\end{enumerate}
+\end{thm}
+\begin{proof}[Proof of {\rm(a)}]
+Let \(F\) be a set mapping on \(\kappa^e\) and \(M_i=\{x:i\notin F(x)\}\). Put \(v(i)=\ell(M_i)<e\). Lemma~\ref{lem:descent-rank} with \(J=\kappa^e\) gives
+\(\|v\res A\|\ge e\) for all \(A\in[\kappa]^{<\kappa}\). If \(e\) is a limit ordinal, \ref{O1} holds with \(\delta=e\) and \(w=v\). If \(e=b+1\), then
+\(v\le\const b\) and \ref{O2} holds by \ref{R1}, provided that \(b\) is not a limit ordinal of cofinality less than \(\kappa\).
+
+Let \(e=\delta+1\), where \(\delta\) is a limit ordinal and \(\mu=\cf\delta<\kappa\). Divide \(\kappa^{\delta+1}\) into consecutive blocks \(J^\xi\), \(\xi<\kappa\), of type
+\(\kappa^\delta\). We claim that for every \(i<\kappa\) there is \(w(i)<\delta\) such that \(\ell(M_i\cap J^\xi)>w(i)\) for fewer than \(\kappa\) many \(\xi\). Suppose not, and let
+\((\delta_\nu)_{\nu<\mu}\) be increasing and cofinal in \(\delta\). For every \(\nu\) there are \(\kappa\) many \(\xi\) with
+\(\otp(M_i\cap J^\xi)\ge\kappa^{\delta_\nu}\). As \(\mu<\kappa\), for every \(\zeta<\kappa\) there is \(\zeta'\in(\zeta,\kappa)\) such that for every \(\nu<\mu\) such a \(\xi\) can be found in
+\([\zeta,\zeta')\). The part of \(M_i\) in the blocks \(J^\xi\), \(\zeta\le\xi<\zeta'\), then has type at least \(\sup_\nu\kappa^{\delta_\nu}=\kappa^\delta\). So \(M_i\) has
+\(\kappa\) consecutive parts of type at least \(\kappa^\delta\), and \(\otp M_i\ge\kappa^{\delta+1}\), a contradiction. This proves the claim. Let
+\(A\in[\kappa]^{<\kappa}\). Since \(\kappa\) is regular there is \(\xi<\kappa\) with \(\ell(M_i\cap J^\xi)\le w(i)\) for all \(i\in A\). Lemma~\ref{lem:descent-rank} with
+\(J=J^\xi\) and \ref{R1} give \(\|w\res A\|\ge\delta\). So \ref{O1} holds.
+\end{proof}
+
+For the proof of (b) we need a converse of Lemma~\ref{lem:descent-rank}.
+
+\begin{lem}\label{lem:ascent}
+Let \(A\subseteq\kappa\), \(f:A\to\Ord\), \(|a|\le\kappa\) and \(\|f\|\ge a\). There is \(E:\kappa^a\to[A]^{<\omega}\) such that
+\[
+   \otp\{x<\kappa^a:i\notin E(x)\}<\kappa^{f(i)+2}\qquad\text{for every }i\in A .
+\]
+\end{lem}
+\begin{proof}
+We use induction on \(a\), for all \(f\). If \(a=0\), let \(E(0)=\varnothing\). Let \(a>0\). Then \(\kappa^a\) is the sum of \(\mu\le\kappa\) consecutive intervals \(I_\nu\),
+\(\nu<\mu\), of types \(\kappa^{a_\nu}\) with \(a_\nu<a\): if \(a=a'+1\), take \(\mu=\kappa\) and \(a_\nu=a'\), and if \(a\) is a limit, take
+\(\mu=\cf a\) and an increasing cofinal sequence \((a_\nu)\). For each \(\nu\) choose \(g_\nu<^*f\) with \(\|g_\nu\|\ge a_\nu\), let \(K_\nu\) be the finite set of all \(i\) with
+\(g_\nu(i)\ge f(i)\), and let \(E_\nu\) be as in the lemma for \(a_\nu\) and \(g_\nu\). Identify \(I_\nu\) with \(\kappa^{a_\nu}\) and put \(E(x)=E_\nu(x)\cup K_\nu\) for \(x\in I_\nu\).
+For \(i\in A\) the set \(\{x\in I_\nu:i\notin E(x)\}\) is empty if \(i\in K_\nu\), and otherwise its type is less than
+\(\kappa^{g_\nu(i)+2}\le\kappa^{f(i)+1}\). By \ref{F5} the union over all \(\nu<\mu\) has type at most \(\kappa^{f(i)+1}\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:criterion}\,{\rm(b)}]
+\emph{Case \ref{O2}.} We first show that for every \(\xi<\kappa\) there is \(E_\xi:\kappa^b\to[\xi]^{<\omega}\) with
+\begin{equation}\label{eq:blockmap}
+  \otp\{p<\kappa^b:i\notin E_\xi(p)\}<\kappa^b\qquad\text{for every }i<\xi .
+\end{equation}
+Let \(A=\xi\) and \(b=\delta+n\) with \(\delta\) a limit ordinal and \(n<\omega\). Starting with \(\|\const b\res A\|\ge\delta+n+1\) and descending \(n+1\) times we obtain
+\(g:A\to\Ord\) with \(\|g\|\ge\delta\) and \(g(i)<\delta\) for all but finitely many \(i\). By \ref{R1} we may change finitely many values, so let \(g:A\to\delta\). Lemma~\ref{lem:ascent}
+gives \(E:\kappa^\delta\to[A]^{<\omega}\) with \(\otp\{p:i\notin E(p)\}<\kappa^{g(i)+2}\). Let \(E_\xi(\kappa^\delta y+p)=E(p)\) for \(y<\kappa^n\) and \(p<\kappa^\delta\). The type in
+\eqref{eq:blockmap} is at most \(\kappa^{g(i)+2}\cdot\kappa^n<\kappa^\delta\).
+
+Now let \(F(\kappa^b\xi+p)=E_\xi(p)\) for \(\xi<\kappa\) and \(p<\kappa^b\). Fix \(i<\kappa\). The points \(\kappa^b\xi+p\) with \(\xi\le i\) form a set of type \(\kappa^b(i+1)\). Let \(Z\) be the set of the points
+with \(\xi>i\) and \(i\notin E_\xi(p)\). A proper initial segment of \(Z\) is covered by fewer than \(\kappa\) consecutive pieces of type less than \(\kappa^b\). By the assumption on \(b\) in \ref{O2} and
+\(|b|\le\kappa\), either \(b\) is a successor or \(\cf b=\kappa\). In the first case \ref{F5} shows that this initial segment has type less than \(\kappa^b\). In the second case the types
+of the pieces are below \(\kappa^c\) for one \(c<b\), and the same conclusion holds. So \(\otp Z\le\kappa^b\), and the set of all points omitting \(i\) has type at most
+\(\kappa^b(i+2)<\kappa^{b+1}=\kappa^e\).
+
+\emph{Case \ref{O1}, \(\cf\delta\ge\kappa\).} Then \(e=\delta\) and \(\cf\delta=\kappa\). Divide \(\kappa^\delta\) into consecutive intervals \(I_\xi\), \(\xi<\kappa\), of types
+\(\kappa^{\delta_\xi}\) with \(\delta_\xi<\delta\). Since \(\|w\res\xi\|\ge\delta_\xi\), Lemma~\ref{lem:ascent} gives \(E_\xi:I_\xi\to[\xi]^{<\omega}\) such that the points of \(I_\xi\) omitting
+\(i<\xi\) form a set of type less than \(\kappa^{w(i)+2}\). Let \(F=\bigcup_\xi E_\xi\). The points omitting \(i\) lie in the proper initial segment \(\bigcup_{\xi\le i}I_\xi\) or
+belong to a set of type at most \(\kappa^{w(i)+2}\), by \ref{F5}. As \(\kappa^\delta\) is additively indecomposable, together they have type less than \(\kappa^\delta\).
+
+\emph{Case \ref{O1}, \(\cf\delta<\kappa\).} There is \(c<\delta\) such that \(I=\{i:w(i)\le c\}\) has size \(\kappa\). Identifying \(I\) with \(\kappa\) and using \ref{R1} and \ref{R2}, we may assume that \(w=\const c\).
+We claim that for every \(a\le\delta+1\) there is \(F_a:\kappa^a\to[\kappa]^{<\omega}\) such that
+\[
+   \otp\{x<\kappa^a:i\notin F_a(x)\}<\kappa^{c+3}\qquad\text{for every }i<\kappa .
+\]
+For \(a=\delta\) and \(a=\delta+1\) this gives \(\SM_\kappa(\kappa^e)\). We use induction on \(a\). Let \(F_0(0)=\varnothing\). Let \(a>0\) and write \(\kappa^a\) as the sum of
+\(\mu\le\kappa\) consecutive intervals \(I_\nu\) of types \(\kappa^{a_\nu}\), \(a_\nu<a\), as in the proof of Lemma~\ref{lem:ascent}. Note that \(a_\nu\le\delta\). Since \(\|\const c\res\nu\|\ge\delta\),
+Lemma~\ref{lem:ascent} gives \(E_\nu:\kappa^{a_\nu}\to[\nu]^{<\omega}\) for which the points omitting \(i<\nu\) form a set of type less than \(\kappa^{c+2}\). Identify \(I_\nu\) with \(\kappa^{a_\nu}\)
+and put
+\[
+   F_a(x)=E_\nu(x)\cup\bigl(F_{a_\nu}(x)\setminus\nu\bigr)\qquad(x\in I_\nu).
+\]
+Fix \(i<\kappa\). For \(\nu\le i\) the points of \(I_\nu\) omitting \(i\) form a set of type less than \(\kappa^{c+3}\), and there are fewer than \(\kappa\) such \(\nu\). By \ref{F5} their union has type less than
+\(\kappa^{c+3}\). For \(\nu>i\) the corresponding types are less than \(\kappa^{c+2}\), and by \ref{F5} their union has type at most \(\kappa^{c+2}\). The sum is less than \(\kappa^{c+3}\).
+\end{proof}
+
+\subsection{From set mappings to rayless graphs}
+
+The next theorem is the source of all negative results in this paper. It replaces the more general construction of
+\cite{AtharvaRayless2026}, which works under a weaker hypothesis.
+
+\begin{thm}\label{thm:graph}
+Let \(\kappa\) be regular uncountable with \(\kappa^{<\kappa}=\kappa\), let \(|V|\le\kappa\) and \(F:V\to[\kappa]^{<\omega}\). There is a rayless graph on \(V\) such that for every
+independent set \(A\) there is \(i<\kappa\) with \(i\notin F(x)\) for all \(x\in A\).
+\end{thm}
+
+A \emph{word} is a finite sequence \(w=\langle(d_1,c_1),\dots,(d_m,c_m)\rangle\), possibly empty, with \(\omega>d_1>\dots>d_m\ge0\) and \(c_i<\kappa\). We call \(d_i\) a rank and \(c_i\) a colour, and write
+\(w\sqsubseteq v\) if \(w\) is an initial segment of \(v\). A \emph{state} is a pair \(\sigma=(w,\ell)\) of a word and a natural number. Its \emph{cone} is
+\[
+   \operatorname{cone}(w,\ell)=\{v:w\sqsubseteq v\text{ and all entries of }v\text{ beyond }w\text{ have rank at least }\ell\}.
+\]
+Let \(m(r)=2^r-1\). The state \((w,\ell)\) is \emph{\(r\)-ready} if every rank in \(w\) is at least \(\ell+m(r)\). So \((\varnothing,0)\) is \(r\)-ready for all \(r\), and an \((r+1)\)-ready state is
+\(r\)-ready. A set \(B\) of words is \emph{thin} if for every \(v\in B\) there is a colour \(c\) such that no member of \(B\) has an initial segment of the form \(v\cat(d,c)\).
+
+\begin{lem}\label{lem:avoid}
+Let \(B\) be thin and let \(\sigma\) be \((r+1)\)-ready. There is an \(r\)-ready state \(\sigma'\) with \(\operatorname{cone}(\sigma')\subseteq\operatorname{cone}(\sigma)\setminus B\).
+\end{lem}
+\begin{proof}
+Let \(\sigma=(w,\ell)\) and \(d=\ell+m(r)\). As \(m(r+1)=2m(r)+1\), all ranks in \(w\) are at least \(d+1+m(r)\). So \((w,d+1)\) is \(r\)-ready, and its cone is contained in \(\operatorname{cone}(\sigma)\).
+If this cone misses \(B\) we are done. Otherwise let \(y\in B\cap\operatorname{cone}(w,d+1)\). All ranks in \(y\) are greater than \(d\). Let \(c\) be a colour that witnesses thinness of \(B\) at \(y\), and
+\(\sigma'=(y\cat(d,c),\ell)\). This is an \(r\)-ready state with \(\operatorname{cone}(\sigma')\subseteq\operatorname{cone}(\sigma)\), and its cone misses \(B\) by the choice of \(c\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:graph}]
+\emph{Rules.} Enumerate all states as \(\{\sigma^\xi:\xi<\kappa\}\) and let \(\Sigma_\beta=\{(\varnothing,0)\}\cup\{\sigma^\xi:\xi<\beta\}\) for \(\beta<\kappa\). By \(\kappa^{<\kappa}=\kappa\) there is an enumeration
+\(\{(\beta_i,f_i):i<\kappa\}\) of all pairs \((\beta,f)\) with \(\beta<\kappa\) and \(f:\Sigma_\beta\times\omega\to\Sigma_\beta\).
+
+\emph{The word of a vertex.} Let \(x\in V\) and \(F(x)=\{i_1,\dots,i_n\}\), listed so that \(\beta_{i_1}\le\dots\le\beta_{i_n}\). Let \(\sigma_0=(\varnothing,0)\). For \(1\le k\le n\) let
+\(\sigma_k=f_{i_k}(\sigma_{k-1},n-k)\) if this state is \((n-k)\)-ready and its cone is contained in \(\operatorname{cone}(\sigma_{k-1})\), and let \(\sigma_k=\sigma_{k-1}\) otherwise. By induction \(\sigma_k\) is
+\((n-k)\)-ready and belongs to \(\Sigma_{\beta_{i_k}}\), so the definition makes sense. Let \(w_x\) be the word of \(\sigma_n\). Since the cones decrease, \(w_x\in\operatorname{cone}(\sigma_k)\) for all
+\(k\le n\).
+
+\emph{Every thin set is avoided.} Let \(B\) be thin. We show that there is \(i<\kappa\) such that \(w_x\notin B\) for all \(x\) with \(i\in F(x)\). Let \(\rho(\sigma,r)\) be a state as in
+Lemma~\ref{lem:avoid} if \(\sigma\) is \((r+1)\)-ready, and \(\rho(\sigma,r)=\sigma\) otherwise. As \(\kappa\) is regular uncountable, there is \(\beta<\kappa\) such that \(\Sigma_\beta\) is closed under
+\(\rho(\cdot,r)\) for all \(r<\omega\). Choose \(i\) with \((\beta_i,f_i)=(\beta,\rho\res(\Sigma_\beta\times\omega))\). If \(i=i_k\in F(x)\), then \(\sigma_{k-1}\in\Sigma_\beta\) is \((n-k+1)\)-ready. So
+\(\sigma_k=\rho(\sigma_{k-1},n-k)\), and \(w_x\in\operatorname{cone}(\sigma_k)\) gives \(w_x\notin B\).
+
+\emph{The graph.} Let \(x\mapsto c_x\) be an injection of \(V\) into \(\kappa\). Let \(x\prec y\) mean that \(w_x\cat(d,c_x)\sqsubseteq w_y\) for some \(d\), and join \(x\) and \(y\) if \(x\prec y\) or \(y\prec x\). We check that
+\(\prec\) is a normal order. It is a strict partial order, and \(x\prec y\) implies that \(w_x\) is shorter than \(w_y\). Let \(x\prec z\) and \(y\prec z\), where \(w_x\) is not longer than \(w_y\). If it is shorter, then
+\(w_x\cat(d,c_x)\) is an initial segment of \(w_y\) and \(x\prec y\). If the lengths are equal, then \(w_x=w_y\) and \(c_x=c_y\), so \(x=y\). Hence \(z{\downarrow}\) is linearly ordered and finite. If
+\(x_0\prec x_1\prec\cdots\), then the last ranks of \(w_{x_1},w_{x_2},\dots\) would be strictly decreasing. So \(\prec\) is a normal order, and the graph is rayless by Lemma~\ref{lem:normal}.
+
+Let \(A\) be independent. The set \(B=\{w_x:x\in A\}\) is thin: for \(v=w_x\) with \(x\in A\) use the colour \(c_x\), since \(v\cat(d,c_x)\sqsubseteq w_y\) with \(y\in A\) would give \(x\prec y\). So there is \(i<\kappa\)
+with \(i\notin F(x)\) for all \(x\in A\).
+\end{proof}
+
+\begin{cor}\label{cor:negative}
+Let \(\kappa\) be regular uncountable with \(\kappa^{<\kappa}=\kappa\), \(0<|e|\le\kappa\) and \(0<q<\kappa\). If \(\SM_\kappa(\kappa^e)\) holds, then \(P(\kappa^e\cdot q)\) fails.
+\end{cor}
+\begin{proof}
+Let \(F\) be a set mapping on \(\kappa^e\) and put \(F'(\kappa^ek+p)=F(p)\) for \(k<q\) and \(p<\kappa^e\). Fix \(i<\kappa\) and let \(\tau<\kappa^e\) be the type of the set of points of \(\kappa^e\) omitting \(i\). The
+points of \(\kappa^eq\) omitting \(i\) with respect to \(F'\) form a set of type \(\tau q\). For some \(c<e\) and \(\gamma<\kappa\) we have \(\tau\le\kappa^c\gamma\), so \(\tau q\le\kappa^c\gamma q<\kappa^{c+1}\le\kappa^e\). Apply Theorem~\ref{thm:graph} to
+\(V=\kappa^eq\) and \(F'\). Every independent set of the resulting graph has type less than \(\kappa^e\).
+\end{proof}
+
+\begin{thm}\label{thm:classification}
+Let \(\kappa\) be regular uncountable with \(\kappa^{<\kappa}=\kappa\), let \(0<q<\kappa\) and \(0<e<\kappa^+\). If \(e\) is finite, then \(P(\kappa^e\cdot q)\) holds. If \(e\) is infinite, then \(P(\kappa^e\cdot q)\) holds if and only if \(e\)
+is not obstructed at \(\kappa\). The hypothesis \(\kappa^{<\kappa}=\kappa\) is used only for the failure of \(P(\kappa^e\cdot q)\) when \(e\) is obstructed.
+\end{thm}
+\begin{proof}
+Write \(e=1+\eta\). If \(P(\kappa^eq)\) fails, then \(\SM_\kappa(\kappa^\eta)\) holds by Corollary~\ref{cor:setmap}. If \(e\) is infinite, then \(\eta=e\) and Theorem~\ref{thm:criterion}\,(a) shows that \(e\) is obstructed. If \(e\) is finite,
+then so is \(\eta\). If \(\eta=0\), every \(i<\kappa\) would belong to the finite set \(F(0)\). If \(\eta\ge1\), Lemma~\ref{lem:descent-rank} gives \(v:\kappa\to\eta\) with \(\|v\res A\|\ge\eta\) for all countable \(A\), which contradicts \ref{R3}.
+Conversely, if \(e\) is infinite and obstructed, use Theorem~\ref{thm:criterion}\,(b) and Corollary~\ref{cor:negative}.
+\end{proof}
+
+\subsection{Successor cardinals and small cases}
+
+For an uncountable cardinal \(\theta\) and an ordinal \(b\) let \(F_\theta(b)\) be the largest \(a\) such that \(\|\const b\|\ge a\) on the set \(\theta\). This is the usual rank of a constant function modulo the ideal of finite sets, and
+\(b\le F_\theta(b)\). By Lemma~\ref{lem:flat} \(\Free(\theta)\) says that \(F_\theta(b)=b\) for all \(b\).
+
+\begin{cor}\label{cor:successor}
+Let \(\theta\) be an uncountable cardinal with \(2^\theta=\theta^+\), \(\kappa=\theta^+\), \(0<q<\kappa\) and \(\omega\le e<\kappa^+\).
+\begin{enumerate}[label=(\alph*)]
+\item If \(e=\delta\) is a limit ordinal, or \(e=\delta+1\) where \(\delta\) is a limit ordinal with \(\cf\delta\le\theta\), then \(P(\kappa^eq)\) holds if and only if \(F_\theta(c)<\delta\) for all \(c<\delta\).
+\item For all other \(e=b+1\), \(P(\kappa^eq)\) holds if and only if \(F_\theta(b)=b\).
+\end{enumerate}
+\end{cor}
+\begin{proof}
+There are \((2^\theta)^\theta=2^\theta=\kappa\) functions from \(\theta\) to \(\kappa\) (cardinal powers). So \(\kappa^{<\kappa}=\kappa\), and Theorem~\ref{thm:classification} applies. A set \(A\in[\kappa]^{<\kappa}\) has size at most \(\theta\), so by \ref{R2} it suffices to consider \(|A|=\theta\).
+For the exponents in (b) only \ref{O2} is possible. This gives (b). If \ref{O1} holds, \(|A|=\theta\) and \(\cf\delta=\kappa\), then \(w\res A\) is bounded by some \(c<\delta\), and
+\(F_\theta(c)\ge\delta\). If \(\cf\delta<\kappa\), then \(w\) is bounded by some \(c<\delta\) on a set of size \(\kappa\), with the same conclusion. Conversely, if \(F_\theta(c)\ge\delta\) with \(c<\delta\), then \ref{O1} holds with \(w=\const c\).
+\end{proof}
+
+\begin{cor}\label{cor:ch}
+Let \(0<q<\omega_1\). If \(0<e\le\omega+1\), then \(P(\omega_1^e\cdot q)\) holds. If \(\CH\) holds and \(\omega+2\le e<\omega_2\), then \(P(\omega_1^e\cdot q)\) fails.
+\end{cor}
+\begin{proof}
+Let \(A\) be countably infinite. An injection \(h:A\to\omega\) satisfies \(\|h\|\ge a\) for every \(a\): we have \(h'<^*h\) for \(h'(i)=\max(h(i)-1,0)\), and \(h'\) is again finite-to-one, so induction on \(a\) applies to all finite-to-one functions. By \ref{R1} and \ref{R2},
+\(\|\const b\res A\|\ge a\) for all countable \(A\), all \(b\ge\omega\) and all \(a\). So \ref{O1} holds with \(w=\const\omega\) for every limit ordinal \(e>\omega\) and for \(e=\delta+1\) with a limit ordinal \(\delta>\omega\) of cofinality \(\omega\), and \ref{O2} holds for \(e=\delta+1\) with
+\(\cf\delta=\omega_1\) and for \(e=b+1\) with an infinite successor \(b\). Under \(\CH\) there are \(2^{\aleph_0}=\aleph_1\) functions from \(\omega\) to \(\omega_1\), so \(\omega_1^{<\omega_1}=\omega_1\) as a cardinal power, and Theorem~\ref{thm:classification} applies. It
+remains to see that \(\omega\) and \(\omega+1\) are not obstructed. Only \ref{O1} with \(\delta=\omega\) is possible, since \(\cf\omega<\omega_1\). If \(w:\omega_1\to\omega\), then \(w\) has a constant value \(n\) on an infinite countable set \(A\), and
+\(\|w\res A\|\ge n+1\) is false by \ref{R3}.
+\end{proof}
+By Lemma~\ref{lem:sums} and \ref{F2} this describes \(P\) below \(\omega_2\). If \(0<\delta<\omega_2\), write \(\delta=\omega_1e+r\) with \(r<\omega_1\). If \(e=0\), then \(\omega^\delta\) is countable and
+\(P(\omega^\delta)\) holds by Theorem~\ref{thm:small}\,(b). If \(e>0\), then \(\omega^\delta=\omega_1^e\cdot\omega^r\). So \(P(\alpha)\) holds in \(\ZFC\) for every nonzero limit ordinal \(\alpha<\omega_1^{\omega+2}\), and under \(\CH\) it
+fails for every limit ordinal \(\alpha\) with \(\omega_1^{\omega+2}\le\alpha<\omega_2\). The positive part is due to Erd\H os, Hajnal and Milner \cite{EHM1970}. The failures were obtained by Baumgartner and Larson
+\cite{BaumgartnerLarson1990} from \(\diamondsuit\), and by Atharva \cite{AtharvaRayless2026} from \(\CH\).
+
+By \cite{Larson1987} the positive result extends to an initial segment of the ordinals of cardinality \(\aleph_m\), and under \(\GCH\) the relation fails cofinally often below \(\omega_{m+1}\) for \(m\ge2\). For \(\theta=\aleph_1\)
+Corollary~\ref{cor:successor} also gives a positive answer to \cite[Question~4.5]{Larson1987}, which asks whether under \(\GCH\) \(P(\alpha)\) holds for some \(\alpha\) with \(\omega_2^{\omega_1+2}<\alpha<\omega_3\). Indeed, let \(2^{\aleph_1}=\aleph_2\) and \(c<\omega_3\). There are at most \(\aleph_2^{\aleph_1}=\aleph_2\) functions from \(\omega_1\) to \(c+1\) (cardinal power),
+so \(F_{\omega_1}(c)<\omega_3\). Hence there are arbitrarily large limit ordinals \(\delta<\omega_3\) with \(F_{\omega_1}(c)<\delta\) for all \(c<\delta\), and \(P(\omega_2^\delta)\) holds for them. This answer was first given in \cite{AtharvaLarson2026}.
+
+\input{sec/05b-singular}

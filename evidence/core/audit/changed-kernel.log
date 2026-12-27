@@ -1,0 +1,11 @@
+Lean default kernel rejects the solution: while replaying declaration 'Interna.Equiconsistencia.derives_itp_over':
+(kernel) declaration type mismatch, 'Interna.Equiconsistencia.derives_itp_over' has type
+  ∀ {A B : OAI.PartitionConsistency.Sentence},
+    (∀ (M : Type) [inst : Puente.SetModel M],
+        OAI.PartitionConsistency.Formula.Realize Puente.SetModel.E Fin.elim0 A →
+          OAI.PartitionConsistency.Formula.Realize Puente.EE Fin.elim0 B) →
+      ∀ {φ : OAI.PartitionConsistency.Sentence},
+        OAI.PartitionConsistency.Derives (Max.max Erdos1176.Sent.ZFC (Singleton.singleton B)) φ →
+          OAI.PartitionConsistency.Derives (Max.max Erdos1176.Sent.ZFC (Singleton.singleton A)) (Puente.itp φ)
+but it is expected to have type
+  False

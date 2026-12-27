@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the version that you use."
+type: software
+title: "Rayless graphs on ordinals and ω-Erdős cardinals"
+abstract: >-
+  Erdős Problem 601 asks for which limit ordinals α every graph on α has an infinite path or an independent set of
+  order type α. The positive answer for all nonzero limit ordinals is consistent with ZFC if and only if the
+  existence of an ω-Erdős cardinal is. Under GCH there is a criterion for each nonzero limit ordinal. Paper and
+  Lean 4 formalization. Prepared with extensive AI assistance.
+authors:
+  - family-names: "Rusakiewicz Serna"
+    given-names: "Juan"
+    affiliation: "Independent Researcher, Spain"
+    email: "juan@rusakiewicz.com"
+    orcid: "https://orcid.org/0009-0005-3830-8689"
+version: "1.0"
+keywords:
+  - "Erdős Problem 601"
+  - "ordinal graphs"
+  - "infinite paths"
+  - "independent sets"
+  - "free subsets"
+  - "Erdős cardinals"
+  - "consistency strength"
+  - "Lean"
+date-released: "2026-12-27"
+repository-code: "https://github.com/jrusakie/erdos-601"

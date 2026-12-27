@@ -1,0 +1,71 @@
+\section{Small ordinals and Cohen reals}\label{sec:small}
+
+For a set \(X\) let \(\operatorname{Fn}(X,2)\) be the set of finite partial functions from \(X\) to \(2\), ordered by reverse inclusion. Fix a
+normal order \(\prec\) on a set \(W\) of ordinals. For \(\varphi:W\to2\) put
+\[
+  N_\varphi=\{v\in W:\varphi(v)=1\text{ and }\varphi(u)=0\text{ for all }u\prec v\}.
+\]
+This is an antichain. For \(p\in\operatorname{Fn}(W,2)\) we say that \(v\) is \emph{open for \(p\)} if \(p(u)=0\) for all \(u\in\operatorname{dom}p\) with
+\(u\prec v\), and \(p(v)=1\) if \(v\in\operatorname{dom}p\). For \(J\subseteq W\) let \(J_p\) be the set of \(v\in J\) that
+are open for \(p\).
+
+\begin{lem}\label{lem:secure}
+Let \(J\subseteq W\), \(p\in\operatorname{Fn}(W,2)\), \(\otp J=\omega^\gamma\) with \(\gamma>0\), and \(J_p=J\). There are \(p'\le p\) and a full \(J'\subseteq J\) with \(J'_{p'}=J'\) such that
+\(J'_q\) is full in \(J'\) for every \(q\le p'\).
+\end{lem}
+\begin{proof}
+Otherwise we construct \(p_0=p\ge p_1\ge\cdots\), full sets \(J_0=J\supseteq J_1\supseteq\cdots\) with \((J_n)_{p_n}=J_n\), and
+\(u_0\prec u_1\prec\cdots\), a contradiction. Given \(p_n,J_n\), choose \(q\le p_n\) such that \((J_n)_q\) is not full. An
+element of \(J_n\setminus(J_n)_q\) either belongs to the finite set \(\operatorname{dom}q\) or has some \(u\prec v\) with \(u\in\operatorname{dom}q\) and
+\(q(u)=1\). By \ref{F1} there is \(u_n\in\operatorname{dom}q\) with \(q(u_n)=1\) such that \(J_{n+1}=\{v\in J_n:u_n\prec v\}\) is full.
+Here \(u_n\notin\operatorname{dom}p_n\), since otherwise \(p_n(u_n)=1\) and the elements of \(J_{n+1}\) would not be open for \(p_n\). If
+\(u\prec u_n\) and \(u\in\operatorname{dom}p_n\), then \(p_n(u)=0\) for the same reason. Let \(p_{n+1}\) extend \(p_n\) by the value \(0\) at \(u_n\)
+and at all points below \(u_n\). Every element of \(J_{n+1}\) is open for \(p_{n+1}\). Finally let \(n\ge1\). An element of \(J_{n+1}\) lies above
+both \(u_{n-1}\) and \(u_n\), so these are comparable. As \(\operatorname{dom}p_n\) contains \(u_{n-1}\) and all points below it, and
+\(u_n\notin\operatorname{dom}p_n\), we get \(u_{n-1}\prec u_n\).
+\end{proof}
+
+\begin{prop}\label{prop:generic}
+Let \(J\subseteq W\), \(p\in\operatorname{Fn}(W,2)\), \(\otp J=\omega^\gamma\), \(\gamma\ge0\), and \(J_p=J\). Some \(q\le p\) forces \(\otp(N_\varphi\cap J)=\omega^\gamma\), where \(\varphi\) is
+the generic function.
+\end{prop}
+\begin{proof}
+We use induction on \(\gamma\) for all \(J\) and \(p\). If \(J=\{v\}\), extend \(p\) by the value \(1\) at \(v\) and \(0\) at all points below \(v\). Let
+\(\gamma>0\) and take \(p',J'\) from Lemma~\ref{lem:secure}. Let \(\zeta<\gamma\), \(x\in J'\) and \(q\le p'\). The set
+\(\{v\in J'_q:v>x\}\) has type \(\omega^\gamma\). Let \(K\) be its initial segment of type \(\omega^\zeta\). It is bounded in
+\(J'\) and all its elements are open for \(q\). By the induction hypothesis some \(r\le q\) forces
+\(\otp(N_\varphi\cap K)=\omega^\zeta\). By density \(p'\) forces that for all \(\zeta<\gamma\) and \(x\in J'\) there is a bounded
+subset \(K\) of \(J'\) above \(x\) with \(\otp(N_\varphi\cap K)=\omega^\zeta\). If \(\gamma\) is a limit, this gives
+\(\otp(N_\varphi\cap J')\ge\omega^\zeta\) for every \(\zeta<\gamma\). If \(\gamma=\zeta+1\), it gives infinitely many successive sets
+\(K\), so \(\otp(N_\varphi\cap J')\ge\omega^\zeta\cdot\omega\). In both cases the type is \(\omega^\gamma\).
+\end{proof}
+
+\begin{thm}\label{thm:small}\leavevmode
+\begin{enumerate}[label=(\alph*)]
+\item Let \(\chi\) be an uncountable cardinal. After adding \(\chi\) Cohen reals, \(P(\alpha)\) holds for every nonzero
+limit ordinal \(\alpha\) with \(|\alpha|<\chi\).
+\item Let \(\mu\) be an infinite cardinal such that Martin's axiom holds for \(\mu\) dense subsets of
+\(\operatorname{Fn}(\mu,2)\). Then \(P(\alpha)\) holds for every nonzero limit ordinal \(\alpha<\mu^+\). In particular
+\(P(\alpha)\) holds in \(\ZFC\) for all countable limit ordinals.
+\end{enumerate}
+\end{thm}
+\begin{proof}
+(a) In this proof \(V\) denotes the ground model. By Lemma~\ref{lem:sums} we may assume \(\alpha=\omega^\delta\), \(\delta>0\). The forcing \(\operatorname{Fn}(\chi\times\omega,\omega)\) that adds
+\(\chi\) Cohen reals is equivalent to \(\operatorname{Fn}(\chi,2)\). Let \(\Gamma\in V[G]\) be a rayless graph on \(\alpha\). By the
+countable chain condition there is \(S\subseteq\chi\) in \(V\) with \(|S|\le\max(\aleph_0,|\alpha|)<\chi\) and
+\(\Gamma\in V_1=V[G\res S]\). In \(V_1\) the graph \(\Gamma\) is rayless, so it has a normal order \(\prec\) there. Let \(j\in V\) be an
+injection of \(\alpha\) into \(\chi\setminus S\). Then \(\varphi=G\circ j\) is \(\operatorname{Fn}(\alpha,2)\)-generic over \(V_1\). Apply Proposition~\ref{prop:generic} in \(V_1\) with
+\(W=J=\alpha\) and \(p=\varnothing\) to get \(q\) forcing \(\otp N_\varphi=\alpha\). Changing \(\varphi\) on \(\operatorname{dom}q\) to agree with \(q\)
+gives a generic function \(\varphi^*\in V[G]\) extending \(q\), and \(N_{\varphi^*}\) is an independent set of type \(\alpha\).
+
+(b) Again let \(\alpha=\omega^\delta\). Take an elementary submodel \(M\) of a sufficiently large \(H_\rho\) with \(|M|=\mu\) and
+\(\mu\cup\{\Gamma,\prec\}\subseteq M\). Then \(\alpha\subseteq M\). Let \(q\in M\) be as in Proposition~\ref{prop:generic} for \(W=J=\alpha\). There
+is a function \(\varphi:\alpha\to2\) extending \(q\) that meets all dense sets in \(M\): transfer the hypothesis from \(\operatorname{Fn}(\mu,2)\) to \(\operatorname{Fn}(\alpha,2)\) along an injection
+\(\alpha\to\mu\) in \(M\), and change the resulting function on \(\operatorname{dom}q\). This function is generic over the transitive collapse of \(M\), and the collapse fixes
+\(\alpha\), \(\Gamma\) and \(\prec\). So \(N_\varphi\) has type \(\alpha\) in the generic extension of the collapse, hence in \(V\). For
+\(\mu=\aleph_0\) the hypothesis is a theorem of \(\ZFC\).
+\end{proof}
+Part (b) refines Larson's theorem \cite{Larson1990} that Martin's axiom implies \(P(\alpha)\) for limit \(\alpha<2^{\aleph_0}\). We have not had access to
+the text of \cite{Larson1990}, only to its published review, and we make no claim of novelty for (b).
+The countable case is due to Erd\H os, Hajnal and Milner \cite{EHM1970}. Atharva \cite{AtharvaNull2026} proved a parallel result for measure: \(P(\alpha)\) holds for every limit ordinal \(\alpha\) whose
+cardinality is smaller than the covering number of the null ideal. In particular \(P(\omega_1^{\omega+2})\) holds after adding \(\aleph_2\) random reals to a model of \(\CH\).

@@ -1,0 +1,81 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[inner=26mm,outer=26mm,top=27mm,bottom=28mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,lmodern,xcolor,fancyhdr,microtype,booktabs,longtable,array,hyperref,enumitem,needspace}
+\definecolor{accent}{HTML}{04645D}
+\definecolor{dim}{HTML}{4B6070}
+\definecolor{titleink}{HTML}{123A50}
+\definecolor{contact}{HTML}{006957}
+\hypersetup{colorlinks=true,linkcolor=accent,urlcolor=accent,citecolor=accent}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem*{claim}{Claim}
+\theoremstyle{definition}
+\newtheorem{definition}[thm]{Definition}
+\newtheorem{example}[thm]{Example}
+\newtheorem{remark}[thm]{Remark}
+\numberwithin{equation}{section}
+\setlist{itemsep=3pt,topsep=5pt,parsep=0pt}
+\newcommand{\paperversion}{Version 1.0}
+\newcommand{\paperdate}{27 December 2026}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dim}ERD\H OS PROBLEM \#601}
+\fancyhead[R]{\small\sffamily\color{dim}Rayless graphs on ordinals}
+\fancyfoot[L]{\small\color{dim}J. Rusakiewicz Serna\enspace$\cdot$\enspace \paperversion\enspace$\cdot$\enspace \paperdate}
+\fancyfoot[R]{\sffamily\color{accent}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\footrulewidth}{0pt}
+\newcommand{\topmatter}[2]{%
+\thispagestyle{fancy}
+\begingroup
+\setlength{\parskip}{0pt}
+\raggedright
+{\rmfamily\bfseries\fontsize{22}{28}\selectfont\color{titleink}#1\par}
+\vspace{8pt}
+\noindent{\sffamily\bfseries\large\color{titleink}Juan Rusakiewicz Serna}\par
+\vspace{2pt}
+{\itshape Independent Researcher, Spain\par}
+{\hypersetup{urlcolor=contact}\href{mailto:juan@rusakiewicz.com}{juan@rusakiewicz.com}\enspace$\cdot$\enspace ORCID \href{https://orcid.org/0009-0005-3830-8689}{0009-0005-3830-8689}\par}
+\endgroup
+\vspace{8pt}
+\noindent\textbf{Abstract.} #2\par\medskip}
+\newcommand{\code}[1]{\texttt{\small\renewcommand{\_}{\textunderscore\allowbreak}#1}}
+\newcommand{\ZFC}{\mathsf{ZFC}}
+\newcommand{\CH}{\mathsf{CH}}
+\newcommand{\GCH}{\mathsf{GCH}}
+\newcommand{\Con}{\operatorname{Con}}
+\newcommand{\cf}{\operatorname{cf}}
+\newcommand{\otp}{\operatorname{otp}}
+\newcommand{\ran}{\operatorname{ran}}
+\newcommand{\Free}{\operatorname{Free}}
+\newcommand{\Ord}{\mathrm{Ord}}
+\newcommand{\const}[1]{\mathbf{c}_{#1}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\res}{\mathbin{\upharpoonright}}
+\newcommand{\cat}{{}^\frown}
+\newcommand{\dn}{\mathfrak d}
+\newcommand{\U}{\mathsf{U}}
+\newcommand{\seq}[1]{{#1}^{<\omega}}
+\newcommand{\erd}[1]{#1\to(\omega)^{<\omega}_2}
+\newcommand{\SM}{\operatorname{SM}}
+\setlength{\parskip}{2pt}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{2em}
+\widowpenalty=9000\clubpenalty=9000
+\raggedbottom
+\let\plainthebibliography\thebibliography
+\renewcommand{\thebibliography}[1]{\plainthebibliography{#1}\setlength{\itemsep}{3pt plus 1pt}\interlinepenalty=5000}
+
+\usepackage{newunicodechar}
+\newunicodechar{α}{\ensuremath{\alpha}}
+\newunicodechar{θ}{\ensuremath{\theta}}
+\newunicodechar{κ}{\ensuremath{\kappa}}
+\newunicodechar{∀}{\ensuremath{\forall}}
+\newunicodechar{∃}{\ensuremath{\exists}}
+\newunicodechar{∧}{\ensuremath{\wedge}}
+\newunicodechar{∨}{\ensuremath{\vee}}
+\newunicodechar{→}{\ensuremath{\to}}
+\newunicodechar{↔}{\ensuremath{\leftrightarrow}}
+\newunicodechar{∪}{\ensuremath{\cup}}
+\newunicodechar{ℕ}{\ensuremath{\mathbb N}}

@@ -1,0 +1,4 @@
+'Official.at_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Official.erdos_hajnal_milner_1970' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Official.erdos_601.variants.universal.refuted_under_ch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Official.omega_1_omega_plus_2.refuted_under_ch' depends on axioms: [propext, Classical.choice, Quot.sound]

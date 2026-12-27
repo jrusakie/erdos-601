@@ -1,0 +1,1116 @@
+{
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "bytes": 132501417,
+  "declarations": 16245,
+  "expressions": 2335909,
+  "levels": 515,
+  "metadata": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "version": "4.36.0"
+    }
+  },
+  "names": 117741,
+  "selected_expressions": 211381,
+  "selected_sha256": "ade55dcd2bfec2e4cffc74681ca19c6005c99683f62375cddf3ab20c4138521f",
+  "sha256": "dd8e81fb51393fa528cc50064ed78f3274449ae9735496a27eac3fd61fefb155",
+  "targets": {
+    "Interna.Equiconsistencia.consistent_of_L": {
+      "type": 549187,
+      "value": 549247
+    },
+    "Interna.Equiconsistencia.derives_itp_over": {
+      "type": 548871,
+      "value": 549027
+    },
+    "Interna.Equiconsistencia.erd_L": {
+      "type": 738984,
+      "value": 739169
+    },
+    "Interna.Equiconsistencia.erd_derives_forceable_both": {
+      "type": 1201599,
+      "value": 1202388
+    },
+    "Interna.Equiconsistencia.erd_of": {
+      "type": 645077,
+      "value": 645294
+    },
+    "Interna.Equiconsistencia.exists_free": {
+      "type": 1323735,
+      "value": 1324829
+    },
+    "Interna.Equiconsistencia.exists_free_reg": {
+      "type": 760789,
+      "value": 761804
+    },
+    "Interna.Equiconsistencia.exists_succ": {
+      "type": 742039,
+      "value": 742471
+    },
+    "Interna.Equiconsistencia.ext_models": {
+      "type": 1199293,
+      "value": 1200562
+    },
+    "Interna.Equiconsistencia.gch_L'": {
+      "type": 1334029,
+      "value": 1334042
+    },
+    "Interna.Equiconsistencia.pc_of": {
+      "type": 1193715,
+      "value": 1193963
+    },
+    "Interna.Fidelidad.coe_mem_fs": {
+      "type": 1339621,
+      "value": 1339710
+    },
+    "Interna.Fidelidad.erdosOn_iff": {
+      "type": 1350883,
+      "value": 1352827
+    },
+    "Interna.Fidelidad.erdosOn_of_equiv": {
+      "type": 1354776,
+      "value": 1356047
+    },
+    "Interna.Fidelidad.exists_fs": {
+      "type": 1350508,
+      "value": 1350726
+    },
+    "Interna.Fidelidad.exists_isomorphism": {
+      "type": 1367957,
+      "value": 1368782
+    },
+    "Interna.Fidelidad.exists_path": {
+      "type": 1470879,
+      "value": 1471740
+    },
+    "Interna.Fidelidad.exists_same_graph": {
+      "type": 1472852,
+      "value": 1473137
+    },
+    "Interna.Fidelidad.exists_same_set": {
+      "type": 1473891,
+      "value": 1475544
+    },
+    "Interna.Fidelidad.finite_fs": {
+      "type": 1344295,
+      "value": 1344321
+    },
+    "Interna.Fidelidad.fs_equiv": {
+      "type": 1343468,
+      "value": 1343926
+    },
+    "Interna.Fidelidad.fs_equiv_iff": {
+      "type": 1348595,
+      "value": 1348732
+    },
+    "Interna.Fidelidad.fs_injective": {
+      "type": 1340365,
+      "value": 1340456
+    },
+    "Interna.Fidelidad.ix_mem": {
+      "type": 1475648,
+      "value": 1475804
+    },
+    "Interna.Fidelidad.mem_fs": {
+      "type": 1339286,
+      "value": 1339544
+    },
+    "Interna.Fidelidad.nu_succ": {
+      "type": 1470777,
+      "value": 1470835
+    },
+    "Interna.Fidelidad.read_ERD": {
+      "type": 1536246,
+      "value": 1537909
+    },
+    "Interna.Fidelidad.read_UNI": {
+      "type": 1558516,
+      "value": 1559669
+    },
+    "Interna.Fidelidad.realize_ERD_iff": {
+      "type": 1560272,
+      "value": 1560395
+    },
+    "Interna.Fidelidad.realize_UNI_iff": {
+      "type": 1564895,
+      "value": 1565105
+    },
+    "Interna.Fidelidad.same_iff": {
+      "type": 1562771,
+      "value": 1564891
+    },
+    "Interna.Fidelidad.type_iff": {
+      "type": 1560876,
+      "value": 1562713
+    },
+    "Interna.Fidelidad.zpair_cases": {
+      "type": 1473598,
+      "value": 1473845
+    },
+    "Interna.Fidelidad.zpair_comm": {
+      "type": 1472771,
+      "value": 1472842
+    },
+    "Interna.Final.coh_ne": {
+      "type": 833224,
+      "value": 833404
+    },
+    "Interna.Final.exists_reg": {
+      "type": 1565121,
+      "value": 1565291
+    },
+    "Interna.Final.forced_uni": {
+      "type": 1565547,
+      "value": 1566065
+    },
+    "Interna.Final.uni_ext": {
+      "type": 1565389,
+      "value": 1565524
+    },
+    "Interna.Proves.realize": {
+      "type": 1566093,
+      "value": 1566316
+    },
+    "Interna.consistent_ERD": {
+      "type": 1566325,
+      "value": 1566494
+    },
+    "Interna.consistent_ERD_of_UNI": {
+      "type": 1810965,
+      "value": 1810983
+    },
+    "Interna.consistent_UNI_PC": {
+      "type": 1812274,
+      "value": 1812554
+    },
+    "Interna.consistent_UNI_of_erdosRelation": {
+      "type": 1815744,
+      "value": 1815792
+    },
+    "Interna.consistent_not_UNI": {
+      "type": 1816410,
+      "value": 1816546
+    },
+    "Interna.equiconsistency": {
+      "type": 1816548,
+      "value": 1816554
+    },
+    "Interna.equiconsistency_UNI_ERD": {
+      "type": 1816555,
+      "value": 1816559
+    },
+    "Interna.erd_L_of_uni": {
+      "type": 1810809,
+      "value": 1810961
+    },
+    "Interna.erd_derives_forceable": {
+      "type": 1812559,
+      "value": 1812739
+    },
+    "Interna.free_L_of_uni": {
+      "type": 1810108,
+      "value": 1810805
+    },
+    "Interna.not_proves_UNI": {
+      "type": 1816766,
+      "value": 1816772
+    },
+    "Interna.not_proves_of_consistent": {
+      "type": 1816643,
+      "value": 1816750
+    },
+    "Interna.not_refutes_UNI": {
+      "type": 1816877,
+      "value": 1816882
+    },
+    "Interna.not_refutes_UNI_iff": {
+      "type": 1816884,
+      "value": 1816993
+    },
+    "Interna.not_refutes_of_consistent": {
+      "type": 1816780,
+      "value": 1816874
+    },
+    "Interna.realize_ERD": {
+      "type": 636366,
+      "value": 640295
+    },
+    "Interna.realize_PC": {
+      "type": 1191162,
+      "value": 1192730
+    },
+    "Interna.realize_UNI": {
+      "type": 882147,
+      "value": 889549
+    },
+    "Interna.relative_consistency": {
+      "type": 1812740,
+      "value": 1812746
+    },
+    "RaylessOrdinals.Ascent.exists_large_bounded": {
+      "type": 1876482,
+      "value": 1877252
+    },
+    "RaylessOrdinals.Ascent.exists_map_of_const": {
+      "type": 1928696,
+      "value": 1929978
+    },
+    "RaylessOrdinals.Ascent.rank_const_of_large_bounded": {
+      "type": 1930189,
+      "value": 1930605
+    },
+    "RaylessOrdinals.Ascent.setMapping_limit": {
+      "type": 1932146,
+      "value": 1932819
+    },
+    "RaylessOrdinals.Ascent.setMapping_smallCof": {
+      "type": 1932858,
+      "value": 1933015
+    },
+    "RaylessOrdinals.Ascent.setMapping_succ": {
+      "type": 1936125,
+      "value": 1936773
+    },
+    "RaylessOrdinals.Cohen.Agrees.compatible": {
+      "type": 1936913,
+      "value": 1937005
+    },
+    "RaylessOrdinals.Cohen.Agrees.weaken": {
+      "type": 1937042,
+      "value": 1937110
+    },
+    "RaylessOrdinals.Cohen.child_exists": {
+      "type": 1939191,
+      "value": 1943057
+    },
+    "RaylessOrdinals.Cohen.chosen_antichain": {
+      "type": 1943087,
+      "value": 1943108
+    },
+    "RaylessOrdinals.Cohen.exists_antichain_power": {
+      "type": 1995494,
+      "value": 2002190
+    },
+    "RaylessOrdinals.Cohen.exists_meeting": {
+      "type": 1989397,
+      "value": 1993209
+    },
+    "RaylessOrdinals.Cohen.exists_meeting_sequence": {
+      "type": 2002933,
+      "value": 2003427
+    },
+    "RaylessOrdinals.Cohen.extends_refl": {
+      "type": 2002469,
+      "value": 2002570
+    },
+    "RaylessOrdinals.Cohen.extends_trans": {
+      "type": 2002586,
+      "value": 2002864
+    },
+    "RaylessOrdinals.Cohen.mk_part_le": {
+      "type": 1988209,
+      "value": 1988584
+    },
+    "RaylessOrdinals.Cohen.positive_power": {
+      "type": 2012195,
+      "value": 2013180
+    },
+    "RaylessOrdinals.Descent.lexp_le_of_lt": {
+      "type": 2014525,
+      "value": 2014582
+    },
+    "RaylessOrdinals.Descent.lexp_lt_of_lt": {
+      "type": 2014616,
+      "value": 2014659
+    },
+    "RaylessOrdinals.Descent.one_lt_ord": {
+      "type": 2014462,
+      "value": 2014506
+    },
+    "RaylessOrdinals.Descent.rankGE_lexp": {
+      "type": 2020616,
+      "value": 2022506
+    },
+    "RaylessOrdinals.Descent.rank_of_setMapping_regular": {
+      "type": 2022637,
+      "value": 2023184
+    },
+    "RaylessOrdinals.Descent.rank_of_setMapping_succ": {
+      "type": 2027116,
+      "value": 2029447
+    },
+    "RaylessOrdinals.Descent.typeLT_lt_lexp": {
+      "type": 2020493,
+      "value": 2020527
+    },
+    "RaylessOrdinals.Descent.typeLT_univ": {
+      "type": 2022536,
+      "value": 2022548
+    },
+    "RaylessOrdinals.Erdos.codeColouring_toFinset": {
+      "type": 2050166,
+      "value": 2051137
+    },
+    "RaylessOrdinals.Erdos.countable_lists": {
+      "type": 2051803,
+      "value": 2051870
+    },
+    "RaylessOrdinals.Erdos.exists_strictMono_mem": {
+      "type": 2086610,
+      "value": 2086952
+    },
+    "RaylessOrdinals.Forest.NormalOn.iUnion": {
+      "type": 2004196,
+      "value": 2005031
+    },
+    "RaylessOrdinals.Forest.NormalOn.insert": {
+      "type": 2008427,
+      "value": 2009783
+    },
+    "RaylessOrdinals.Forest.comp_eq": {
+      "type": 2003989,
+      "value": 2004045
+    },
+    "RaylessOrdinals.Forest.comp_eq_insert": {
+      "type": 2010208,
+      "value": 2011033
+    },
+    "RaylessOrdinals.Forest.comp_mem": {
+      "type": 2005041,
+      "value": 2005106
+    },
+    "RaylessOrdinals.Forest.comp_mono": {
+      "type": 2010114,
+      "value": 2010170
+    },
+    "RaylessOrdinals.Forest.comp_symm": {
+      "type": 2003910,
+      "value": 2003979
+    },
+    "RaylessOrdinals.Forest.exists_normalOn_biUnion": {
+      "type": 2005144,
+      "value": 2007415
+    },
+    "RaylessOrdinals.Forest.exists_normalOn_comp": {
+      "type": 2011053,
+      "value": 2011681
+    },
+    "RaylessOrdinals.Forest.mem_comp_self": {
+      "type": 2009793,
+      "value": 2009814
+    },
+    "RaylessOrdinals.Forest.wellFounded_step": {
+      "type": 2007765,
+      "value": 2008259
+    },
+    "RaylessOrdinals.Free.aleph0_lt": {
+      "type": 2087039,
+      "value": 2087259
+    },
+    "RaylessOrdinals.GoodList.of_append": {
+      "type": 2087497,
+      "value": 2087593
+    },
+    "RaylessOrdinals.GoodList.of_append_right": {
+      "type": 2087599,
+      "value": 2087619
+    },
+    "RaylessOrdinals.NoRank.Reach.exists_stage": {
+      "type": 2088767,
+      "value": 2089447
+    },
+    "RaylessOrdinals.NoRank.Reach.finitary": {
+      "type": 2090418,
+      "value": 2090949
+    },
+    "RaylessOrdinals.NoRank.Reach.mono": {
+      "type": 2089465,
+      "value": 2089517
+    },
+    "RaylessOrdinals.NoRank.countable_reach": {
+      "type": 2092169,
+      "value": 2092358
+    },
+    "RaylessOrdinals.NoRank.descend_lt": {
+      "type": 2092692,
+      "value": 2092729
+    },
+    "RaylessOrdinals.NoRank.exists_bounded_below": {
+      "type": 2092753,
+      "value": 2093205
+    },
+    "RaylessOrdinals.NoRank.exists_list_reach": {
+      "type": 2089575,
+      "value": 2090405
+    },
+    "RaylessOrdinals.NoRank.finite_descend": {
+      "type": 2093635,
+      "value": 2093936
+    },
+    "RaylessOrdinals.NoRank.monotone_reachStage": {
+      "type": 2088734,
+      "value": 2088748
+    },
+    "RaylessOrdinals.NoRank.rankGE_descend": {
+      "type": 2093275,
+      "value": 2093614
+    },
+    "RaylessOrdinals.NoRank.reachStage_subset_succ": {
+      "type": 2088020,
+      "value": 2088702
+    },
+    "RaylessOrdinals.NoRank.stepBelow_lt": {
+      "type": 2092513,
+      "value": 2092678
+    },
+    "RaylessOrdinals.NormalOrder.comp": {
+      "type": 2094026,
+      "value": 2094089
+    },
+    "RaylessOrdinals.NormalOrder.exists_antichain": {
+      "type": 2106667,
+      "value": 2107849
+    },
+    "RaylessOrdinals.NormalOrder.exists_antichain_sum": {
+      "type": 2131245,
+      "value": 2132918
+    },
+    "RaylessOrdinals.NormalOrder.exists_pair": {
+      "type": 2126304,
+      "value": 2127673
+    },
+    "RaylessOrdinals.NormalOrder.exists_pair_of_below": {
+      "type": 2124743,
+      "value": 2126224
+    },
+    "RaylessOrdinals.NormalOrder.exists_pair_sum": {
+      "type": 2127722,
+      "value": 2131216
+    },
+    "RaylessOrdinals.NormalOrder.exists_tame": {
+      "type": 2134537,
+      "value": 2135438
+    },
+    "RaylessOrdinals.NormalOrder.isIndepSet": {
+      "type": 2012002,
+      "value": 2012044
+    },
+    "RaylessOrdinals.NormalOrder.ncard_lt": {
+      "type": 2105054,
+      "value": 2105103
+    },
+    "RaylessOrdinals.NormalOrder.rayless": {
+      "type": 2105233,
+      "value": 2105820
+    },
+    "RaylessOrdinals.NormalOrder.thin_family": {
+      "type": 2136007,
+      "value": 2139064
+    },
+    "RaylessOrdinals.Official.at_omega": {
+      "type": 2163794,
+      "value": 2163803
+    },
+    "RaylessOrdinals.Official.erdos_hajnal_milner_1970": {
+      "type": 2214945,
+      "value": 2215643
+    },
+    "RaylessOrdinals.Official.hasPathOrIndepSetOfType_iff": {
+      "type": 2215648,
+      "value": 2215650
+    },
+    "RaylessOrdinals.Official.not_omega_1_omega_plus_2_of_ch": {
+      "type": 2253343,
+      "value": 2253353
+    },
+    "RaylessOrdinals.Official.not_universal_of_ch": {
+      "type": 2253416,
+      "value": 2253426
+    },
+    "RaylessOrdinals.Official.omega_1_omega_plus_2_iff": {
+      "type": 2253322,
+      "value": 2253341
+    },
+    "RaylessOrdinals.Official.universal_iff": {
+      "type": 2253395,
+      "value": 2253396
+    },
+    "RaylessOrdinals.RankGE.absorb": {
+      "type": 2253966,
+      "value": 2254518
+    },
+    "RaylessOrdinals.RankGE.comp": {
+      "type": 1930057,
+      "value": 1930153
+    },
+    "RaylessOrdinals.RankGE.const_of_card_le": {
+      "type": 2254615,
+      "value": 2254669
+    },
+    "RaylessOrdinals.RankGE.const_of_countable": {
+      "type": 2252391,
+      "value": 2252650
+    },
+    "RaylessOrdinals.RankGE.const_self": {
+      "type": 2254674,
+      "value": 2254733
+    },
+    "RaylessOrdinals.RankGE.const_succ": {
+      "type": 2254742,
+      "value": 2254883
+    },
+    "RaylessOrdinals.RankGE.exists_comp": {
+      "type": 2254537,
+      "value": 2254605
+    },
+    "RaylessOrdinals.RankGE.finite": {
+      "type": 2202352,
+      "value": 2202837
+    },
+    "RaylessOrdinals.RankGE.mono": {
+      "type": 1924267,
+      "value": 1924707
+    },
+    "RaylessOrdinals.RankGE.of_finite_fibers": {
+      "type": 2252049,
+      "value": 2252299
+    },
+    "RaylessOrdinals.Rayless.comap": {
+      "type": 2094852,
+      "value": 2094950
+    },
+    "RaylessOrdinals.Rayless.map": {
+      "type": 2145654,
+      "value": 2146207
+    },
+    "RaylessOrdinals.SetMapping.mul": {
+      "type": 2248059,
+      "value": 2249874
+    },
+    "RaylessOrdinals.SetMapping.negative": {
+      "type": 2246511,
+      "value": 2246990
+    },
+    "RaylessOrdinals.SetMapping.of_type": {
+      "type": 2247092,
+      "value": 2247480
+    },
+    "RaylessOrdinals.Singular.Apart.symm": {
+      "type": 2254906,
+      "value": 2254940
+    },
+    "RaylessOrdinals.Singular.Good.congr": {
+      "type": 2257274,
+      "value": 2258410
+    },
+    "RaylessOrdinals.Singular.apart_of_early": {
+      "type": 2258669,
+      "value": 2258814
+    },
+    "RaylessOrdinals.Singular.chosen_congr": {
+      "type": 2256834,
+      "value": 2257003
+    },
+    "RaylessOrdinals.Singular.early_congr": {
+      "type": 2256470,
+      "value": 2256813
+    },
+    "RaylessOrdinals.Singular.exists_answer": {
+      "type": 2262396,
+      "value": 2265011
+    },
+    "RaylessOrdinals.Singular.exists_antichain": {
+      "type": 2284339,
+      "value": 2289535
+    },
+    "RaylessOrdinals.Singular.exists_batch": {
+      "type": 2278708,
+      "value": 2280613
+    },
+    "RaylessOrdinals.Singular.exists_children": {
+      "type": 2272077,
+      "value": 2278456
+    },
+    "RaylessOrdinals.Singular.exists_cofinal_cardinals": {
+      "type": 2265832,
+      "value": 2267846
+    },
+    "RaylessOrdinals.Singular.exists_recursion": {
+      "type": 2268148,
+      "value": 2268431
+    },
+    "RaylessOrdinals.Singular.exists_stage": {
+      "type": 2280724,
+      "value": 2283950
+    },
+    "RaylessOrdinals.Singular.exists_subset_type_eq": {
+      "type": 2271594,
+      "value": 2271854
+    },
+    "RaylessOrdinals.Singular.le_mk_of_opow_le": {
+      "type": 2261508,
+      "value": 2261575
+    },
+    "RaylessOrdinals.Singular.mem_chosen_of_early": {
+      "type": 2258490,
+      "value": 2258613
+    },
+    "RaylessOrdinals.Singular.mem_rest_or": {
+      "type": 2259820,
+      "value": 2261496
+    },
+    "RaylessOrdinals.Singular.mk_iUnion_le_of_le": {
+      "type": 2258867,
+      "value": 2258914
+    },
+    "RaylessOrdinals.Singular.mk_iUnion_lt_of_lt_cof": {
+      "type": 2261844,
+      "value": 2261871
+    },
+    "RaylessOrdinals.Singular.mk_requests_le": {
+      "type": 2258941,
+      "value": 2259296
+    },
+    "RaylessOrdinals.Singular.mk_shadow_lt": {
+      "type": 2261961,
+      "value": 2262198
+    },
+    "RaylessOrdinals.Singular.not_rel_of_early": {
+      "type": 2259526,
+      "value": 2259691
+    },
+    "RaylessOrdinals.Singular.opow_le_type_diff": {
+      "type": 2261639,
+      "value": 2261830
+    },
+    "RaylessOrdinals.Singular.requests_congr": {
+      "type": 2257044,
+      "value": 2257137
+    },
+    "RaylessOrdinals.Singular.type_univ_set": {
+      "type": 2022536,
+      "value": 2268111
+    },
+    "RaylessOrdinals.WordCode.below.lastRank_lt": {
+      "type": 2244514,
+      "value": 2245265
+    },
+    "RaylessOrdinals.WordCode.below.length_lt": {
+      "type": 2235781,
+      "value": 2235975
+    },
+    "RaylessOrdinals.WordCode.below.trichotomy": {
+      "type": 2243030,
+      "value": 2243985
+    },
+    "RaylessOrdinals.WordCode.normalOrder_below": {
+      "type": 2245275,
+      "value": 2245840
+    },
+    "RaylessOrdinals.WordCode.thin_image": {
+      "type": 2245860,
+      "value": 2246156
+    },
+    "RaylessOrdinals.add_opow_add_lt": {
+      "type": 2153329,
+      "value": 2153518
+    },
+    "RaylessOrdinals.aleph_add_two_le_power": {
+      "type": 2307681,
+      "value": 2307804
+    },
+    "RaylessOrdinals.aleph_one_power_le": {
+      "type": 2250977,
+      "value": 2251028
+    },
+    "RaylessOrdinals.card_ord_opow_le": {
+      "type": 2246998,
+      "value": 2247041
+    },
+    "RaylessOrdinals.card_rank_le": {
+      "type": 2299962,
+      "value": 2300202
+    },
+    "RaylessOrdinals.classification": {
+      "type": 2249894,
+      "value": 2250026
+    },
+    "RaylessOrdinals.closureSet_mono": {
+      "type": 2087349,
+      "value": 2087485
+    },
+    "RaylessOrdinals.cohenMA_aleph0": {
+      "type": 2163555,
+      "value": 2163773
+    },
+    "RaylessOrdinals.countable_closureSet": {
+      "type": 2302775,
+      "value": 2303113
+    },
+    "RaylessOrdinals.exists_absorb": {
+      "type": 2303163,
+      "value": 2303586
+    },
+    "RaylessOrdinals.exists_bounded_on_large": {
+      "type": 2307840,
+      "value": 2308791
+    },
+    "RaylessOrdinals.exists_eq_add_of_mem_CNF": {
+      "type": 2140388,
+      "value": 2141109
+    },
+    "RaylessOrdinals.exists_expansion": {
+      "type": 2268572,
+      "value": 2271559
+    },
+    "RaylessOrdinals.exists_graph": {
+      "type": 2246190,
+      "value": 2246500
+    },
+    "RaylessOrdinals.exists_injective_mem": {
+      "type": 2187374,
+      "value": 2187961
+    },
+    "RaylessOrdinals.exists_labels": {
+      "type": 2189354,
+      "value": 2190196
+    },
+    "RaylessOrdinals.exists_labels_one": {
+      "type": 2187998,
+      "value": 2189282
+    },
+    "RaylessOrdinals.exists_normalOrder": {
+      "type": 2011784,
+      "value": 2011971
+    },
+    "RaylessOrdinals.exists_not_rankGE": {
+      "type": 2311127,
+      "value": 2311517
+    },
+    "RaylessOrdinals.exists_sum_eq": {
+      "type": 2160432,
+      "value": 2161404
+    },
+    "RaylessOrdinals.exists_unbounded_below": {
+      "type": 2309885,
+      "value": 2310775
+    },
+    "RaylessOrdinals.expansionCost_lt": {
+      "type": 2284054,
+      "value": 2284126
+    },
+    "RaylessOrdinals.finite_labels_of_bounded": {
+      "type": 2186604,
+      "value": 2187356
+    },
+    "RaylessOrdinals.free_iff": {
+      "type": 2311527,
+      "value": 2311609
+    },
+    "RaylessOrdinals.free_iff_rankOf": {
+      "type": 2312204,
+      "value": 2312355
+    },
+    "RaylessOrdinals.free_of_erdos": {
+      "type": 2326027,
+      "value": 2329541
+    },
+    "RaylessOrdinals.free_of_free_succ": {
+      "type": 2306416,
+      "value": 2306766
+    },
+    "RaylessOrdinals.free_of_universal": {
+      "type": 2307424,
+      "value": 2307505
+    },
+    "RaylessOrdinals.isSuccLimit_ord_opow": {
+      "type": 2253358,
+      "value": 2253368
+    },
+    "RaylessOrdinals.jump_of_not_free": {
+      "type": 2305305,
+      "value": 2306411
+    },
+    "RaylessOrdinals.labelByHeight_eq": {
+      "type": 2183665,
+      "value": 2184082
+    },
+    "RaylessOrdinals.le_rankOf_const": {
+      "type": 2312084,
+      "value": 2312196
+    },
+    "RaylessOrdinals.mk_Iio_ix_lt": {
+      "type": 2289554,
+      "value": 2289705
+    },
+    "RaylessOrdinals.mk_le_mk_ix": {
+      "type": 2329557,
+      "value": 2329589
+    },
+    "RaylessOrdinals.mul_lt_opow_ord": {
+      "type": 2247670,
+      "value": 2248049
+    },
+    "RaylessOrdinals.negative_of_ch": {
+      "type": 2253151,
+      "value": 2253317
+    },
+    "RaylessOrdinals.negative_of_not_free": {
+      "type": 2306980,
+      "value": 2307420
+    },
+    "RaylessOrdinals.no_descending_seq": {
+      "type": 2310939,
+      "value": 2311120
+    },
+    "RaylessOrdinals.no_rank_of_free": {
+      "type": 2290347,
+      "value": 2293982
+    },
+    "RaylessOrdinals.notMem_closureSet_of_good": {
+      "type": 2296864,
+      "value": 2297874
+    },
+    "RaylessOrdinals.not_ch_of_universal": {
+      "type": 2253371,
+      "value": 2253389
+    },
+    "RaylessOrdinals.not_free_aleph": {
+      "type": 2306864,
+      "value": 2306968
+    },
+    "RaylessOrdinals.not_obstruction_aleph_one": {
+      "type": 2213374,
+      "value": 2214665
+    },
+    "RaylessOrdinals.not_rankGE_nat": {
+      "type": 2202846,
+      "value": 2202924
+    },
+    "RaylessOrdinals.not_setMapping_one": {
+      "type": 2201572,
+      "value": 2201905
+    },
+    "RaylessOrdinals.obstruction_aleph_one": {
+      "type": 2252655,
+      "value": 2253056
+    },
+    "RaylessOrdinals.obstruction_of_setMapping": {
+      "type": 2207545,
+      "value": 2208114
+    },
+    "RaylessOrdinals.obstruction_succ_iff": {
+      "type": 2329652,
+      "value": 2330292
+    },
+    "RaylessOrdinals.obstruction_succ_limit_iff": {
+      "type": 2330313,
+      "value": 2331637
+    },
+    "RaylessOrdinals.omega0_opow_eq": {
+      "type": 2331645,
+      "value": 2331714
+    },
+    "RaylessOrdinals.omega0_opow_lt_ord": {
+      "type": 2181312,
+      "value": 2181355
+    },
+    "RaylessOrdinals.omega0_opow_ord": {
+      "type": 2181205,
+      "value": 2181252
+    },
+    "RaylessOrdinals.one_lt_ord_aleph_one": {
+      "type": 2214839,
+      "value": 2214875
+    },
+    "RaylessOrdinals.ord_aleph_one_ne_zero": {
+      "type": 2331716,
+      "value": 2331722
+    },
+    "RaylessOrdinals.ord_opow": {
+      "type": 2181260,
+      "value": 2181305
+    },
+    "RaylessOrdinals.parallel_antichains": {
+      "type": 2190257,
+      "value": 2191852
+    },
+    "RaylessOrdinals.pos_of_mem_CNF": {
+      "type": 2162701,
+      "value": 2163194
+    },
+    "RaylessOrdinals.positive_below": {
+      "type": 2214678,
+      "value": 2214796
+    },
+    "RaylessOrdinals.positive_below_of_ch": {
+      "type": 2331728,
+      "value": 2331837
+    },
+    "RaylessOrdinals.positive_iff_lt_threshold": {
+      "type": 2332199,
+      "value": 2332450
+    },
+    "RaylessOrdinals.positive_iff_of_ch": {
+      "type": 2253067,
+      "value": 2253146
+    },
+    "RaylessOrdinals.positive_iff_of_gch": {
+      "type": 2334155,
+      "value": 2334185
+    },
+    "RaylessOrdinals.positive_iff_of_limit": {
+      "type": 2334217,
+      "value": 2334457
+    },
+    "RaylessOrdinals.positive_iff_of_succ": {
+      "type": 2334482,
+      "value": 2334672
+    },
+    "RaylessOrdinals.positive_iff_of_type": {
+      "type": 2141228,
+      "value": 2142945
+    },
+    "RaylessOrdinals.positive_iff_rankOf_of_limit": {
+      "type": 2334707,
+      "value": 2334824
+    },
+    "RaylessOrdinals.positive_iff_rankOf_of_succ": {
+      "type": 2334839,
+      "value": 2334995
+    },
+    "RaylessOrdinals.positive_iff_terms": {
+      "type": 2163201,
+      "value": 2163396
+    },
+    "RaylessOrdinals.positive_of_cohenMA": {
+      "type": 2163477,
+      "value": 2163507
+    },
+    "RaylessOrdinals.positive_of_cohenMA_aleph_one": {
+      "type": 2335000,
+      "value": 2335010
+    },
+    "RaylessOrdinals.positive_of_countable": {
+      "type": 2163777,
+      "value": 2163788
+    },
+    "RaylessOrdinals.positive_of_finite_exponent": {
+      "type": 2202937,
+      "value": 2203121
+    },
+    "RaylessOrdinals.positive_of_free": {
+      "type": 2335014,
+      "value": 2335770
+    },
+    "RaylessOrdinals.positive_of_lt_threshold": {
+      "type": 2331841,
+      "value": 2332192
+    },
+    "RaylessOrdinals.positive_of_no_rank": {
+      "type": 2201953,
+      "value": 2202341
+    },
+    "RaylessOrdinals.positive_of_not_obstruction": {
+      "type": 2208127,
+      "value": 2208223
+    },
+    "RaylessOrdinals.positive_of_powers": {
+      "type": 2163403,
+      "value": 2163471
+    },
+    "RaylessOrdinals.positive_of_singular": {
+      "type": 2333195,
+      "value": 2333529
+    },
+    "RaylessOrdinals.positive_opow_iff_of_gch": {
+      "type": 2333620,
+      "value": 2334130
+    },
+    "RaylessOrdinals.positive_sum": {
+      "type": 2161439,
+      "value": 2162648
+    },
+    "RaylessOrdinals.positive_term": {
+      "type": 2153530,
+      "value": 2158752
+    },
+    "RaylessOrdinals.power_le_succ_of_gch": {
+      "type": 2332627,
+      "value": 2332709
+    },
+    "RaylessOrdinals.power_ne_of_universal": {
+      "type": 2307554,
+      "value": 2307675
+    },
+    "RaylessOrdinals.rankGE_iff": {
+      "type": 2309073,
+      "value": 2309195
+    },
+    "RaylessOrdinals.rankGE_iff_le_rankOf": {
+      "type": 2311795,
+      "value": 2312078
+    },
+    "RaylessOrdinals.rankGE_treeValue": {
+      "type": 2303805,
+      "value": 2305290
+    },
+    "RaylessOrdinals.rank_of_setMapping": {
+      "type": 2201921,
+      "value": 2201935
+    },
+    "RaylessOrdinals.regular_power_le_of_gch": {
+      "type": 2332753,
+      "value": 2333189
+    },
+    "RaylessOrdinals.setMapping_of_negative": {
+      "type": 2192095,
+      "value": 2201329
+    },
+    "RaylessOrdinals.setMapping_of_obstruction": {
+      "type": 2215713,
+      "value": 2216206
+    },
+    "RaylessOrdinals.singular_power_lt_of_gch": {
+      "type": 2333533,
+      "value": 2333602
+    },
+    "RaylessOrdinals.succ_power_le": {
+      "type": 2250846,
+      "value": 2250967
+    },
+    "RaylessOrdinals.uncountable_ix": {
+      "type": 2311619,
+      "value": 2311651
+    },
+    "RaylessOrdinals.universal_iff_of_free": {
+      "type": 2335777,
+      "value": 2335830
+    },
+    "RaylessOrdinals.universal_of_free_of_cohenMA": {
+      "type": 2335838,
+      "value": 2335908
+    },
+    "RaylessOrdinals.wellFounded_goodExt": {
+      "type": 2298009,
+      "value": 2299037
+    }
+  },
+  "wrong_type": {
+    "new": 1920,
+    "offset": 31825494,
+    "old": 548871,
+    "target": "Interna.Equiconsistencia.derives_itp_over"
+  }
+}

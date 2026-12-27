@@ -1,0 +1,53 @@
+name = "erdos601"
+defaultTargets = ["Erdos601"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+# One thread per Lean process. LEAN_NUM_THREADS bounds the number of parallel jobs.
+
+# Root of the project. It imports the two parts below.
+[[lean_lib]]
+name = "Erdos601"
+weakLeanArgs = ["-j1"]
+
+# Part 1: theorems about ordinals and graphs, over Mathlib.
+[[lean_lib]]
+name = "RaylessOrdinals"
+globs = ["RaylessOrdinals.*"]
+weakLeanArgs = ["-j1"]
+
+# Part 2: consistency statements about sentences of set theory. OAI, Puente, Positiva and
+# Erdos1176 are the framework of an earlier project, unchanged. See NOTICE.
+[[lean_lib]]
+name = "OAI"
+globs = ["OAI.+"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
+weakLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "Puente"
+globs = ["Puente.+"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
+weakLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "Positiva"
+globs = ["Positiva.+"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
+weakLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "Erdos1176"
+globs = ["Erdos1176.+"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
+weakLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "Interna"
+globs = ["Interna.*"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
+weakLeanArgs = ["-j1"]

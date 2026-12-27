@@ -1,0 +1,19 @@
+{
+  "command": "lake build --no-ansi RaylessOrdinals OAI Puente Positiva Erdos1176 Interna Erdos601",
+  "cpu_seconds": 2583.91,
+  "exit": 0,
+  "jobs": 6,
+  "largest_process_rss_bytes": 5938315264,
+  "log": "build.log",
+  "log_sha256": "eb0b68871fc80d922fe4c6043b3886535bb92cc5be6c1b59fb63fbbe33430861",
+  "modules_built": 166,
+  "modules_replayed": 0,
+  "seconds": 2114.32,
+  "total_lake_jobs": 18588,
+  "warnings": {
+    "module-system": 14,
+    "unused-section-variable": 52,
+    "unused-simp-argument": 7,
+    "unused-variable": 30
+  }
+}

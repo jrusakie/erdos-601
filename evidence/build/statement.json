@@ -1,0 +1,22 @@
+[
+  {
+    "declaration": "def HasPathOrIndepSetOfType",
+    "file": "RaylessOrdinals/Basic.lean",
+    "normalized_sha256": "19563ccdd2d6acd4c6130c49663ebe7b884698a9e968425b1743b174c90453f7"
+  },
+  {
+    "declaration": "def HasPathOrIndepSetOfType",
+    "file": "RaylessOrdinals/OfficialStatement.lean",
+    "normalized_sha256": "19563ccdd2d6acd4c6130c49663ebe7b884698a9e968425b1743b174c90453f7"
+  },
+  {
+    "declaration": "theorem erdos_hajnal_milner_1970 :",
+    "file": "RaylessOrdinals/OfficialStatement.lean",
+    "normalized_sha256": "18d08fd10775039f11ba8e955c008e66f59972b03abf1fabe43c201cb449d7ea"
+  },
+  {
+    "declaration": "theorem at_omega :",
+    "file": "RaylessOrdinals/OfficialStatement.lean",
+    "normalized_sha256": "b1343fc136b5873fc7a058e441cc7e11d41315cb35643cdc51486afb42aacd0c"
+  }
+]

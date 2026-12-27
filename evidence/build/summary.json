@@ -1,0 +1,110 @@
+{
+  "audit": null,
+  "bridge": {
+    "command": "lean -j1 -DwarningAsError=true Bridge.lean",
+    "cpu_seconds": 3.94,
+    "exit": 0,
+    "largest_process_rss_bytes": 5824856064,
+    "log": "bridge.log",
+    "log_sha256": "2f35737963d90380b38da03e0111e58d45e271f0603a9a20d064d16b454632ac",
+    "predicates": [
+      "RaylessOrdinals.HasPathOrIndepSetOfType",
+      "RaylessOrdinals.Official.HasPathOrIndepSetOfType"
+    ],
+    "seconds": 4.01,
+    "source_sha256": "e947761b3f4899098be037a611daabf6443fb00543c0c63a1709414c8c25e253",
+    "statements": [
+      "at_omega",
+      "erdos_hajnal_milner_1970",
+      "erdos_601.variants.universal.refuted_under_ch",
+      "omega_1_omega_plus_2.refuted_under_ch"
+    ]
+  },
+  "build": {
+    "command": "lake build --no-ansi RaylessOrdinals OAI Puente Positiva Erdos1176 Interna Erdos601",
+    "cpu_seconds": 2583.91,
+    "exit": 0,
+    "jobs": 6,
+    "largest_process_rss_bytes": 5938315264,
+    "log": "build.log",
+    "log_sha256": "eb0b68871fc80d922fe4c6043b3886535bb92cc5be6c1b59fb63fbbe33430861",
+    "modules_built": 166,
+    "modules_replayed": 0,
+    "seconds": 2114.32,
+    "total_lake_jobs": 18588,
+    "warnings": {
+      "module-system": 14,
+      "unused-section-variable": 52,
+      "unused-simp-argument": 7,
+      "unused-variable": 30
+    }
+  },
+  "controls": null,
+  "declarations": {
+    "axiom_sets": {
+      "Classical.choice": 6,
+      "Classical.choice, Quot.sound, propext": 3311,
+      "Quot.sound": 12,
+      "Quot.sound, propext": 539,
+      "none": 885,
+      "propext": 257
+    },
+    "command": "lean -j1 -DwarningAsError=true Declarations.lean",
+    "cpu_seconds": 4.97,
+    "declarations": 5010,
+    "exit": 0,
+    "kinds": {
+      "compiler": 36,
+      "constructor": 145,
+      "def": 1311,
+      "inductive": 71,
+      "recursor": 71,
+      "theorem": 3376
+    },
+    "largest_process_rss_bytes": 6100271104,
+    "log": "declarations.log",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "seconds": 6.61,
+    "table_sha256": "2bd17f7620981081aa4432deecb2c93d7333649e6654c84711600fe48386264a"
+  },
+  "kernels": null,
+  "sources": {
+    "distributed_files": 187,
+    "inventory_sha256": "c43a9b8d276037de2686b0714fe414568fa3ed0d2718da8c9443b05938844de1",
+    "lines": 33534,
+    "modules": 166,
+    "packages": {
+      "Cli": "50810f72af7618bee62fe9800dc26e806c188703",
+      "LeanSearchClient": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+      "Qq": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+      "aesop": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+      "batteries": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "importGraph": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+      "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "plausible": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+      "proofwidgets": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+    }
+  },
+  "statement": [
+    {
+      "declaration": "def HasPathOrIndepSetOfType",
+      "file": "RaylessOrdinals/Basic.lean",
+      "normalized_sha256": "19563ccdd2d6acd4c6130c49663ebe7b884698a9e968425b1743b174c90453f7"
+    },
+    {
+      "declaration": "def HasPathOrIndepSetOfType",
+      "file": "RaylessOrdinals/OfficialStatement.lean",
+      "normalized_sha256": "19563ccdd2d6acd4c6130c49663ebe7b884698a9e968425b1743b174c90453f7"
+    },
+    {
+      "declaration": "theorem erdos_hajnal_milner_1970 :",
+      "file": "RaylessOrdinals/OfficialStatement.lean",
+      "normalized_sha256": "18d08fd10775039f11ba8e955c008e66f59972b03abf1fabe43c201cb449d7ea"
+    },
+    {
+      "declaration": "theorem at_omega :",
+      "file": "RaylessOrdinals/OfficialStatement.lean",
+      "normalized_sha256": "b1343fc136b5873fc7a058e441cc7e11d41315cb35643cdc51486afb42aacd0c"
+    }
+  ]
+}

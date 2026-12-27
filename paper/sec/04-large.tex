@@ -1,0 +1,190 @@
+\section{Free sequences and large ordinals}\label{sec:large}
+
+\subsection{The free sequence property}
+
+\begin{definition}\label{def:free}
+For an infinite cardinal \(\theta\), \(\Free(\theta)\) is the statement that for every map \(T:\seq\theta\to[\theta]^{\le\aleph_0}\) there are
+\(z_0<z_1<\cdots\) in \(\theta\) such that
+\[
+  z_n\notin T(s)\qquad\text{for all }n<\omega\text{ and all finite sequences }s\text{ of elements of }\{z_m:m>n\}.
+\]
+The sequence \(s\) may be empty, need not be increasing, and may have repetitions. We call \((z_n)\) a \emph{free sequence} for \(T\).
+\end{definition}
+This is Shelah's principle \(\mathrm{IND}^0(\theta,\aleph_0)\) \cite[Definition~2.4\,(3)]{Sh513}, which is formulated there for algebras on \(\theta\) with countably many operations. Taking \(T(\varnothing)=\theta\) shows that \(\Free(\aleph_0)\)
+fails. If \(\Free(\theta)\) holds and \(\mu>\theta\), then \(\Free(\mu)\) holds, by applying \(\Free(\theta)\) to
+\(s\mapsto T(s)\cap\theta\).
+
+\begin{lem}\label{lem:erdosfree}
+If \(\erd\theta\), then \(\Free(\theta)\) holds.
+\end{lem}
+\begin{proof}
+Given \(T\), let \(a_u:\omega\to\theta\) enumerate \(\{0\}\cup\bigcup\{T(s):s\in\seq u\}\) for every finite \(u\subseteq\theta\). Choose distinct
+integers \(N(r,k)\ge r+1\) for \(r,k<\omega\). Colour an increasing sequence \(x_0<\dots<x_{N(r,k)-1}\) with \(1\) if
+\(x_0=a_{\{x_1,\dots,x_r\}}(k)\) and with \(0\) otherwise. Colour the sets of all other sizes with \(0\). Let
+\(Z=\{z_0<z_1<\cdots\}\) be homogeneous in every arity. The colour in arity \(N(r,k)\) is \(0\), since otherwise \(z_0\) and
+\(z_1\), each followed by the same \(N(r,k)-1\) larger elements of \(Z\), would both be equal to \(a_v(k)\), where \(v\) is the set of the first \(r\) of these larger elements. Suppose that
+\(z_n\in T(s)\) for a finite sequence \(s\) of elements of \(\{z_m:m>n\}\). Let \(u\) be the set of entries of \(s\), \(r=|u|\), and choose \(k\) with
+\(a_u(k)=z_n\). Extend \(\{z_n\}\cup u\) by larger elements of \(Z\) to a set of size \(N(r,k)\). It has colour \(1\), a
+contradiction.
+\end{proof}
+
+\subsection{Ranks modulo finite sets}
+
+Let \(A\) be a set. For \(f,g:A\to\Ord\) write \(g<^*f\) if \(\{i\in A:g(i)\ge f(i)\}\) is finite, and \(g\le^*f\) if \(\{i\in A:g(i)>f(i)\}\) is finite. By recursion on the ordinal \(a\) we define
+\[
+   \|f\|\ge a\quad\Longleftrightarrow\quad\text{for every }b<a\text{ there is }g<^*f\text{ with }\|g\|\ge b .
+\]
+Finite changes of \(g\) affect neither \(g<^*f\) nor, by induction on \(b\), the relation \(\|g\|\ge b\). So it suffices to consider functions \(g\) with \(g(i)\le f(i)\) for all \(i\in A\), and for a given \(f\) the recursion takes place in the set \(\prod_{i\in A}(f(i)+1)\).
+If \(A\) is uncountable, then \(<^*\) is well founded, and \(\|f\|\ge a\) says that the usual rank of \(f\) is at least \(a\). This is the norm of Galvin and Hajnal \cite{GalvinHajnal1975}, taken here for the ideal of finite sets. This ideal is not \(\sigma\)-complete, but \(<^*\) is well founded for uncountable \(A\), because a countable union of finite sets does not cover \(A\). For countable \(A\) it can happen that \(\|f\|\ge a\) for all \(a\). We write \(\const b\) for the function with constant value
+\(b\). The following facts are proved by easy inductions.
+\begin{enumerate}[label=(R\arabic*)]
+\item\label{R1} If \(\|f\|\ge a\), \(f\le^*g\) and \(b\le a\), then \(\|g\|\ge b\).
+\item\label{R2} If \(\|f\|\ge a\) and \(j:B\to A\) is injective, then \(\|f\circ j\|\ge a\).
+\item\label{R3} If \(\|f\|\ge n\) with \(n<\omega\), then \(f(i)\ge n\) for all but finitely many \(i\in A\).
+\item\label{R4} \(\|\const b\|\ge b\). If \(\|\const b\|\ge b+1\), then \(\|\const{b+1}\|\ge b+2\).
+\end{enumerate}
+In \ref{R4}, use \(\const c<^*\const b\) for \(c<b\), and \(\const b<^*\const{b+1}\).
+
+\begin{lem}\label{lem:norank}
+Assume \(\Free(\theta)\). For every ordinal \(\eta\) there is \(\alpha<\theta\) such that \(\|f\|\ge\eta\) fails for all \(f:\alpha\to\eta\).
+\end{lem}
+\begin{proof}
+Suppose that for every \(\alpha<\theta\) there is \(f^\alpha:\alpha\to\eta\) with \(\|f^\alpha\|\ge\eta\). Let \(T_\eta\) be the set of finite strictly decreasing sequences of elements of \(\eta\), including \(\varnothing\). Put
+\(f^\alpha_\varnothing=f^\alpha\). By the definition of the rank we can choose functions \(f^\alpha_s:\alpha\to\Ord\) for \(s\in T_\eta\), by recursion on the length of \(s\), such that \(f^\alpha_{s\cat\zeta}<^*f^\alpha_s\) and
+\(\|f^\alpha_{s\cat\zeta}\|\ge\zeta\) for \(s\cat\zeta\in T_\eta\). Changing finitely many values to \(0\) we may assume that all these functions have values in \(\eta\). Put
+\[
+   E^\alpha(\varnothing)=\varnothing,\qquad E^\alpha(s\cat\zeta)=\{\xi<\alpha:f^\alpha_{s\cat\zeta}(\xi)\ge f^\alpha_s(\xi)\}.
+\]
+These sets are finite. For \(B\subseteq\theta\) let \(W(B)\) be the least \(W\subseteq\eta\) such that \(f^\alpha_s(\xi)\in W\) whenever \(\xi<\alpha\) are in \(B\) and \(s\in T_\eta\) has all its entries in \(W\). If \(B\) is finite, then
+\(W(B)\) is countable. In general \(W(B)\) is the union of the sets \(W(u)\) for finite \(u\subseteq B\), and \(B\subseteq B'\) implies \(W(B)\subseteq W(B')\). For a finite sequence \(u\) from \(\theta\) let \(T(u)\) be the union of the sets
+\(E^\alpha(s)\) such that \(\alpha\) is an entry of \(u\) and \(s\in T_\eta\) has all its entries in \(W(\ran u)\). This is a countable set.
+
+Let \((z_n)\) be a free sequence for \(T\) and \(B_n=\{z_k:k\ge n\}\). The ordinals \(\otp W(B_n)\) do not increase with \(n\), so for some \(n\) there is an order isomorphism \(\pi:W(B_n)\to W(B_{n+1})\). Put \(\xi=z_n\) and
+\(\alpha=z_{n+1}\). Let \(s\in T_\eta\) have all its entries in \(W(B_{n+1})\). Then \(f^\alpha_s(\xi)\in W(B_n)\), because \(\xi,\alpha\in B_n\). Moreover \(\xi\notin E^\alpha(s)\), because the entries of \(s\) lie in \(W(\ran u)\) for some
+finite sequence \(u\) from \(B_{n+1}\) in which \(\alpha\) occurs. Define \(s_0=\varnothing\) and \(s_{k+1}=s_k\cat\zeta_k\), where \(\zeta_k=\pi(f^\alpha_{s_k}(\xi))\). By induction all \(s_k\) belong to \(T_\eta\) and have entries in
+\(W(B_{n+1})\): if \(k\ge1\), then \(\xi\notin E^\alpha(s_k)\) gives \(f^\alpha_{s_k}(\xi)<f^\alpha_{s_{k-1}}(\xi)\), hence \(\zeta_k<\zeta_{k-1}\). Thus \(\zeta_0>\zeta_1>\cdots\), a contradiction.
+\end{proof}
+
+\begin{lem}\label{lem:absorb}
+Let \(h,q:A\to\Ord\), \(E\subseteq A\) and let \(t:E\to\omega\) be finite-to-one. Suppose that \(h(i)\le q(i)\) for \(i\in A\setminus E\) and \(t(i)\le q(i)\) for \(i\in E\). If \(\|h\|\ge a\), then \(\|q\|\ge a\).
+\end{lem}
+\begin{proof}
+We use induction on \(a\). Let \(b<a\) and choose \(p<^*h\) with \(\|p\|\ge b\). Let \(t'(i)=\max(t(i)-1,0)\) for \(i\in E\), and let \(q'\) agree with \(p\) on \(A\setminus E\) and with \(t'\) on \(E\). The induction hypothesis for \(p,q',t'\) gives
+\(\|q'\|\ge b\). Moreover \(q'<^*q\), since \(t\) has the value \(0\) only finitely often.
+\end{proof}
+
+\begin{lem}\label{lem:flat}
+Let \(\theta\) be an uncountable cardinal. Then \(\Free(\theta)\) holds if and only if \(\|\const b\|\ge b+1\) fails on the set \(\theta\) for every ordinal \(b\). If \(\Free(\theta)\) fails, then \(\|\const b\|\ge b+1\) holds for some \(b\) with
+\(\omega\le b<\theta^+\).
+\end{lem}
+\begin{proof}
+If \(\Free(\theta)\) holds and \(\|\const b\|\ge b+1\) on \(\theta\), then by \ref{R2} this holds on every \(\alpha<\theta\), against Lemma~\ref{lem:norank} for \(\eta=b+1\).
+
+Now let \(T\) witness the failure of \(\Free(\theta)\). For a finite sequence \(s\) from \(\theta\) let \(D(s)\) be the union of \(\ran s\) and all \(T(v)\) such that \(v\) is a finite sequence from \(\ran s\). This set is countable and increases with \(\ran s\).
+Call \(s=\langle i_0,\dots,i_{n-1}\rangle\) \emph{good} if \(i_m\notin D(\langle i_{m+1},\dots,i_{n-1}\rangle)\) for all \(m<n\). Initial segments of good sequences are good, and if \(s\) is good and \(i\notin D(s)\), then \(\langle i\rangle\cat s\) is good. There is no
+infinite sequence all of whose finite initial segments are good: its terms would be distinct, and a strictly increasing subsequence would be free for \(T\). So the good sequences form a well-founded tree under end extension. Let
+\(\rho(s)=\sup\{\rho(s\cat j)+1:s\cat j\text{ good}\}\) be its rank function, and \(b_0=\rho(\varnothing)\). The tree has at most \(\theta\) nodes, so \(b_0<\theta^+\). For good \(s\) let \(v_s(i)=\rho(\langle i\rangle\cat s)\) if \(i\notin D(s)\) and
+\(v_s(i)=0\) otherwise, and let \(\omega+v_s\) be the function \(i\mapsto\omega+v_s(i)\) on \(\theta\).
+
+We claim that \(\|\omega+v_s\|\ge\omega+\rho(s)\) for every good \(s\), and use induction on \(\rho(s)\). Let \(b<\omega+\rho(s)\). If \(b<\omega\), then \(\const b<^*\omega+v_s\) and \(\|\const b\|\ge b\) by \ref{R4}. Otherwise \(b\le\omega+\rho(u)\) for some good \(u=s\cat j\). If
+\(i\notin D(u)\), then \(\langle i\rangle\cat u\) is a good proper end extension of the good sequence \(\langle i\rangle\cat s\), so \(v_u(i)<v_s(i)\). Let \(t:D(u)\to\omega\) be injective, and let \(q\) agree with \(t\) on \(D(u)\) and with \(\omega+v_u\)
+elsewhere. Then \(q<^*\omega+v_s\), and Lemma~\ref{lem:absorb} with \(h=\omega+v_u\) gives \(\|q\|\ge\omega+\rho(u)\ge b\).
+
+Put \(b=\omega+b_0<\theta^+\). For \(i\notin D(\varnothing)\) we have \(v_\varnothing(i)=\rho(\langle i\rangle)<b_0\). Let \(q\) agree with \(\omega+v_\varnothing\) outside \(D(\varnothing)\) and with an injection into \(\omega\) on \(D(\varnothing)\). Then
+\(q<^*\const b\), and Lemma~\ref{lem:absorb} gives \(\|q\|\ge\omega+b_0=b\). Hence \(\|\const b\|\ge b+1\).
+\end{proof}
+
+\subsection{Parallel antichains}
+
+The following lemma and Corollary~\ref{cor:setmap} are variants of a theorem of Atharva \cite[Theorem~4.2]{AtharvaLarson2026}, by which the relation holds at \(\kappa\cdot\beta\) if \(\beta\) has no cover of a certain kind.
+
+\begin{lem}\label{lem:parallel}
+Let \(\kappa\) be regular uncountable, \(V\) a set and \(b\) an ordinal, let \(R_y\), \(y<b\), be pairwise disjoint subsets of \(V\) of size \(\kappa\), and let \(\prec\) be a normal order of some graph on \(V\).
+There are \(\prec\)-antichains \(N_i\subseteq V\), \(i<\kappa\), such that for each \(y<b\) we have \(|N_i\cap R_y|=\kappa\) for all but finitely
+many \(i<\kappa\).
+\end{lem}
+\begin{proof}
+Let \(d(v)=|v{\downarrow}|\). For each \(y\) choose \(n_y<\omega\) such that \(R'_y=\{v\in R_y:d(v)=n_y\}\) has size \(\kappa\). We define
+\(\psi:V\to\kappa\) by recursion on \(d(v)\). Suppose that \(\psi\) is defined at all \(v\) with \(d(v)<n\), and for \(d(v)=n\) put
+\(F(v)=\psi[v{\downarrow}]\), a subset of \(\kappa\) with at most \(n\) elements. Consider all \(y<b\) with \(n_y=n\), and let \(S_{y,i}=\{v\in R'_y:i\notin F(v)\}\) for \(i<\kappa\). The set \(I_y\) of all \(i\) with \(|S_{y,i}|<\kappa\) has at most \(n\)
+elements. Otherwise \(n+1\) elements of \(I_y\) would all belong to \(F(v)\) for some \(v\in R'_y\). By a recursion of length \(\kappa\) we choose pairwise disjoint sets \(Q_{y,i}\subseteq S_{y,i}\) of size \(\kappa\),
+\(i\in\kappa\setminus I_y\). The sets \(R'_y\) are pairwise disjoint, so we can do this for all these \(y\) at once and let \(\psi\) have the value \(i\) on \(Q_{y,i}\). Let \(\psi(v)=0\) for the remaining \(v\) with \(d(v)=n\). Put
+\[
+   N_i=\{v\in V:\psi(v)=i\text{ and }i\notin\psi[v{\downarrow}]\}.
+\]
+This is an antichain, since \(u\prec v\) with \(u,v\in N_i\) would give \(i=\psi(u)\in\psi[v{\downarrow}]\). If \(i\notin I_y\), then \(Q_{y,i}\subseteq N_i\cap R_y\).
+\end{proof}
+
+\begin{cor}\label{cor:setmap}
+Let \(\kappa\) be regular uncountable, \(\eta\) an ordinal and \(0<q<\kappa\). If \(P(\kappa\cdot\kappa^\eta\cdot q)\) fails, then there is a map
+\(F:\kappa^\eta\to[\kappa]^{<\omega}\) such that
+\begin{equation}\label{eq:small}
+   \otp\{x<\kappa^\eta:i\notin F(x)\}<\kappa^\eta\qquad\text{for every }i<\kappa .
+\end{equation}
+\end{cor}
+\begin{proof}
+Put \(b=\kappa^\eta q\). Let \(\Gamma\) be a rayless graph on \(\kappa\cdot b\) without independent sets of type \(\kappa\cdot b\), and let \(\prec\) be a normal order
+of \(\Gamma\). Let \(R_y=[\kappa y,\kappa(y+1))\) for \(y<b\), take \(N_i\) from Lemma~\ref{lem:parallel}, and put
+\(M_i=\{y<b:|N_i\cap R_y|=\kappa\}\). A subset of \(R_y\) of size \(\kappa\) has type \(\kappa\), so \(\otp N_i\ge\kappa\cdot\otp M_i\) by
+\ref{F3}. As \(N_i\) is independent, \(\otp M_i<b\). Divide \(b\) into \(q\) consecutive blocks of type \(\kappa^\eta\). For every \(i\)
+there is a block in which \(M_i\) has type less than \(\kappa^\eta\), since otherwise \(\otp M_i\ge\kappa^\eta q\). As \(q<\kappa\) there are one
+block \(L\) and a set \(I\subseteq\kappa\) of size \(\kappa\) such that \(\otp(M_i\cap L)<\kappa^\eta\) for all \(i\in I\). Every \(y\in L\) belongs to
+all but finitely many of the sets \(M_i\). Identify \(L\) with \(\kappa^\eta\) and \(I\) with \(\kappa\), and let
+\(F(y)=\{i:y\notin M_i\}\).
+\end{proof}
+
+\subsection{Positivity above a cardinal with free sequences}
+
+For a set \(X\) of ordinals let \(\ell(X)\) be the largest \(\rho\) with \(\kappa^\rho\le\otp X\) if \(X\ne\varnothing\), and \(\ell(\varnothing)=0\). The base \(\kappa\) will be clear from the context.
+The next lemma is the version for the ideal of finite sets of \cite[Lemma~5.1]{AtharvaLarson2026}, which goes back to \cite[Theorem~1.2]{EHM1978}. For the ideal of finite sets there is a converse, Theorem~\ref{thm:criterion}\,(b).
+
+\begin{lem}\label{lem:descent-rank}
+Let \(\kappa\) be regular uncountable, let \(X\) be a set of ordinals, \(F:X\to[\kappa]^{<\omega}\) and \(M_i=\{x\in X:i\notin F(x)\}\) for \(i<\kappa\). Let \(J\subseteq X\) have type \(\kappa^\sigma\) and let \(A\in[\kappa]^{<\kappa}\). Then
+\[
+   \bigl\|\,(\ell(M_i\cap J))_{i\in A}\,\bigr\|\ge\sigma .
+\]
+In particular, if \(X=\kappa^\eta\), \(\eta>0\), and \(F\) satisfies \eqref{eq:small}, then \(v(i)=\ell(M_i)\) defines a function \(v:\kappa\to\eta\) such that \(\|v\res A\|\ge\eta\) for all \(A\in[\kappa]^{<\kappa}\).
+\end{lem}
+\begin{proof}
+We use induction on \(\sigma\). Let \(\zeta<\sigma\). The initial segment of \(J\) of type \(\kappa^{\zeta+1}\) consists of \(\kappa\) consecutive blocks \(J^\xi\), \(\xi<\kappa\), of type \(\kappa^\zeta\). Let \(i\in A\) with \(M_i\cap J\ne\varnothing\) and \(\rho=\ell(M_i\cap J)\).
+As \(\otp(M_i\cap J)<\kappa^\rho\cdot\kappa\), \ref{F3} shows that \(\otp(M_i\cap J^\xi)\ge\kappa^\rho\) for fewer than \(\kappa\) many \(\xi\). Since \(|A|<\kappa\), there is \(\xi\) that is not exceptional for any such \(i\in A\). By the induction hypothesis
+\(\|(\ell(M_i\cap J^\xi))_{i\in A}\|\ge\zeta\). If \(M_i\cap J^\xi\ne\varnothing\), then \(1\le\otp(M_i\cap J^\xi)<\kappa^{\ell(M_i\cap J)}\), so \(\ell(M_i\cap J^\xi)<\ell(M_i\cap J)\). And \(M_i\cap J^\xi=\varnothing\) for only finitely many \(i\), because if
+\(x\in J^\xi\), then \(x\in M_i\) for all \(i\notin F(x)\). For the last statement, \eqref{eq:small} and \(\eta>0\) give \(\ell(M_i)<\eta\).
+\end{proof}
+
+\begin{thm}\label{thm:large}
+Assume \(\Free(\theta)\). Then \(P(\omega^\delta)\) holds for every ordinal \(\delta\ge\theta\).
+\end{thm}
+\begin{proof}
+Recall that \(\theta\) is uncountable. We first find a regular uncountable \(\kappa\), ordinals \(\eta\) and \(0<q<\kappa\), and \(\alpha<\kappa\) such that
+\(\omega^\delta=\kappa\cdot\kappa^\eta\cdot q\) and \(\|f\|\ge\eta\) fails for all \(f:\alpha\to\eta\).
+
+If \(\theta\) is regular, let \(\kappa=\theta\) and \(\delta=\theta e+r\) with \(r<\theta\), \(e\ge1\). Write \(e=1+\eta\) and \(q=\omega^r\). Then
+\(\omega^\delta=\theta^e\omega^r=\theta\cdot\theta^\eta\cdot q\) by \ref{F2}, and \(q<\theta\). Take \(\alpha<\theta\) from Lemma~\ref{lem:norank}.
+
+If \(\theta\) is singular, let \(\delta=\theta g+r\) with \(r<\theta\), \(g\ge1\), and put \(\eta=\theta g\). Take \(\alpha<\theta\) from
+Lemma~\ref{lem:norank} and let \(\kappa<\theta\) be the successor cardinal of \(\max(\aleph_0,|\alpha|,|r|)\). Then \(\kappa\theta=\theta\), so \(\kappa\eta=\eta\), and
+\(\omega^\delta=\omega^{\kappa\eta}\omega^r=\kappa^\eta\cdot q\) with \(q=\omega^r<\kappa\). As \(1+\eta=\eta\), also
+\(\omega^\delta=\kappa\cdot\kappa^\eta\cdot q\).
+
+Suppose that \(P(\omega^\delta)\) fails and take \(F\) from Corollary~\ref{cor:setmap}. If \(\eta=0\), then \eqref{eq:small} says that every \(i<\kappa\) belongs to
+the finite set \(F(0)\), which is absurd. If \(\eta>0\), Lemma~\ref{lem:descent-rank} with \(A=\alpha\) contradicts the choice of \(\alpha\).
+\end{proof}
+
+\begin{thm}\label{thm:suff}
+Assume \(\Free(\theta)\).
+\begin{enumerate}[label=(\alph*)]
+\item \(\U\) holds if and only if \(P(\alpha)\) holds for every nonzero limit ordinal \(\alpha<\theta\).
+\item After adding \(\chi\ge\theta\) Cohen reals, \(\U\) holds.
+\end{enumerate}
+\end{thm}
+\begin{proof}
+(a) If \(0<\delta<\theta\) then \(\omega^\delta\) is a limit ordinal below \(\theta\). Use Theorem~\ref{thm:large} and Lemma~\ref{lem:sums}.
+
+(b) Let \(p\) force that \(\dot T\) is a map from \(\seq\theta\) to \([\theta]^{\le\aleph_0}\). Forcing adds no finite sequences of ordinals. For each
+\(s\in\seq\theta\) choose a name \(\dot h_s\) that \(p\) forces to be a map of \(\omega\) onto \(\dot T(s)\cup\{0\}\), and for each \(k<\omega\) a maximal antichain
+below \(p\) deciding \(\dot h_s(k)\). Let \(B(s)\) be the set of all values decided in this way. By the countable chain condition \(B(s)\) is countable. The map \(B\) is in the ground model, and
+\(p\) forces \(\dot T(s)\subseteq B(s)\) for all \(s\). A free sequence for \(B\) in the ground model is a free sequence for \(\dot T\) in the extension.
+So \(\Free(\theta)\) holds in the extension. By (a) it suffices to know \(P(\alpha)\) for limit ordinals \(0<\alpha<\theta\), and this is
+Theorem~\ref{thm:small}\,(a).
+\end{proof}
